@@ -1,0 +1,57 @@
+{
+  "thresholds": {
+    "frequent": ">=1000",
+    "medium": "200..999",
+    "rare": "1..199",
+    "absent": "0"
+  },
+  "frequent_tags": [
+    "A",
+    "AVN",
+    "KP",
+    "N",
+    "NV",
+    "PU",
+    "SN"
+  ],
+  "medium_tags": [
+    "AVP",
+    "NS",
+    "SNV"
+  ],
+  "rare_tags": [
+    "AVC",
+    "AVU",
+    "DVI",
+    "KNV",
+    "UP"
+  ],
+  "absent_tags": [
+    "AB",
+    "AKV",
+    "AVUP",
+    "K",
+    "SAM",
+    "SAMB",
+    "SAMP",
+    "SAMY",
+    "SNS"
+  ],
+  "active_tags": [
+    "N",
+    "NS",
+    "NV",
+    "KNV",
+    "SN",
+    "SNV",
+    "KP",
+    "UP",
+    "AVN",
+    "AVP",
+    "AVU",
+    "AVC",
+    "DVI",
+    "A",
+    "PU"
+  ]
+}

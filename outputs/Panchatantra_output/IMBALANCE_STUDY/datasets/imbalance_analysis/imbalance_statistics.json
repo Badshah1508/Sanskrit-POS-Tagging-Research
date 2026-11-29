@@ -1,0 +1,14 @@
+{
+  "total_sentences": 3928,
+  "total_tokens": 30594,
+  "unique_active_tags": 15,
+  "total_inventory_tags": 24,
+  "max_freq_tag": "N",
+  "max_freq": 6800,
+  "min_active_freq_tag": "DVI",
+  "min_active_freq": 62,
+  "majority_to_minority_ratio": 109.68,
+  "mean_active_freq": 2039.6,
+  "median_active_freq": 494.0,
+  "std_active_freq": 2470.4
+}

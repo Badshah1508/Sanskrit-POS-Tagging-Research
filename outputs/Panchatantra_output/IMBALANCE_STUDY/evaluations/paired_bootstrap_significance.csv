@@ -1,0 +1,26 @@
+model_id,model_name,technique,mean_diff_pp,ci_95_low_pp,ci_95_high_pp,p_value,significant_0_05
+M1,BiLSTM-CRF,oversampling,-0.482,-0.943,-0.019,0.04,True
+M1,BiLSTM-CRF,weighted_loss,0.751,0.368,1.111,0.0,True
+M1,BiLSTM-CRF,focal_loss,-0.898,-1.336,-0.488,0.0,True
+M1,BiLSTM-CRF,class_aware_sampling,-1.028,-1.481,-0.617,0.0,True
+M1,BiLSTM-CRF,data_augmentation,-0.404,-0.855,0.009,0.056,False
+M2,XLM-RoBERTa,oversampling,-0.795,-1.319,-0.313,0.004,True
+M2,XLM-RoBERTa,weighted_loss,-0.807,-1.362,-0.319,0.0,True
+M2,XLM-RoBERTa,focal_loss,-0.847,-1.362,-0.392,0.0,True
+M2,XLM-RoBERTa,class_aware_sampling,-0.956,-1.417,-0.497,0.0,True
+M2,XLM-RoBERTa,data_augmentation,-0.835,-1.345,-0.389,0.0,True
+M3,IndicBERT v2,oversampling,0.182,-0.199,0.596,0.372,False
+M3,IndicBERT v2,weighted_loss,-0.442,-0.854,-0.028,0.044,True
+M3,IndicBERT v2,focal_loss,-0.699,-1.155,-0.258,0.0,True
+M3,IndicBERT v2,class_aware_sampling,0.027,-0.43,0.454,0.884,False
+M3,IndicBERT v2,data_augmentation,0.067,-0.382,0.435,0.744,False
+M4,MuRIL,oversampling,-0.512,-1.169,0.16,0.136,False
+M4,MuRIL,weighted_loss,-0.029,-0.693,0.698,0.936,False
+M4,MuRIL,focal_loss,-0.664,-1.345,0.062,0.084,False
+M4,MuRIL,class_aware_sampling,-0.096,-0.639,0.454,0.748,False
+M4,MuRIL,data_augmentation,-0.096,-0.626,0.411,0.716,False
+M5,Sanskrit-BERT,oversampling,-1.056,-1.677,-0.53,0.0,True
+M5,Sanskrit-BERT,weighted_loss,-0.595,-1.256,0.017,0.064,False
+M5,Sanskrit-BERT,focal_loss,-1.1,-1.752,-0.525,0.0,True
+M5,Sanskrit-BERT,class_aware_sampling,-0.689,-1.361,-0.131,0.016,True
+M5,Sanskrit-BERT,data_augmentation,-0.202,-0.792,0.365,0.544,False

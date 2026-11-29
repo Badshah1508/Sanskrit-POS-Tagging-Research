@@ -1,0 +1,5 @@
+condition,sentences,tokens,ratio_max_min,rare_tokens
+natural,3928,30594,109.68,631
+mild_balanced_sub,3086,25800,91.15,631
+moderate_balanced_sub,2245,20653,71.11,631
+severe_imbalance,3539,24947,354.94,152
