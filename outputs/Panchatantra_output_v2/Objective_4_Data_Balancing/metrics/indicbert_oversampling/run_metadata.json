@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_indicbert_oversampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "model_key": "indicbert",
+  "technique": "oversampling",
+  "train_time_sec": 437.43,
+  "inference_time_sec": 1.72,
+  "checkpoint_retained": false
+}

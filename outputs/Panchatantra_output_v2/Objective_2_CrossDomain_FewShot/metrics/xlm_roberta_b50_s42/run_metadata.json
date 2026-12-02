@@ -1,0 +1,14 @@
+{
+  "run_id": "obj2_fs_xlm_roberta_b50_s42",
+  "objective": "Objective_2_FewShot",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "budget": 50,
+  "seed": 42,
+  "annotated_sentences": 50,
+  "annotated_tokens": 485,
+  "train_time_sec": 35.11,
+  "inference_time_sec": 2.65,
+  "checkpoint_retained": false
+}

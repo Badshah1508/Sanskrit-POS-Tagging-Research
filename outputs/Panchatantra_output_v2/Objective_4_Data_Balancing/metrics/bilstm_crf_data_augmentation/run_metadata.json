@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_bilstm_crf_data_augmentation",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "model_key": "bilstm_crf",
+  "technique": "data_augmentation",
+  "train_time_sec": 820.71,
+  "inference_time_sec": 4.6,
+  "checkpoint_retained": true
+}

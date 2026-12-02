@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_indicbert_weighted_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "model_key": "indicbert",
+  "technique": "weighted_loss",
+  "train_time_sec": 1355.88,
+  "inference_time_sec": 5.08,
+  "checkpoint_retained": true
+}

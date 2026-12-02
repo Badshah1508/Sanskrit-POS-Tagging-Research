@@ -1,0 +1,9 @@
+{
+  "run_id": "obj2_zeroshot_xlm_roberta_s42",
+  "objective": "Objective_2_ZeroShot",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "seed": 42,
+  "inference_time_sec": 3.05,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/xlm_roberta/checkpoint"
+}

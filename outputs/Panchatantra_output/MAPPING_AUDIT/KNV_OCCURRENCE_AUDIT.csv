@@ -1,0 +1,279 @@
+sentence_id,word_number,token,source_tag,current_target_tag,proposed_target_tag,grammatical_justification,confidence,decision,sentence
+141,2,आगच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,परिचितम् आगच्छन्तम् ग्राहकम् उत्कण्ठया विलोक्य असौ ।
+153,6,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तयोः एकः संजीवकाभिधानः यमुनाकच्छम् अवतीर्णः सन् पङ्कपूरम् आसाद्य कलितचरणः युगभङ्गम् विधाय निषसाद ।
+154,5,वर्धमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तम् तदवस्थम् आलोक्य वर्धमानः परम् विषादम् अगमत् ।
+167,4,भक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत्र मरकतसदृशानि बालतृणाग्राणि भक्षयन् कतिपयैः अहोभिः हरवृषभः इव पीनः ककुद्मान् बलवान् च संवृत्तः , प्रत्यहम् वल्मीकशिखराग्राणि श्रृङ्गाभ्याम् विदारयन् प्रगर्जः च आस्ते ।"
+167,18,विदारयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत्र मरकतसदृशानि बालतृणाग्राणि भक्षयन् कतिपयैः अहोभिः हरवृषभः इव पीनः ककुद्मान् बलवान् च संवृत्तः , प्रत्यहम् वल्मीकशिखराग्राणि श्रृङ्गाभ्याम् विदारयन् प्रगर्जः च आस्ते ।"
+187,9,परिभ्रमत्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ कदाचित् आनुषङ्गिकम् वानरयूथम् इतः च इतः च परिभ्रमत् आगतम् ।
+234,1,निवसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,निवसन् अन्तर्दारुणि लंघ्यः वह्निः न तु ज्वलितः ॥
+257,4,धुन्वन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,आरोहन्ति शनैः पश्चात् धुन्वन्तम् अपि पार्थिवम् ॥
+294,15,पठताम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अब्रवीत् - “ कथम् अहम् सेवानभिज्ञः ? मया हि तातोत्सङ्गे क्रीडता अभ्यागतसाधूनाम् नीतिशास्त्रम् पठताम् यत् श्रुतम् सेवाधर्मस्य सारभूतम् तद् हृदि स्थापितम् ।
+308,4,शुष्यन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अपि स्थाणुवत् आसीनः शुष्यन् परिगतः क्षुधा ।
+315,8,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अर्कवत् नृपतिः त्याज्यः सदा पुष्पफलः अपि सन् ॥
+320,3,प्रब्रुवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,जीव इति प्रब्रुवन् प्रोक्तः कृत्याकृत्यविचक्षणः ।
+357,4,स्फुरन्तीम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,मेधाविनः नीतिगुणप्रयुक्ताम् पुरः स्फुरन्तीम् इव वर्णयन्ति ॥
+363,8,निषेवता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,आकर्णितम् मया नीतिसारम् पितुः पूर्वम् उत्सङ्गम् हि निषेवता -
+364,5,ब्रुवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अप्राप्तकालम् वचनम् बृहस्पतिः अपि ब्रुवन् ।
+405,2,आगच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ आगच्छन्तम् दमनकम् आलोक्य पिङ्गलकः द्वाःस्थम् अब्रवीत् - “ अपसार्यताम् वेत्रलता/NP, अयम् अस्माकम् चिरन्तनः मन्त्रिपुत्रः दमनकः अव्याहतप्रवेशः , तत् प्रवेश्यताम् द्वितीयमण्डलभागी ” इति ।"
+424,3,अनियुज्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,धुरि च अनियुज्यमानः त्रिभिः अर्थपतिम् त्यजति भृत्यः ॥
+493,8,समीहता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,स्थिते तस्मिन् सः तु त्याज्यः भृत्यः राज्यम् समीहता ॥
+495,7,मन्यमानेन,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तथा “ शृगालः अयम् ” इति मन्यमानेन मम उपरि स्वामिना यदि अवज्ञा क्रियते , तत् अपि अयुक्तम् ।"
+582,9,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,कश्चित् गोमायुः नाम शृगालः क्षुत्क्षामकण्ठः इतः ततः आहारक्रियार्थम् परिभ्रमन् वने सैन्यद्वयसंग्रामभूमिम् अपश्यत् ।
+583,7,हन्यमानस्य,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तस्याम् च दुन्दुभेः पतितस्य वायुवशात् वल्लीशाखाग्रैः हन्यमानस्य शब्दम् अशृणोत् ।
+592,4,विमर्शयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,इत्थम् धैर्यम् आलम्ब्य विमर्शयन् यावत् मन्दम् - मन्दम् गच्छति तावत् दुन्दुभिम् अपश्यत् ।
+644,7,अवलोकयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् सम्प्रधार्य , स्थानान्तरम् गत्वा दमनकमार्गम् अवलोकयन् एकाकी तस्थौ ।"
+657,2,विचिन्तयतन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् विचिन्तयतन् पिंगलकाभिमुखः प्रतस्थे ।
+658,8,रक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"पिङ्गलकः अपि तम् आयान्तम् प्रेक्ष्य , स्वाकारम् रक्षयन् यथापूर्वम् अवस्थितः ।"
+703,6,मन्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् श्रुत्वा गतायुषम् इव आत्मानम् मन्यमानः सञ्जीवकः परम् विषादम् अगमत् ।
+718,19,नदन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"पिङ्गलकः आह सभयम् - “ सत्यम् ज्ञातम् मया अधुना , न देवताप्रसादम् विना शष्पभोजिनः व्यालाकीर्णे एवंविधे वने निःशङ्कः नदन्तः भ्रमन्ति ।"
+764,5,कुर्वता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तेन पुरकार्यम् नृपकार्यम् च कुर्वता तुष्टिम् नीताः तत् पुरवासिनः लोकाः नृपतिः च ।
+769,4,वर्तमाने,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,इति महति विरोधे वर्तमाने समाने
+776,5,निःश्वसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि ततः प्रभृति निःश्वसन् अपमानात् न रात्रौ अपि अधिशेते ।
+777,10,चिन्तयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,“ कथम् मया तस्य भाण्डपतेः राजप्रसादहानिः कर्त्तव्या इति “ चिन्तयन् आस्ते ।
+783,9,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ कदाचित् प्रत्यूषे योगनिद्राम् गतस्य राज्ञः शय्यान्ते मार्जनम् कुर्वन् इदम् आह - ” अहो , दन्तिलस्य महत् दृप्तत्वम् यत् राजमहिषीम् आलिङ्गति ।"
+789,5,समालिङ्ग्यमाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् कदाचित् अनेन देवी समालिङ्ग्यमाना दृष्टा भविष्यति ।
+805,4,स्फुटत्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,वीक्षन्ते अन्यम् इतः स्फुटत् कुमुदिनीफुल्लोल्लसल्लोचनाः ।
+872,12,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः च अन्येद्युः सः गोरम्भः राजकुले गत्वा योगनिद्राम् गतस्य भूपतेः सम्मार्जनक्रियाम् कुर्वन् इदम् आह - ” अहो , अविवेकः अस्मत् भूपतेः , यत् पुरीषोत्सर्गम् आचरन् चिर्भटीभक्षणम् करोति ।"
+872,25,आचरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः च अन्येद्युः सः गोरम्भः राजकुले गत्वा योगनिद्राम् गतस्य भूपतेः सम्मार्जनक्रियाम् कुर्वन् इदम् आह - ” अहो , अविवेकः अस्मत् भूपतेः , यत् पुरीषोत्सर्गम् आचरन् चिर्भटीभक्षणम् करोति ।"
+875,7,समाचरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,किम् त्वया कदाचित् अहम् एवंविधम् कर्म समाचरन् दृष्टः ? “
+876,10,कुर्वाणस्य,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अब्रवीत् - “ देव ! द्यूतासक्तस्य रात्रिजागरणेन सम्मार्जनम् कुर्वाणस्य मम बलात् निद्रा समायाता ।
+897,7,अनुभवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः च करटकदमनकनिक्षिप्तराज्यभारः सञ्जीवकेन सह सुभाषितगोष्ठीसुखम् अनुभवन् आस्ते ।
+930,1,विश्रब्धम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"विश्रब्धम् मधुपैः निपीतकुसुमः श्लाघ्यः सः एव द्रुमः/NP,"
+930,3,निपीतकुसुमः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"विश्रब्धम् मधुपैः निपीतकुसुमः श्लाघ्यः सः एव द्रुमः/NP,"
+940,2,वदतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् वदतः तस्य सः लुब्धकः तत्र वटतले आगत्य , जालम् प्रसार्य सिन्दुवारसदृशान् तण्डुलान् प्रक्षिप्य , न अतिदूरम् गत्वा निभृतः स्थितः ।"
+941,13,वीक्षमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ ये पक्षिणः तत्र स्थिताः ते लघुपतनकवाक्यार्गलया निवारितान् तान् तण्डुलान् हालाहलाङ्कुरान् इव वीक्षमाणा निभृताः तस्थुः ।
+942,8,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अत्र अन्तरे चित्रग्रीवः नाम कपोतराजः सहस्रपरिवारः प्राणयात्रार्थम् परिभ्रमन् तान् तण्डुलान् दूरतः अपि पश्यन् लघुपतनकेन निवार्यमाणः अपि जिह्वालौल्यात् भक्षणार्थम् अपतत् , सपरिवारः निबद्धः च ।"
+942,13,पश्यन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अत्र अन्तरे चित्रग्रीवः नाम कपोतराजः सहस्रपरिवारः प्राणयात्रार्थम् परिभ्रमन् तान् तण्डुलान् दूरतः अपि पश्यन् लघुपतनकेन निवार्यमाणः अपि जिह्वालौल्यात् भक्षणार्थम् अपतत् , सपरिवारः निबद्धः च ।"
+942,15,निवार्यमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अत्र अन्तरे चित्रग्रीवः नाम कपोतराजः सहस्रपरिवारः प्राणयात्रार्थम् परिभ्रमन् तान् तण्डुलान् दूरतः अपि पश्यन् लघुपतनकेन निवार्यमाणः अपि जिह्वालौल्यात् भक्षणार्थम् अपतत् , सपरिवारः निबद्धः च ।"
+945,1,अचिन्तितः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अचिन्तितः वधः अज्ञानाम् मीनानाम् इव जायते ॥
+972,4,सहन्ती,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,बहून् बहुत्वात् आयासान् सहन्ती इति उपमा सताम् ॥
+974,8,गच्छताम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तथा अनुष्ठिते , लुब्धकः जालम् आदाय आकाशे गच्छताम् तेषाम् पृष्ठतः भूमिस्थः अपि पर्यधावत् ।"
+998,5,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,हिरण्यकः अपि सहस्रमुखबिलदुर्गम् प्रविष्टः सन् अकुतोभयः सुखेन आस्ते ।
+1015,6,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् श्रुत्वा हिरण्यकः अपि बिलदुर्गान्तर्गतः सन् प्रोवाच - “ भोः ! कः भवान् ? किमर्थम् आयातः ? किम् कारणम् ? कीदृक् ते व्यसनावस्थानम् ? तत् कथय ” इति ।
+1020,6,त्वरमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् आकर्ण्य पुलकिततनुः प्रहृष्टात्मा स्थिरमनाः त्वरमाणः निष्क्रान्तः ।
+1032,7,जानन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः आह - “ भोः ! जानन् अपि किम् पृच्छसि ? उक्तम् च यतः -
+1071,5,कुर्वतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अपरम् मम कदाचित् पाशच्छेदम् कुर्वतः ते दन्तभङ्गः भवति , अथवा दुरात्मा लुब्धकः समभ्येति , तत् नूनम् मम नरकपातः एव ।"
+1076,3,प्रहृष्टः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत् श्रुत्वा प्रहृष्टः हिरण्यकः प्राह - “ भोः ! वेद्मि अहम् राजधर्मम् , परम् मया तव परीक्षा कृता ।"
+1279,6,अनुभवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् भक्षणात् तेन सह सुभाषितगोष्ठीसुखम् अनुभवन् सुखेन कालम् नयिष्यामि ।
+1380,9,ताडयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ बृहत्स्फिक्कथागोष्ठीषु सः ताम्रचूडः मूषकत्रासार्थम् व्याक्षिप्तमना जर्जरवंशेन भिक्षापात्रम् ताडयन् तस्य शून्यम् प्रतिवचनम् प्रयच्छति ।
+1432,7,भर्त्सयमाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तत् श्रुत्वा ब्राह्मणी परुषतरवचनैः तम् भर्त्सयमाना प्राह - “ कुतः ते दारिद्र्य उपहतस्य भोजनप्राप्तिः ?
+1433,6,ब्रुवाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत् किम् न लज्जसे एवम् ब्रुवाणः ? अपि च न मया तव हस्तलग्नया क्वचित् अपि लब्धम् सुखम् , न मिष्ठान्नस्य आस्वादनम् , न च हस्तपादकण्ठादिभूषणम् ।"
+1456,1,यच्छन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,यच्छन् जलम् अपि जलदः वल्लभताम् एति सकललोकस्य ।
+1472,3,प्रसर्पता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तेन प्रसर्पता महान् अञ्जनपर्वतशिखराकारः क्रोडः समासादितः ।
+1476,8,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एतस्मिन् अन्तरे कश्चित् आसन्नमृत्युः शृगालः निराहारतया पीडित परिभ्रमन् तम् प्रदेशम् आजगाम ।
+1521,3,पश्यतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"किन्तु असंख्ययूथपरिवृतः पश्यतः मे परिभ्रमन् इतः ततः सर्वजनेन सह आगच्छति , याति च ।"
+1521,5,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"किन्तु असंख्ययूथपरिवृतः पश्यतः मे परिभ्रमन् इतः ततः सर्वजनेन सह आगच्छति , याति च ।"
+1538,2,अपसरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,प्रत्युद्गतैः अपसरन् सरसः कलापी ।
+1543,7,गर्हयन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ ते मूषका माम् कुमार्गगामिनम् अवलोक्य गर्हयन्तः , हतशेषारुधिरप्लावितवसुन्धराः तम् एव दुर्गं प्रविष्टाः ।"
+1547,6,धावन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,व्याधानाम् शरगोचरात् अपि जवेन उत्पत्य धावन् मृगः
+1553,3,खनता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तेन खनता प्राप्तम् तत् निधानम् यस्य उपरि सदैव अहम् कृतवसतिः ; यस्य उष्मणा महादुर्गम् अपि गच्छामि ।
+1559,2,चिन्तयतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् चिन्तयतः मे महाकष्टेन सः दिवसः व्यतिक्रान्तः ।
+1611,5,गच्छन्तो,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः च मत्भृत्याः प्रभाते गच्छन्तो मिथः जल्पन्ति -
+1618,5,श्रृण्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् तेषाम् वचांसि मार्गे श्रृण्वन् स्वदुर्गम् प्रविष्टः अहम् ।
+1624,3,चिन्तयतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् मे चिन्तयतः ते भृत्या मम शत्रूणाम् सेवका जाताः ।
+1633,5,जीवन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,येन स्वैः अपि मन्यन्ते जीवन्तः अपि मृता इव ॥
+1641,1,मूर्त्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,मूर्त्तम् लाघवम् एव एतत् अपायानाम्/ इदम् गृहम् ।
+1653,3,विदधतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अतः वित्तापहारम् विदधतः यदि मे मृत्युः स्यात् तथापि शोभनम् ।
+1665,1,प्राप्तव्यम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"प्राप्तव्यम् अर्थम् लभते मनुष्यः , देवः अपि तम् लङ्घयितुम् न शक्तः ।"
+1671,3,विक्रीयमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत्सूनुना रूपकशतेन विक्रीयमाणः पुस्तकम् गृहीतः ।
+1673,1,प्राप्तव्यम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"प्राप्तव्यम् अर्थम् लभते मनुष्यः , देवः अपि तम् लङ्घयितुम् न शक्तः ।"
+1688,10,निरीक्षमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ राजकन्या चन्द्रवती नाम अभिनवरूपयौवनसम्पन्ना सखीद्वितीया एकस्मिन् महोत्सवदिवसे नगरम् निरीक्षमाणा अस्ति ।
+1709,3,पर्यटन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ प्राप्तव्यमर्थः पर्यटन् धवलगृहपार्श्वे रात्रौ अलम्बितवरत्राम् दृष्ट्वा कौतुकाविष्टहृदयः ताम् आलम्ब्य अधिरूढः ।
+1713,5,प्राप्तव्यम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अब्रवीत् - “ प्राप्तव्यम् अर्थम् लभते मनुष्यः ।
+1729,9,आकुलयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तावत् मदमत्तः हस्ती आरोहकम् हत्वा प्रणश्यत् जनकोलाहलेन लोकम् आकुलयन् तम् एव उद्देशम् प्राप्तः ।
+1748,7,उपभुञ्जानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सः अपि स्वगोत्रेण सह विविधभोगान् उपभुञ्जानः सुखेन अवस्थितः ।
+1779,3,सुरक्षितैः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सुसञ्चितैः जीवनवत् सुरक्षितैः - निजैः अपि देहे न वियोजितैः क्वचित् ।
+1780,4,व्रजतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,पुंसः यम् अन्तम् व्रजतः अपि निष्ठुरैः एतैः धनैः पञ्चपदी न दीयते ॥
+1845,6,शंश्लिष्टौ,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् कर्म च कर्ता च शंश्लिष्टौ इतरेतरम् ॥
+1870,2,कुर्वतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,स्वशक्त्या कुर्वतः कर्म न चेत् सिद्धिम् प्रयच्छति ।
+1876,3,गच्छतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ अर्धपथे गच्छतः तस्य कदाचित् अटव्याम् पर्यटतः भगवान् रविः अस्तम् उपागतः ।
+1876,7,पर्यटतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ अर्धपथे गच्छतः तस्य कदाचित् अटव्याम् पर्यटतः भगवान् रविः अस्तम् उपागतः ।
+1920,7,विदारयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः च मदातिरेकात् परित्यक्तनिजयूथः श्रृङ्गाभ्याम् नदीतटानि विदारयन् स्वेच्छया मरकतसदृशानि शष्पाणि भक्षयन् अरण्यचरः बभूव ।
+1920,11,भक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः च मदातिरेकात् परित्यक्तनिजयूथः श्रृङ्गाभ्याम् नदीतटानि विदारयन् स्वेच्छया मरकतसदृशानि शष्पाणि भक्षयन् अरण्यचरः बभूव ।
+1924,4,लम्बमानौ,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः च तस्य लम्बमानौ वृषणौ अवलोक्य श्रृगाल्या श्रृगालः अभिहितः - “ स्वामिन् , पश्य अस्य वृषभस्य मांसपिण्डौ लम्बमानौ यथा स्थितौ ।"
+1924,18,लम्बमानौ,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः च तस्य लम्बमानौ वृषणौ अवलोक्य श्रृगाल्या श्रृगालः अभिहितः - “ स्वामिन् , पश्य अस्य वृषभस्य मांसपिण्डौ लम्बमानौ यथा स्थितौ ।"
+1968,6,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् सः तस्य पृष्ठतः सभार्यः परिभ्रमन् चिरकालम् अनयत् ।
+1984,8,पृच्छन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सन्ध्यासमये श्रान्तः कथमपि तत्पुरम् प्राप्तः गुप्तधनगृहम् पृच्छन् कृच्छ्रात् लब्ध्वा अस्तमितसूर्यम् प्रविष्टः ।
+1985,5,निर्भर्त्स्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ असौ भार्यापुत्रसमेतेन गुप्तधनेन निर्भर्त्स्यमानः हठात् गृहम् प्रविश्य उपविष्टः ।
+1993,8,खिद्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ असौ यावत् उत्तिष्ठति तावद् गुप्तधनः विषूचिकया खिद्यमानः रुजा अभिभूतः क्षणम् तिष्ठति ।
+1998,13,कुर्वता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तयोः एक आह - “ भोः कर्तः ! अनेन सोमिलकस्य उपकारम् कुर्वता प्रभूतो व्ययः कृतः , तत् कथय , कथम् अस्य उद्धारकविधिः भविष्यति ? अनेन सर्वम् एतद् व्यवहारकगृहात् समानीतम् ।"
+2010,2,विद्यमानम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ विद्यमानम् अपि धनम् भोगबन्ध्यतया तत् अविद्यमानम् मन्तव्यम् ।
+2042,1,आच्छादिते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,आच्छादिते रवौ मेघैः आच्छन्नाः स्युः गभस्तयः ॥
+2078,11,उद्वहन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"“ भो लघुपतनक ! यथा अयम् मृगः दृश्यते प्रभूतम् उच्छ्वासम् उद्वहन् उद्भ्रान्तदृष्ट्या पृष्ठतः अवलोकयति , तत् न तृषार्त्तः एषः ।"
+2098,12,अनुभवन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः ते चत्वारः मित्रभावम् आश्रिताः तस्मिन् सरसि मध्याह्नसमये वृक्षछायायाम् अधस्तात् सुभाषितगोष्ठीसुखम् अनुभवन्तः , सुखेन कालम् नयन्ति ।"
+2165,3,प्रवदतोः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् तयोः प्रवदतोः सुहृद्व्यसनसन्तप्तहृदयः मन्थरकः शनैः शनैः/KV तम् प्रदेशम् आजगाम ।
+2190,6,अवलोकयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अत्र अन्तरे चित्राङ्गः सत्वरम् पृष्ठम् अवलोकयन् प्रधावितः ।
+2192,12,गच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ असौ लुब्धकः मृगगमनाद् विषण्णवदनः व्यर्थश्रमः तम् मन्थरकम् मन्दम् मन्दम्/KV स्थलमध्ये गच्छन्तम् दृष्टवान् ।
+2196,4,नीयमानम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अत्र अन्तरे तम् नीयमानम् अवलोक्य हिरण्यकः दुःखाकुलः पर्यदेवयत् - कष्टम् भोः , कष्टम् आपतितम् ।"
+2270,18,मन्यमानाः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तस्मिन् व्याधे दूरतरम् गते , सर्वे अपि ते काककूर्ममृगमूषकाः परम् आनन्दभाजः परस्परम् आलिङ्ग्य पुनर्जातम् इव आत्मानम् मन्यमानाः तत् एव सरः सम्प्राप्य महासुखेन सुभाषितकथागोष्ठीविनोदेन कालम् नयन्ति स्म ।"
+2289,4,उपसर्पद्भिः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तथा अनुष्ठिते पञ्चरात्रम् उपसर्पद्भिः समासादितः तै सः ह्नदः ।
+2292,9,भ्रमद्भिः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तानि अपि समस्तैः अपि तैः गजैः इतः ततः भ्रमद्भिः परिभग्नानि ।
+2294,2,गते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ गते तस्मिन् गजयूथे शशकाः सोद्वेगा गजपादक्षुण्णसमावासाः केचित् भग्नपादाः , अन्ये जर्जरितकलेवराः रुधिरप्लुताः , अन्ये हतशिशवः बाष्पपिहितलोचनाः समेत्य मन्त्रं चक्रुः - “ अहो ! विनष्टा वयम् , नित्यम् एव एतद् गजयूथम् आगमिष्यति , यतः न अन्यत्र जलम् अस्ति ।"
+2294,25,विनष्टा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ गते तस्मिन् गजयूथे शशकाः सोद्वेगा गजपादक्षुण्णसमावासाः केचित् भग्नपादाः , अन्ये जर्जरितकलेवराः रुधिरप्लुताः , अन्ये हतशिशवः बाष्पपिहितलोचनाः समेत्य मन्त्रं चक्रुः - “ अहो ! विनष्टा वयम् , नित्यम् एव एतद् गजयूथम् आगमिष्यति , यतः न अन्यत्र जलम् अस्ति ।"
+2297,1,स्पृशन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,स्पृशन् अपि गजः हन्ति जिघ्रन् अपि भुजङ्गमः ।
+2297,5,जिघ्रन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,स्पृशन् अपि गजः हन्ति जिघ्रन् अपि भुजङ्गमः ।
+2298,1,हसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,हसन् अपि नृपः हन्ति मानयन् अपि दुर्जनः ॥
+2298,5,मानयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,हसन् अपि नृपः हन्ति मानयन् अपि दुर्जनः ॥
+2308,5,अविचारयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,परित्यजेत् नृपः भूमिम् आत्मार्थम् अविचारयन् ॥
+2316,4,कर्त्तव्या,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,निर्विषेण अपि सर्पेण कर्त्तव्या महती फटा ।
+2320,3,चतुरदूतायत्ता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सा च चतुरदूतायत्ता विभीषिका ।
+2322,10,आगच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत्प्रेष्यताम् कश्चित् मिथ्यादूतः यूथाधिपसकाशम् यत् चन्द्रः त्वाम् अत्र ह्रदे आगच्छन्तम् निषेधयति ।
+2342,4,निरूपितः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ लम्बकर्णः गजयूथाधिपसमीपे निरूपितः गतः च ।
+2348,6,प्रहितः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,साम्प्रतम् भगवता चद्रमसा तव पार्श्वे प्रहितः दूतः ।
+2353,3,जल्पन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,परुषाणि अपि जल्पन्तः बध्या दूता न भूभुजा ॥
+2368,10,स्थितम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तथ अनुष्ठिते शशकः निशासमये तम् गजम् ह्रदतीरे नीत्वा जलमध्ये स्थितम् चन्द्रबिम्बम् अदर्शयत् ।
+2378,4,प्राप्तौ,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,उभौ अपि क्षयम् प्राप्तौ पुरा शशकपिञ्जलौ ” ॥
+2384,5,आगतयः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सदा एव अस्तमयवेलायाम आगतयः द्वयः अनेकसुभाषितगोष्ठया देवर्षिब्रह्मर्षिपुराणचरितकीर्त्तनेन च पर्यटनदृष्टानेककौतूहलप्रकथनेन च परमसुखम् अनुभवतोः कालः व्रजति ।
+2384,13,अनुभवतोः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सदा एव अस्तमयवेलायाम आगतयः द्वयः अनेकसुभाषितगोष्ठया देवर्षिब्रह्मर्षिपुराणचरितकीर्त्तनेन च पर्यटनदृष्टानेककौतूहलप्रकथनेन च परमसुखम् अनुभवतोः कालः व्रजति ।
+2494,22,ब्रुवाणाः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तस्य तत् वचनम् आकर्ण्य “ साधु अनेन अभिहितम् ” इति उक्त्वा “ भूयः अपि पार्थिवार्थम् समेत्य मन्त्रयिष्यामहे , ” इति ब्रुवाणाः सर्वे पक्षिणः यथाभिमतम् जग्मुः ।"
+2501,17,उपकृतम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,” तत् श्रुत्वा सविषादम् उलूकः वायसम् आह - “ भोः भोः दुष्टात्मन् ! किम् मया ते उपकृतम् यत् राज्याभिषेकः मे विघ्नितः ? तत् अद्य प्रभृति सान्वयम् आवयोः वैरम् सञ्जातम् ।
+2507,11,आसादितम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ भयव्याकुलः वायसः व्यचिन्तयत् - “ अहो , अकारणम् वैरम् आसादितम् मया ।"
+2537,9,गच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि तम् असमर्थम् इतः च इतः च गच्छन्तम् विज्ञाय स्कन्धे कृत्वा सत्वरम् स्वपुराभिमुखः प्रतस्थे ।
+2539,7,आरूढम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तैः च तादृशम् पीवरम् पशुम् स्कन्धे आरूढम् अवलोक्य मिथः अभिहितम् - “ अहो , अस्य पशोः भक्षणात् अद्यतनीयः हिमपातः व्यर्थताम् नीयते ।"
+2549,2,इच्छम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,यथा इच्छम् गम्यताम् ” इति ।
+2566,6,मन्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ असौ तम् पशुम् रासभम् मन्यमानः भयाद् भूमौ प्रक्षिप्य स्वगृहम् उद्दिश्य प्रपलायितः ।
+2582,1,निष्क्रामतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,निष्क्रामतः च तस्य महाकायत्वात् दैववशतया लघुविवरत्वात् च शरीरे व्रणः समुत्पन्नः ।
+2606,3,समुत्पन्ने,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,भृत्यान् युद्धे समुत्पन्ने पश्येत् शुष्कम् इव इन्धनम् ॥
+2624,12,अभिष्टूयमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"यावत् न कश्चित् वायसः दृश्यते , तावत् शाखाग्रम् अधिरूढः हृष्टमनाः वन्दिभिः अभिष्टूयमानः अरिमर्दनः तान् प्रोवाच - “ अहो , ज्ञायताम् तेषाम् मार्गः ।"
+2625,3,प्रनष्टाः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,कतमेन मार्गेण प्रनष्टाः काकाः ? ।
+2644,6,विस्मयाविष्टः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तैः निवेदितः सः उलूकराजः विस्मयाविष्टः तत्क्षणात् तस्य सकाशम् गत्वा प्रोवाच - “ भोः भोः ! किम् एताम् दशाम् गतः त्वम् , तत् कथ्यताम् ।"
+2647,6,व्यापादितान्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अतीतदिने सः दुरात्मा मेघवर्णः युष्मत् व्यापादितान् प्रभूतवायसान् दृष्टवा युष्माकम् उपरि कोपशोकग्रस्तः युद्धार्थम् प्रचलितः आसीत् ।
+2648,15,बलवन्तः,KNV,KNV,KNV,Taddhitānta secondary derivative (bala + matup),High,expert_review,"ततः मया अभिहितम् — “ स्वामिन् ! न युक्तम् भवतः तद् उपरि गन्तुम् ; बलवन्तः एते , बलहीनाः च वयम् ।"
+2664,15,हस्तगतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत्र आदौ रक्ताक्षम् अपृच्छत् - “ भद्र ! एष तावत् अस्य रिपोः मन्त्री मम हस्तगतः ।
+2672,5,उपागता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,किम् च - स्वयम् उपागता श्रीः त्यज्यमाना शपति इति लोके प्रवादः ।
+2686,10,प्रसुप्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ एकस्मिन् दिवसे सः ब्राह्मणः उष्णकालावसाने घर्मार्तः स्वक्षेत्रमध्ये वृक्षच्छायायाम् प्रसुप्तः अनतिदूरे वल्मीकः उपरि प्रसारितबृहत्फटाटोपभीषणम् भुजङ्गमम् दृष्टवा चिन्तयामास — “ नूनम् एषा क्षेत्रदेवता मया कदाचित् अपि न पूजिता ।
+2698,7,ददता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,“ इति एवम् सम्प्रधार्य अन्येद्यः क्षीरम् ददता ब्राह्मणपुत्रेण सर्पः लगुडेन शिरसि ताडितः ।
+2759,2,भ्रमतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अन्येद्युः भ्रमतः तस्य वने कापि कपोतिका ।
+2760,1,जाता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,जाता हस्तगता ताम् सः प्राक्षिपत् पञ्जरान्तरे ॥
+2766,1,अन्वेषयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अन्वेषयन् परित्राणम् आससाद वनस्पतिम् ॥
+2775,2,तिष्ठन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,भार्याविरहितः तिष्ठन् विललाप सुदुःखितः ॥
+2924,2,सङ्कुचितम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"गात्रम् सङ्कुचितम् गतिविगलिता दन्ताः च नाशङ्गताः ,"
+2967,5,प्रस्थितम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,प्रसुप्ते च ब्राह्मणे तद्भक्षणार्थम् प्रस्थितम् राक्षसम् दृष्टवा चौरः अब्रवीत् - “ भद्र ! न एष न्यायः ।
+2968,4,अपहृते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,यतः गोयुगे मया अपहृते पश्चात् त्त्वम् एनम् ब्राह्मणम् भक्षय ।
+2973,4,अपहृते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अतः प्रथमम् मया अपहृते गोयुगे पश्चात् त्वया ब्राह्मणः भक्षयितव्यः ।
+3093,13,इच्छन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् त्वम् अपि माम् आलिङ्ग्य मत् स्कन्धे समारोह ” इति जल्पन न इच्छन्तम् अपि देवदत्तम् आलिङ्ग्य बलात् स्वकीयस्कन्धे आरोपितवान् ।
+3095,8,कृते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अतः अहम् ब्रवीमि - “ प्रत्यक्षे अपि कृते पापे ” इति ।
+3120,10,पतिता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तस्य जाह्नव्या स्नात्वा उपस्प्रष्टुम् आरब्धस्य करतले श्येनमुखात् परिभ्रष्टा मूषिका पतिता ।
+3145,3,तिष्ठन्त्याम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ऋतुमत्याम् तु तिष्ठन्त्याम् स्वेच्छादानम् विधीयते ।
+3209,4,पोष्यमाणम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ रक्ताक्षः स्थिरजीविनम् पोष्यमाणम् दृष्ट्वा सविस्मयः मन्त्रिजनम् राजानम् च प्रति आह - “ अहो , मूर्खः अयम् मन्त्रिजनः भवान् चेत् एवम् अहम् अवगच्छामि ।"
+3241,5,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः कदाचित् इतिश्चेतः च परिभ्रमन् क्षुत्क्षामकण्ठः न किञ्चित् अपि सत्त्वम आससाद ।
+3283,9,प्राप्तेषू,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ कुलायव्याजेन दुर्गद्वारे कृते काष्ठनिचये सञ्जाते सूर्योदये अन्धताम् प्राप्तेषू उलूकेषु सत्सु स्थिरजीवी शीघ्रम् गत्वा मेघवर्णम् आह - “ स्वामिन् ! दाहसाध्या कृता रिपुगुहा ।
+3303,6,स्मरन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः सर्वे ते दिवान्धा रक्ताक्षवाक्यानि स्मरन्तः द्वारस्य आवृतत्वात् अनिःसरन्तः गुहामध्ये कुम्भीपाकन्यायम् आपन्नाः मृताः च ।
+3303,9,अनिःसरन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः सर्वे ते दिवान्धा रक्ताक्षवाक्यानि स्मरन्तः द्वारस्य आवृतत्वात् अनिःसरन्तः गुहामध्ये कुम्भीपाकन्यायम् आपन्नाः मृताः च ।
+3402,5,भक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः असौ नैरन्तर्येण मण्डूकान् भक्षयन् कतिपयैः अहोभिः बलवान् संवृत्तः ।
+3423,3,पश्यतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तस्य पश्यतः गृहीत्वा तत्सकलम् देव्या आयतनाभिमुखी प्रतस्थे ।
+3433,4,प्रविशन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ अन्येद्युः तम् प्रविशन्तम् अभ्याशगतम् दृष्टवा केशैः गूहीत्वा लगुडपार्ष्णिप्रभृतिप्रहारैः तावत् अताडयत् यावत् असौ पञ्चत्वम् आप ।
+3566,1,समुत्पन्नेषु,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,समुत्पन्नेषु कार्येषु बुद्धिः यस्य न हीयते ।
+3584,6,विनिःश्वसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अपूजितः अतिथिः यस्य गृहात् याति विनिःश्वसन् ।
+3824,20,समीक्षमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,गोधा अपि तत् वचनात् गङ्गदत्तम् द्रुततरम् अन्विष्य आह – “ भद्र गङ्गदत्त ! सः तव सुहृत् प्रियदर्शनः तव मार्गम् समीक्षमाणः तिष्ठति ।
+3850,5,अन्वेषयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,” तत् आकर्ण्य श्रृगालः अन्वेषयन् कञ्चित् समीपवर्त्तिनम् ग्रामम् आसादितवान् ।
+3851,8,आस्वादयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत्र लम्बकर्णः नाम गर्दभः तडागोपान्ते प्रविरलदूर्वाङ्कुरान् कृच्छ्रात् आस्वादयन् दृष्टः ।
+3858,6,अनुभवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत्र आगत्य मया सह सुभाषितगोष्ठीसुखम् अनुभवन् तिष्ठ ।
+3891,13,चरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तथा अनुष्ठिते श्रृगालः अपि यावत् रासभमार्गेण गच्छति , तावत् तत्र एव स्थाने चरन् दृष्टः ।"
+3894,3,प्रहसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् श्रुत्वा प्रहसन् श्रृगालः आह –” भद्र ! रासभीः त्वाम् आयान्तम् दृष्ट्वा सानुरागम् आलिङ्गितुम् समुत्थिता ।
+3894,11,आयान्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् श्रुत्वा प्रहसन् श्रृगालः आह –” भद्र ! रासभीः त्वाम् आयान्तम् दृष्ट्वा सानुरागम् आलिङ्गितुम् समुत्थिता ।
+3896,7,स्थातुम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सा पुनः न शक्ता त्वाम् विना स्थातुम् ।
+3911,1,जानन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,जानन् अपि नरः दैवात्प्रकरोति विगर्हितम् ।
+3960,2,भ्रमतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,वने भ्रमतः अपि तस्य रविः अस्तम् गतः ।
+3962,12,जीवन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः च बालकः अयम् इति अवधार्य्य , यत्नेन दंष्ट्रामध्यगतम् कृत्वा सिंह्यै जीवन्तम् एव समर्पितवान् ।"
+3978,5,भ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ कदाचित् तत्र वने भ्रमन् अरण्यगजः समायातः ।
+3992,11,निर्भर्त्सयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि तदाकर्ण्य कोपाविष्टमनाः प्रस्फुरिताधरपल्लवः ताम्रलोचनः त्रिशिखाम् भ्रकुटिम् कृत्वा तौ निर्भर्त्सयन् परुषतरवचनानि उवाच ।
+4019,7,कुर्वाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सा अपि प्रतिदिनम् कुटुम्बेन सह कलहम् कुर्वाणा न विश्राम्यति ।
+4023,3,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अतिवल्लभतया विषादम् कुर्वन् यावत् विलपति , तावत् आकाशे वाचम् श्रृणोति ।"
+4031,5,खेलयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तस्याम् पुष्पवाटिकायाम् पङ्गुररघट्टम् खेलयन् दिव्यगिरा सङ्गीम् उद्गिरति ।
+4051,5,कुर्वन्ती,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः सा ब्राह्मणी विलापम् कुर्वन्ती राजपुरुषानुपदम् एव तत्र आगता , राज्ञा पृष्टा – “ कः वृत्तान्तः ? ” इति ।"
+4054,18,भुञ्जाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत् श्रुत्वा राजा अब्रवीत् – “ ब्राह्मणि ! त्वम् मे भगिनी , ग्रामद्वयम् गृहीत्वा भर्त्रा सह भोगान् भुञ्जाना सुखेन तिष्ठः ।"
+4055,11,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"” अथ सः ब्राह्मणः देववशात् केन अपि साधुना कूपात् उत्तारितः परिभ्रमन् तत् एव नगरम् आयातः , तया दुष्टभार्य्यया दृष्टः राज्ञे निवेदितः च – “ राजन् ! अयम् मम भर्त्तुः वैरी समायातः ।"
+4075,6,परितोष्यमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सा च अतीव वल्लभा अनेकप्रकारम् परितोष्यमाणा अपि न प्रसीदति ; ब्रवीति च भर्त्ता – ” भद्रे , येन प्रकारेण तुष्यसि तम् वद ।"
+4080,8,प्रसाद्यमाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ नन्दस्य भार्या अपि तथैव रुष्टा , प्रसाद्यमाना अपि न तुष्यति ।"
+4083,17,धावितः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"” सा अब्रवीत् - ” यदि खलीनम् मुखे प्रक्षिप्य अहम् तव पृष्ठे समारुह्य त्वाम् धावयामि , धावितः तु यदि अश्ववत् ह्रेषसे तदा प्रसन्ना भवामि ।"
+4099,2,रक्ष्यमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सुगुप्तम् रक्ष्यमाणः अपि दर्शयन् दारुणम् वपुः ।
+4099,4,दर्शयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सुगुप्तम् रक्ष्यमाणः अपि दर्शयन् दारुणम् वपुः ।
+4107,5,परिभ्रमता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तेन रजकेन अटव्याम् परिभ्रमता मृतव्याघ्रः दृष्टः , चिन्तितम् च – “ अहो ! शोभनम् आपतितम् ।"
+4111,2,गच्छता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् गच्छता कालेन सः रासभः पीवरतनुः जातः ।
+4116,7,रक्ष्यमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अतः अहम् ब्रवीमि – “ सुगुप्तः रक्ष्यमाणः अपि ” इत्यादि ।
+4117,5,वदतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ एवम् तेन सह वदतः मकरस्य जलचरेण एकेन आगत्य अभिहितम् – “ भो मकरः ! त्वदीया भार्या अनशनोपविष्टा , त्वयि चिरयति प्रणयाभिभवात् विपन्ना ।"
+4124,5,प्रहसन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"” तत् श्रुत्वा वानरः प्रहसन् प्रोवाच – “ भोः ! ज्ञातम् मया प्रथमम् एव यत् त्वम् स्त्रीवश्यः/NP, स्त्रीजितः च ।"
+4164,2,परपुरुषान्वेषमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,केवलम् परपुरुषान्वेषमाणा परिभ्रमति ।
+4176,3,व्रजतोः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् तयोः व्रजतोः योजनद्वयमात्रेण अग्रतः काचित् नदी समुपस्थिता ।
+4191,5,अवलोकयन्ती,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सा श्रृगालिका व्यर्थश्रमा गृध्रम् अवलोकयन्ती , तया नग्निकया सस्मितम् अभिहिता -"
+4199,3,कथयतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् तस्य कथयतः पुनः अन्येन जलचरेण आगत्य निवेदितम् यद् – “ अहो , त्वदीयम् गृहम् अपि अपरेण महामकरेण गृहीतम् ।"
+4251,7,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् रथकारः अपि नित्यम् एव उष्ट्रीकरभव्यापारम् कुर्वन् सुखेन तिष्ठति ।
+4255,17,वादयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः तैः कलभैः अभिहितम् – “ अहो , मन्दमतिः अयम् दासेरकः यथा यूथाद्भ्रष्टः पृष्ठे स्थित्वा घण्टाम् वादयन् आगच्छति ।"
+4258,15,वादयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ एकदा तैः निषिद्धः सन् अपि सः तत् वचने कर्णम् अदत्त्वा एव मदातिरेकात् घण्टाम् वादयन् वनम् प्रविष्टः ।
+4259,4,गाहमानस्य,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,इत्थम् तस्य तद्वनम् गाहमानस्य तत्रस्थः कश्चित् सिंहः घण्टारवम् आकर्ण्य शब्दानुसारेण दृष्टिम् निपात्य अवलोकयति - यत् उष्ट्रीदासेरकाणाम् यूथम् गच्छति ।
+4260,8,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः तु पुनः प्रतिदिवसम् इव पृष्ठे क्रीडाम् कुर्वन् वल्लरीः चरन् यावत् तिष्ठति , तावत् अन्ये दासेरकाः पानीयम् पीत्वा स्वगृहे गताः ।"
+4260,10,चरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः तु पुनः प्रतिदिवसम् इव पृष्ठे क्रीडाम् कुर्वन् वल्लरीः चरन् यावत् तिष्ठति , तावत् अन्ये दासेरकाः पानीयम् पीत्वा स्वगृहे गताः ।"
+4262,8,कुर्वन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः यूथात् भ्रष्टः मन्दम् मन्दम् बृहत् शब्दम् कुर्वन् यावत् कियत् दूरम् गच्छति , तावत् तत् शब्दानुसारी सिंहः अपि क्रमम् कृत्वा निभृतः अग्रे व्यवस्थितः ।"
+4262,22,अग्रे,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः यूथात् भ्रष्टः मन्दम् मन्दम् बृहत् शब्दम् कुर्वन् यावत् कियत् दूरम् गच्छति , तावत् तत् शब्दानुसारी सिंहः अपि क्रमम् कृत्वा निभृतः अग्रे व्यवस्थितः ।"
+4279,5,जीवन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,हतः त्वम् प्राप्स्यसि स्वर्गम् जीवन् गृहम् अथो यशः ।
+4280,1,युध्यमानस्य,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,युध्यमानस्य ते भावि गुणद्वयम् अनुत्तमम् ॥
+4290,7,विचरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अत्र अवसरे इतः च इतः च विचरन् कश्चित् सिंहः तत्र एव प्रदेशे समाययौ ।
+4304,5,शिखिभुक्तिमुक्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,न श्वेतभावम् उज्झति शङ्खः शिखिभुक्तिमुक्तः अपि ” ॥
+4319,2,गच्छता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तेन गच्छता मम समादिष्टम् – “ यदि कश्चित् इह व्याघ्रः समायाति तर्हि त्वया सुगुप्तम् माम् आवेदनीयम् , येन वनम् इदम् मया निर्व्याघ्रः कर्त्तव्यम् ।"
+4369,14,भक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत्र च कस्मिंश्चित् पुरे कस्यचित् गृहमेधिनः गृहिण्याः प्रमादेन प्रतिदिनम् गृहम् प्रविश्य विविध अन्नानि भक्षयन् पराम् तृप्तिम् गच्छति परम् तत् गृहात् बहिः निरगमत् , अन्यैः मदोद्धतसारमेयैः सर्वदिक्षु परिवृत्य सर्वाङ्गम् दंष्ट्राभिः विदार्यते ।"
+4396,4,कुर्वतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तस्य च धर्मार्थकाममोक्षकर्माणि कुर्वतः विधिवशाद् धनक्षयः सञ्जातः ।
+4425,7,गर्जन्तम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,लघुः अयम् आह न लोकः कामम् गर्जन्तम् अपि पतिम् पयसाम् ।
+4435,4,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ प्रातः प्रबुद्धः सन् स्वप्नम् स्मरन् चिन्ताचक्रम् आरुढः तिष्ठति - “ अहो , सत्यः अयम् स्वप्नः किम् वा असत्यः भविष्यति , न ज्ञायते ।"
+4435,6,स्मरन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ प्रातः प्रबुद्धः सन् स्वप्नम् स्मरन् चिन्ताचक्रम् आरुढः तिष्ठति - “ अहो , सत्यः अयम् स्वप्नः किम् वा असत्यः भविष्यति , न ज्ञायते ।"
+4451,3,चिन्तयतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,“ एवम् चिन्तयतः महता कष्टेन निशा व्यतिचक्राम ।
+4469,25,भ्रमन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः आह - “ भोः श्रावक ! धर्मज्ञः अपि किम् एवम् वदसि , किम् वयम् ब्राह्मणसमानाः यत् आमन्त्रणम् करोषि ? वयम् सदैव तत् कालपरिचर्यया भ्रमन्तः भक्तिभाजम् श्रावकम् अवलोक्य तस्य गृहे गच्छामः ।"
+4490,3,ताड्यमाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ते अपि ताड्यमाना एके मृताः , अन्ये भिन्नमस्तकाः फूत्कर्त्तुम् उपचक्रमिरे ।"
+4492,16,पलायमाना,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ते च सर्वे तत् आदेशकारिणः तत् सहिता वेगात् तत् गृहम् गताः यावत् पश्यन्ति तावत् रुधिरप्लावितदेहाः पलायमाना नग्नका दृष्टाः ।
+4536,6,प्रलपन्ती,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् सा नकुलम् व्यापाद्य यावत् प्रलपन्ती गृहे आगच्छति तावत् सुतः तथा एव सुप्तः तिष्ठति ।
+4578,3,गच्छन्तः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् क्रमेण गच्छन्तः अवन्तीम् प्राप्ताः ।
+4639,4,गच्छतोः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तयोः अपि गच्छतोः एकस्य अग्रे वर्तिः पपात ।
+4650,7,गच्छन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"“ तथा अनुष्ठिते , सः अपि गच्छन् एकाकी , ग्रीष्मार्कप्रतापसन्तप्ततनुः पिपासाकुलितः सिद्धिमार्गच्युत इतः च इतः च बभ्राम ।"
+4651,2,भ्राम्यन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ भ्राम्यन् , स्थलोपरि पुरुषैकम् रुधिरप्लावितगात्रम् भ्रमच्चक्रमस्तकम् अपश्यत् ।"
+4652,16,भ्रमता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः द्रुततरम् गत्वा तम् अवोचत् - “ भोः , कः भवान् ? किम् एव चक्रेण भ्रमता शिरसि तिष्ठसि ? तत् कथय मे यदि कुत्रचित् जलम् अस्ति ।"
+4654,3,प्रवदतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् तस्य प्रवदतः तत् चक्रम् तत्क्षणात् तस्य शिरसः ब्राह्मणमस्तके चटितम् ।
+4676,18,भ्रमता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तस्मिन् चिरयति सः सुवर्णसिद्धिः तस्य अन्वेषणपरः तत् पदपङ्क्त्या यावत् किञ्चिद् वनान्तरम् आगच्छति , तावत् रुधिरप्लावितशरीरः तीक्ष्णचक्रेण मस्तके भ्रमता सवेदनः क्वणन् उपविष्टः तिष्ठति इति ददर्श ।"
+4676,20,क्वणन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तस्मिन् चिरयति सः सुवर्णसिद्धिः तस्य अन्वेषणपरः तत् पदपङ्क्त्या यावत् किञ्चिद् वनान्तरम् आगच्छति , तावत् रुधिरप्लावितशरीरः तीक्ष्णचक्रेण मस्तके भ्रमता सवेदनः क्वणन् उपविष्टः तिष्ठति इति ददर्श ।"
+4683,5,विगर्हयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् श्रुत्वा असौ तम् विगर्हयन् इदम् आह - “ भो ! निषिद्धः त्वम् मया अनेकशः न श्रृणोषि मे वाक्यम् ।
+4767,12,नीयमानम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एतत् कथयित्वा तत् पत्रस्य उपरि पतितः यावत् नद्या नीयते तावत् तम् नीयमानम् अवलोक्य अन्येन पण्डितेन केशान्तम् गृहीत्वा उक्तम् -
+4780,9,हास्यमानाः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् ते त्रयः अपि पण्डिताः क्षुत्क्षामकण्ठाः , लोकैः हास्यमानाः ततः स्थानात् स्वदेशम् गताः ” ।"
+4781,9,अजानन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सुवर्णसिद्धिः आह - “ यत् त्वम् लोकव्यवहारम् अजानन् मया वार्यमाणः अपि न स्थितः ततः ईदृशीम् अवस्थाम् उपगतः ।
+4781,11,वार्यमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ सुवर्णसिद्धिः आह - “ यत् त्वम् लोकव्यवहारम् अजानन् मया वार्यमाणः अपि न स्थितः ततः ईदृशीम् अवस्थाम् उपगतः ।
+4788,5,सुरक्षितम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अरक्षितं तिष्ठति दैवरक्षितम् , सुरक्षितम् दैवहतम् विनश्यति ।"
+4855,4,पर्यटतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तस्य रात्रौ पर्यटतः , कदाचित् शृगालेन सह मैत्री संजाता ।"
+4891,7,वदन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"तत् कथम् भगिनीसुत ! माम् अनभिज्ञम् वदन् विनारयसि ? शृगालः आह - माम ! यदि एवम् , तत् अहम् तावत् वृतेः द्वारस्थितः क्षेत्रपालम् अवलोकयामि/KP, त्वम् पुनः स्वेच्छया गीतम् कुरु ” ।"
+4892,8,घर्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तथा अनुष्ठिते रासभरटनम् आकर्ण्य क्षेत्रपः क्रोधात् दन्तान् घर्षयन् प्रधावितः ।
+4904,5,वार्यमाणः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् भवान् अपि मया वार्यमाणः अपि न स्थितः “ ।
+4913,4,कुर्वतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तस्य कदाचित् पटकर्माणि कुर्वतः सर्वपटकर्मकाष्ठानि भग्नानि ।
+4915,5,भ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः च समुद्रतटे यावत् भ्रमन् प्रयातः , तावत् तत्र शिंशपापादपः तेन दृष्टः ।"
+4919,6,समाश्रित,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तत्र वृक्षे कश्चित् व्यन्तरः समाश्रित आसीत् ।
+4989,4,श्लाघ्यमानस्य,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् सौख्येन स्वजातिमध्ये श्लाघ्यमानस्य कालः यास्यति , लोकद्वयस्य उपार्जना च भविष्यति ।"
+4997,13,मन्यमानैः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः हृष्टमना यावत् गृहम् आगच्छति तावत् लोकैः “ राक्षसः अयम् ” इति मन्यमानैः लगुडपाषाणप्रहारैः ताडितः , मृतः च ।"
+5059,4,वाञ्छन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तत् गृहम् जीवितम् वाञ्छन् दूरतः परिवर्जयेत् ॥
+5082,19,ताड्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तस्मिन् गते अन्यस्मिन् अहनि सः मेषः महानसे प्रविष्टः , यावत् सूपकारेण न अन्यत् किञ्चित् समासादितम् तावत् अर्द्धज्वलितकाष्ठेन ताड्यमानः जाज्वल्यमानशरीरः शब्दायमानः अश्वकुट्याम् प्रत्यासन्नवर्तिन्याम् प्रविष्टः ।"
+5082,21,शब्दायमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ तस्मिन् गते अन्यस्मिन् अहनि सः मेषः महानसे प्रविष्टः , यावत् सूपकारेण न अन्यत् किञ्चित् समासादितम् तावत् अर्द्धज्वलितकाष्ठेन ताड्यमानः जाज्वल्यमानशरीरः शब्दायमानः अश्वकुट्याम् प्रत्यासन्नवर्तिन्याम् प्रविष्टः ।"
+5084,8,ह्रेषायमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"केचित् बन्धनानि त्रोटयित्वा/KKS, अर्धदग्धशरीरा इतः चेतः च ह्रेषायमाणा धावमानाः , सर्वम् अपि जनसमूहम् आकुलीचक्रुः ।"
+5084,9,धावमानाः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"केचित् बन्धनानि त्रोटयित्वा/KKS, अर्धदग्धशरीरा इतः चेतः च ह्रेषायमाणा धावमानाः , सर्वम् अपि जनसमूहम् आकुलीचक्रुः ।"
+5099,6,भ्रमता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तेन वृद्धवानरेण कुत्रचित् पिपासाकुलेन भ्रमता पद्मिनीखण्डमण्डितम् सरः समासादितम् ।
+5112,5,परिभ्रमन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"वानरः अपि रत्नमालाविभूषितकण्ठः वृक्षप्रासादेषु परिभ्रमन् जनैः दृष्टः , पृष्टः च - “ भो यूथप ! भवान् इयन्तम्/A कालम् कुत्र स्थितः ?"
+5138,3,चिरमाणेषु,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तेषु चिरमाणेषु राजा वानरम् आह - “ भो यूथाधिप ! किम् इति चिरायति मे परिजनः ” ?
+5147,10,आयात,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ एतत् आकर्ण्य , राजा कोपाविष्टः पदाति एकाकी यथा आयात मार्गेण निष्क्रान्तः ।"
+5148,4,गते,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ तस्मिन् भूपतौ गते राक्षसः तृप्तः जलात् निष्क्रम्य सानन्दम् इदम् आह -
+5149,2,हतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"“ हतः शत्रुः , कृतम् मित्रम् , रत्नमाला न हारिता ।"
+5149,5,कृतम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"“ हतः शत्रुः , कृतम् मित्रम् , रत्नमाला न हारिता ।"
+5150,2,पिबता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,नालेन पिबता तोयम् भवता साधु वानर ॥
+5156,7,वहन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,यः त्यक्त्वा सापदम् मित्रम् याति निष्ठुरताम् वहन् ।
+5183,6,चिन्तयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"ततः किम् करोमि ” एवम् चिन्तयन् सः अपि तेन खलीनम् मुखे निधाय , कशाघातेन ताडितः ।"
+5191,4,स्मरतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् चिन्तयत इष्टदेवताम् स्मरतः तस्य सः अश्वः वटवृक्षस्य तले निष्क्रान्तः ।
+5198,5,मन्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,वानरः अपि तम् राक्षसाभ्यधिकम् मन्यमानः भयात् न किञ्चित् उक्तवान् ।
+5209,10,विपन्नः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"शास्त्रम् च यस्य उशनसा प्रणीतम् , सः रावणः देववशात् विपन्नः ॥"
+5219,4,अनुभवतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,तस्य कदाचित् विषयसुखम् अनुभवतः त्रिस्तनी कन्या बभूव ।
+5235,3,भ्रमता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एकदा तेन भ्रमता अटव्याम् कश्चित् ब्राह्मणः समासादितः ।
+5239,6,चिन्तयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,ततः तत् श्रुत्वा आत्मनः मोक्षोपायम् चिन्तयन् सरः प्राप्तः ।
+5260,4,क्रियमाणायाम्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् तस्याम् आघोषणायाम् क्रियमाणायाम् महान् कालः व्यतीतः ।
+5262,8,रक्ष्यमाणा,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सा अपि यौवनोन्मुखी सञ्जाता सुगुप्तस्थानस्थिता , यत्नेन रक्ष्यमाणा तिष्ठति ।"
+5286,2,गच्छता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,एवम् गच्छता कालेन त्रिस्तन्याः कुब्जकेन सह विकृतिः समपद्यत ।
+5303,7,परिलिहन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि तत् आकर्ण्य हृष्टमनाः सृक्कणी परिलिहन् द्रुतम् उत्थाय दर्वीम् आदाय प्रमथितुम् आरब्धः ।
+5305,6,मन्यमानः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"असौ अपि अन्धः तम् बहुगुणः मन्यमानः , विशेषात् नेत्राभ्याम् वाष्पग्रहणम् अकरोत् ।"
+5311,4,गूहन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् विचिन्त्य स्वाकारम् गूहन् अन्धवत् कर्म करोति , यथा पुरा ।"
+5313,5,अवलोकयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"सः अपि अन्धः तम् अवलोकयन् अपि यावत् न किञ्चित् शस्त्रम् पश्यति , तावत् कोपव्याकुलमनाः पूर्ववत् शयनम् गत्वा , कुब्जम् चरणाभ्याम् सङ्गृह्य , सामर्थ्यात् स्वमस्तकोपरि भ्रामयित्वा त्रिस्तनीम् हृदये व्यताडयत् ।"
+5330,3,भक्षयन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि भक्षयन् इदम् आह - “ अहो ! बहूनि मया अमृतप्रायाणि समुद्रकल्लोल आहृतानि फलानि भक्षितानि ।
+5333,3,ब्रुवतः,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"एवम् तस्य ब्रुवतः , द्वितीयमुखेन अभिहितम् - “ भोः , यदि एवम् तत् मम अपि स्तोकम् प्रयच्छ , येन अहम् अपि जिह्वासौख्यम् अनुभवामि ” ।"
+5344,3,वदता,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,अथ एवम् वदता तेन अपमानेन तत् फलम् भक्षितम् ।
+5368,2,गच्छन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,"अथ गच्छन् ग्रीष्मोष्मणा सन्तप्तः कश्चित् मार्गस्थम् वृक्षम् आसाद्य , तत्र एव प्रसुप्तः ।"
+5371,7,सन्,KNV,KNV,NV,Kṛdanta participial adjective (target NV definition),High,approve,सः अपि कर्कटः तत्र एव स्थितः सन् सर्पप्राणान् अपाहरत् ।

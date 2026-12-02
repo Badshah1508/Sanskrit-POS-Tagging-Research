@@ -1,0 +1,113 @@
+sentence_id,raw_word,raw_tag,action
+89,"समुत्पन्ना/KN,",PUNC,"split -> समुत्पन्ना(NV) + ,(PU)"
+94,"मित्राणि/NP,",PUNC,"split -> मित्राणि(N) + ,(PU)"
+95,"लोके/NP,",PUNC,"split -> लोके(N) + ,(PU)"
+118,"भिक्षया/NP,",PUNC,"split -> भिक्षया(N) + ,(PU)"
+118,"नृपसेवया/NP,",PUNC,"split -> नृपसेवया(N) + ,(PU)"
+129,"गान्धिकव्यवहारः/NP,",PUNC,"split -> गान्धिकव्यवहारः(N) + ,(PU)"
+129,"निक्षेपप्रवेशः/NP,",PUNC,"split -> निक्षेपप्रवेशः(N) + ,(PU)"
+129,"गौष्ठिककर्म/NP,",PUNC,"split -> गौष्ठिककर्म(N) + ,(PU)"
+130,"कूटतुलामानम्/NP,",PUNC,"split -> कूटतुलामानम्(N) + ,(PU)"
+174,"सिंहः/NP,",PUNC,"split -> सिंहः(N) + ,(PU)"
+174,"काकरवाः/NP,",PUNC,"split -> काकरवाः(N) + ,(PU)"
+190,"आरेभे/KP,",PUNC,"split -> आरेभे(KP) + ,(PU)"
+194,"उपकारकारणाद्/NP,",PUNC,"split -> उपकारकारणाद्(N) + ,(PU)"
+204,"तज्ज्ञा/NP,",PUNC,"split -> तज्ज्ञा(N) + ,(PU)"
+209,"मनुष्यलोके/NP,",PUNC,"split -> मनुष्यलोके(N) + ,(PU)"
+212,"कुनदिका/NP,",PUNC,"split -> कुनदिका(N) + ,(PU)"
+236,"अप्रधानौ/NP,",PUNC,"split -> अप्रधानौ(N) + ,(PU)"
+284,"जनः/NP,",PUNC,"split -> जनः(N) + ,(PU)"
+405,"वेत्रलता/NP,",PUNC,"split -> वेत्रलता(N) + ,(PU)"
+409,"वक्तव्यम्/KN,",PUNC,"split -> वक्तव्यम्(NV) + ,(PU)"
+426,"तिष्ठन्ति/KP,",PUNC,"split -> तिष्ठन्ति(KP) + ,(PU)"
+854,अर्धचन्द्रभागिनः/,NP,strip_trailing_slash -> अर्धचन्द्रभागिनः
+916,॥/PUNC,PUNC,strip -> ॥(PU)
+928,"विष्वक्विलुप्तच्छदः/NV,",PUNC,"split -> विष्वक्विलुप्तच्छदः(A) + ,(PU)"
+930,"द्रुमः/NP,",PUNC,"split -> द्रुमः(N) + ,(PU)"
+1026,दिने/NP,DV,strip_embedded_tag -> दिने(DV)
+1059,भृत्याः।/NP,PUNC,split -> भृत्याः(N) + ।(PU)
+1153,केनापि/,A,strip_trailing_slash -> केनापि
+1180,पर्वणि/NP,DV,strip_embedded_tag -> पर्वणि(DV)
+1184,"क्रमेण/NP,",PUNC,"split -> क्रमेण(N) + ,(PU)"
+1312,शनैः/KV,DV,strip_embedded_tag -> शनैः(DV)
+1312,"प्रस्थितः/KN,",PUNC,"split -> प्रस्थितः(NV) + ,(PU)"
+1313,"ज्ञात्वा/KKS,",PUNC,"split -> ज्ञात्वा(NV) + ,(PU)"
+1315,आगच्छ/KP,DV,strip_embedded_tag -> आगच्छ(DV)
+1324,निपुणतरम्/,NP,strip_trailing_slash -> निपुणतरम्
+1324,एहि/KP,DV,strip_embedded_tag -> एहि(DV)
+1332,"अथवा/A,",PUNC,"split -> अथवा(AVN) + ,(PU)"
+1435,मन्दम्/KV,DV,strip_embedded_tag -> मन्दम्(DV)
+1489,शनैः/KV,DV,strip_embedded_tag -> शनैः(DV)
+1604,उन्नम्य/KKS,DV,strip_embedded_tag -> उन्नम्य(DV)
+1627,शनैः/KV,DV,strip_embedded_tag -> शनैः(DV)
+1641,अपायानाम्/,NP,strip_trailing_slash -> अपायानाम्
+1745,पृथक्/A,DV,strip_embedded_tag -> पृथक्(DV)
+1860,"आत्मशक्त्या/NP,",PUNC,"split -> आत्मशक्त्या(N) + ,(PU)"
+1894,भोः/ASMB,DV,strip_embedded_tag -> भोः(DV)
+1896,अधिकाम्/,NV,strip_trailing_slash -> अधिकाम्
+1944,अचला/,NV,strip_trailing_slash -> अचला
+1981,"अथवा/A,",PUNC,"split -> अथवा(AVN) + ,(PU)"
+2048,किम्/AP,DV,strip_embedded_tag -> किम्(DV)
+2054,"अन्यत्/SN,",PUNC,"split -> अन्यत्(SN) + ,(PU)"
+2065,"अथवा/A,",PUNC,"split -> अथवा(AVN) + ,(PU)"
+2076,एहि/KP,DV,strip_embedded_tag -> एहि(DV)
+2112,"लुब्धकैः/NP,",PUNC,"split -> लुब्धकैः(N) + ,(PU)"
+2152,"दक्षमतिः/NP,",PUNC,"split -> दक्षमतिः(N) + ,(PU)"
+2165,शनैः/KV,DV,strip_embedded_tag -> शनैः(DV)
+2188,"प्रवदतः/KNV,",PUNC,"split -> प्रवदतः(NV) + ,(PU)"
+2192,मन्दम्/KV,DV,strip_embedded_tag -> मन्दम्(DV)
+2201,पदे/NP,DV,strip_embedded_tag -> पदे(DV)
+2242,"आसाद्य/KKS,",PUNC,"split -> आसाद्य(NV) + ,(PU)"
+2244,"खण्डनीयानि/NV,",PUNC,"split -> खण्डनीयानि(A) + ,(PU)"
+2261,"तस्य/SN,",PUNC,"split -> तस्य(SN) + ,(PU)"
+2266,"भार्यया/NP,",PUNC,"split -> भार्यया(N) + ,(PU)"
+2408,समाश्रयः/NP,KN,strip_embedded_tag -> समाश्रयः(KN)
+3160,"च/APY,",PUNC,"split -> च(SAMB) + ,(PU)"
+3257,"करोमि/KP,",PUNC,"split -> करोमि(KP) + ,(PU)"
+3318,"कालान्तरापेक्षिणा/NV,",PUNC,"split -> कालान्तरापेक्षिणा(A) + ,(PU)"
+3573,"अतिथिः/NP,",PUNC,"split -> अतिथिः(N) + ,(PU)"
+3618,"कान्ता/NP,",PUNC,"split -> कान्ता(N) + ,(PU)"
+3749,तत्/A,SN,strip_embedded_tag -> तत्(SN)
+3804,"निष्क्रमणम्/NP,",PUNC,"split -> निष्क्रमणम्(N) + ,(PU)"
+3831,"प्रियदर्शनस्य/NS,",PUNC,"split -> प्रियदर्शनस्य(NS) + ,(PU)"
+3898,"आगच्छ/KP,",PUNC,"split -> आगच्छ(KP) + ,(PU)"
+3938,मध्ये/,NP,strip_trailing_slash -> मध्ये
+3940,"वाजिषु/NP,",PUNC,"split -> वाजिषु(N) + ,(PU)"
+3940,"प्रगुणीक्रियमाणेषु/NV,",PUNC,"split -> प्रगुणीक्रियमाणेषु(A) + ,(PU)"
+3942,युद्धिष्ठिराभिधः/,NP,strip_trailing_slash -> युद्धिष्ठिराभिधः
+3963,सत्त्वम्/,NP,strip_trailing_slash -> सत्त्वम्
+3975,मम/,SN,strip_trailing_slash -> मम
+4002,त्त्वाम्/,SN,strip_trailing_slash -> त्त्वाम्
+4124,"स्त्रीवश्यः/NP,",PUNC,"split -> स्त्रीवश्यः(N) + ,(PU)"
+4141,विषमया/,NV,strip_trailing_slash -> विषमया
+4163,"अन्यचित्ता/NV,",PUNC,"split -> अन्यचित्ता(A) + ,(PU)"
+4226,"अहो/ABS,",PUNC,"split -> अहो(AVU) + ,(PU)"
+4244,"करभग्रहणाय/NP,",PUNC,"split -> करभग्रहणाय(N) + ,(PU)"
+4244,"रक्षणीयौ/NP,",PUNC,"split -> रक्षणीयौ(N) + ,(PU)"
+4413,"सरः/NP,",PUNC,"split -> सरः(N) + ,(PU)"
+4420,"आढ्ये/NP,",PUNC,"split -> आढ्ये(N) + ,(PU)"
+4464,"पुमान्/NP,",PUNC,"split -> पुमान्(N) + ,(PU)"
+4476,पुस्तकानाम्/,NP,strip_trailing_slash -> पुस्तकानाम्
+4520,"अपि/A,",PUNC,"split -> अपि(AVN) + ,(PU)"
+4557,"च/APY,",PUNC,"split -> च(SAMB) + ,(PU)"
+4562,"मान/NP,",PUNC,"split -> मान(N) + ,(PU)"
+4684,"अपि/A,",PUNC,"split -> अपि(AVN) + ,(PU)"
+4684,"अपि/A,",PUNC,"split -> अपि(AVN) + ,(PU)"
+4846,"गीतेन/NP,",PUNC,"split -> गीतेन(N) + ,(PU)"
+4891,"अवलोकयामि/KP,",PUNC,"split -> अवलोकयामि(KP) + ,(PU)"
+4975,"वने/NP,",PUNC,"split -> वने(N) + ,(PU)"
+4977,"लङ्केश्वरं/NP,",PUNC,"split -> लङ्केश्वरं(N) + ,(PU)"
+5043,"पश्यति/KP,",PUNC,"split -> पश्यति(KP) + ,(PU)"
+5084,"त्रोटयित्वा/KKS,",PUNC,"split -> त्रोटयित्वा(NV) + ,(PU)"
+5112,इयन्तम्/A,SN,strip_embedded_tag -> इयन्तम्(SN)
+5117,ते/,SN,strip_trailing_slash -> ते
+5140,"वैरम/NP,",PUNC,"split -> वैरम(N) + ,(PU)"
+5185,"गत्वा/KKS,",PUNC,"split -> गत्वा(NV) + ,(PU)"
+5220,"श्रुत्वा/KKS,",PUNC,"split -> श्रुत्वा(NV) + ,(PU)"
+5240,"कृत्वा/KKS,",PUNC,"split -> कृत्वा(NV) + ,(PU)"
+5240,"आगच्छामि/KP,",PUNC,"split -> आगच्छामि(KP) + ,(PU)"
+5242,"गच्छामि/KP,",PUNC,"split -> गच्छामि(KP) + ,(PU)"
+5271,"आचारचिन्ता/NP,",PUNC,"split -> आचारचिन्ता(N) + ,(PU)"
+5284,"आसाद्य/KKS,",PUNC,"split -> आसाद्य(NV) + ,(PU)"
+5284,"कैवर्तदर्शिते/NP,",PUNC,"split -> कैवर्तदर्शिते(N) + ,(PU)"
+5365,"ज्ञात्वा/KKS,",PUNC,"split -> ज्ञात्वा(NV) + ,(PU)"

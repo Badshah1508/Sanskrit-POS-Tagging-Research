@@ -1,0 +1,14 @@
+{
+  "run_id": "obj2_fs_indicbert_b100_s42",
+  "objective": "Objective_2_FewShot",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "model_key": "indicbert",
+  "budget": 100,
+  "seed": 42,
+  "annotated_sentences": 100,
+  "annotated_tokens": 939,
+  "train_time_sec": 30.73,
+  "inference_time_sec": 1.65,
+  "checkpoint_retained": false
+}

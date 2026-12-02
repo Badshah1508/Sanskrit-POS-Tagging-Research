@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_xlm_roberta_oversampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "technique": "oversampling",
+  "train_time_sec": 425.31,
+  "inference_time_sec": 2.82,
+  "checkpoint_retained": false
+}

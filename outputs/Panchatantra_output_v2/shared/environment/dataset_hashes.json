@@ -1,0 +1,14 @@
+{
+  "panchatantra_train.json": "e0afa7f900bddfd3618fe926565deb5dc1f38a295f2a223aaf49d1348b85ae53",
+  "panchatantra_train.csv": "eb33b671f92a3413babddaa2837b343f9aef2239a0934bcea35881c0ffbc62e8",
+  "panchatantra_validation.json": "f833cb7dd0dbecbe96e1c321ae7c5aa08a821673749b91a23fe8c244108dfca5",
+  "panchatantra_validation.csv": "98e18cef8af9519962aa38b1b52ca2ef646b1f444959feb64e0928a96af36873",
+  "panchatantra_test.json": "a394f6511d75de75bd5d64f490c70131bf0a5d5952e7fd1545ea6c05da2ef4f1",
+  "panchatantra_test.csv": "04db1bbe91746c8ab9e8b665e3471ff6c29afa57d746f2300307b179133223f5",
+  "news_adaptation_pool.json": "7460072e8334f0553ed803a8230cd055c15591bb2f464a6ef8a9cc529cb7fd05",
+  "news_adaptation_pool.csv": "cb6e532f2dd3b7eb70b997144946d13bbaf68d4066a7a4c1a27dc1a25dab7e43",
+  "news_validation.json": "5cf7ecacde6ab21f21a937b3710666637148bdb28eda9727a5250c86d58aae61",
+  "news_validation.csv": "b993a14745663139fc94903af6429b6275f07fb893ec5ab568421945cc8d5966",
+  "news_test_locked.json": "98fb7e1e6928825b43d87ca197aedd6033005de740a047883d289353aafd1e38",
+  "news_test_locked.csv": "23b186a89add06e67f4da614dc8fa869eee2f0d79acfc060575d183b56f25977"
+}

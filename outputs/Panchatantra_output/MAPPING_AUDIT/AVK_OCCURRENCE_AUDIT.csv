@@ -1,0 +1,877 @@
+sentence_id,word_number,token,source_tag,current_target_tag,proposed_target_tag,grammatical_justification,confidence,decision,sentence
+8,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वेदाः तीर्थानि यज्ञाः गणवसुमुनयः पान्तु नित्यग्रहाः च ॥
+11,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,चाणक्याय च विदुषे नमः अस्तु नयशास्त्रकर्तृभ्यः ॥
+26,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वरम् जातः प्रेतः वरम् अपि च कन्या एव जनिता ॥
+27,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वरम् वन्ध्या भार्या वरम् अपि च गर्भेषु वसति
+28,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,न च अविद्वान् रुपद्रविणगुणयुक्तः अपि तनयः ॥
+37,3,यदि,AVK,AVN,SAMB,Clausal/discourse conjunction (यदि),High,approve,तेन अम्बा यदि सुतिनी वद वन्ध्या कीदृशी भवति ॥
+40,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अत्र च मद्दत्ताम् वृत्तिम् भुञ्जानानाम् पण्डितानाम् पञ्चशती तिष्ठति ॥
+43,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,एवम् च ततः धर्मार्थकामशास्त्राणि ज्ञायन्ते ॥
+49,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+50,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अनन्तपारम् किल शब्दशास्त्रम् स्वल्पम् तथा आयुः बहवः च विघ्नाः ॥
+66,1,किन्तु,AVK,AVN,SAMB,Clausal/discourse conjunction (किन्तु),High,approve,किन्तु त्वत्प्रार्थनासिद्ध्यर्थम् सरस्वतीविनोदम् करिष्यामि ।
+71,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,विष्णुशर्मा अपि तान् आदाय तदर्थम् मित्रभेदमित्रप्राप्तिकाकोलूकीय लब्धप्रणाशापरीक्षितकारकाणि च इति पञ्चतन्त्राणि रचयित्वा पाठिताः ते राजपुत्राः ।
+72,6,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,ते अपि तानि अधीत्य मासषट्केन यथा उक्ताः संवृत्ताः ।
+75,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अधीते यः इदम् नित्यम् नीतिशास्त्रम् श्रृणोति च ।
+83,2,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,"अथ अतः प्रारभ्यते मित्रभेदः नाम प्रथमम् तन्त्रम् , यस्य अयम् आदिमः श्लोकः -"
+89,15,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तस्य कदाचित् रात्रौ शय्यारूढस्य चिन्ता समुत्पन्ना/KN, यत् प्रभूते अपि वित्ते अर्थोपायाः चिन्तनीयाः , कर्तव्याः च इति ।"
+95,9,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यस्य अर्थाः सः पुमान् लोके/NP, यस्य अर्थाः सः च पण्डितः ॥"
+107,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वन्द्यते यत् अवन्द्यः अपि सः प्रभावः धनस्य च ॥
+118,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः च अर्थः पुरुषाणाम् षड्भिः उपायैः भवति – भिक्षया/NP, नृपसेवया/NP, कृषिकर्मणा , विद्योपार्जनेन , व्यवहारेण , वणिक्कर्मणा वा ।"
+120,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+125,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उपायानाम् च सर्वेषाम् उपायः पण्यसंग्रहः ।
+128,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत् च वाणिज्यम् सप्तविधम् अर्थागमाय स्यात् ।
+144,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+145,4,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,पूर्णापूर्णैः मानैः परिचितजनवञ्चनम् तथा नित्यम् ।
+147,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+152,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तस्य च मङ्गलवृषभौ संजीवकनन्दकनामानौ गृहोत्पन्नौ धूर्वोढारौ स्थितौ ।
+155,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तदर्थम् च स्नेहार्द्रहृदयः त्रिरात्रं प्रयाणभङ्गम् अकरोत् ।
+157,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+167,20,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तत्र मरकतसदृशानि बालतृणाग्राणि भक्षयन् कतिपयैः अहोभिः हरवृषभः इव पीनः ककुद्मान् बलवान् च संवृत्तः , प्रत्यहम् वल्मीकशिखराग्राणि श्रृङ्गाभ्याम् विदारयन् प्रगर्जः च आस्ते ।"
+176,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तौ च परस्परम् मन्त्रयतः ।
+179,14,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,करटक आह - “ भद्र ! किम् आवयोः अनेन व्यापारेण ? ” उक्तम् च यतः -
+186,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च ये कर्मकराः स्थापत्यादयाः ते मध्याह्नवेलायाम् आहारार्थम् नगरमध्ये गच्छन्ति ।
+190,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"एकः च तेषाम् प्रत्यासन्नमृत्युः चापल्यात् तस्मिन् अर्धस्फोटिते स्तम्भे उपविश्य पाणिभ्याम् कीलकम् संगृह्य यावत् उत्पाटयितुम् आरेभे/KP, तावत् तस्य स्तम्भमध्यगतवृषणस्य स्वस्थानात् चलितकीलकेन यत् वृत्तम् तत् प्राक् एव निवेदितम् ।"
+190,13,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"एकः च तेषाम् प्रत्यासन्नमृत्युः चापल्यात् तस्मिन् अर्धस्फोटिते स्तम्भे उपविश्य पाणिभ्याम् कीलकम् संगृह्य यावत् उत्पाटयितुम् आरेभे/KP, तावत् तस्य स्तम्भमध्यगतवृषणस्य स्वस्थानात् चलितकीलकेन यत् वृत्तम् तत् प्राक् एव निवेदितम् ।"
+190,16,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"एकः च तेषाम् प्रत्यासन्नमृत्युः चापल्यात् तस्मिन् अर्धस्फोटिते स्तम्भे उपविश्य पाणिभ्याम् कीलकम् संगृह्य यावत् उत्पाटयितुम् आरेभे/KP, तावत् तस्य स्तम्भमध्यगतवृषणस्य स्वस्थानात् चलितकीलकेन यत् वृत्तम् तत् प्राक् एव निवेदितम् ।"
+190,21,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"एकः च तेषाम् प्रत्यासन्नमृत्युः चापल्यात् तस्मिन् अर्धस्फोटिते स्तम्भे उपविश्य पाणिभ्याम् कीलकम् संगृह्य यावत् उत्पाटयितुम् आरेभे/KP, तावत् तस्य स्तम्भमध्यगतवृषणस्य स्वस्थानात् चलितकीलकेन यत् वृत्तम् तत् प्राक् एव निवेदितम् ।"
+190,23,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"एकः च तेषाम् प्रत्यासन्नमृत्युः चापल्यात् तस्मिन् अर्धस्फोटिते स्तम्भे उपविश्य पाणिभ्याम् कीलकम् संगृह्य यावत् उत्पाटयितुम् आरेभे/KP, तावत् तस्य स्तम्भमध्यगतवृषणस्य स्वस्थानात् चलितकीलकेन यत् वृत्तम् तत् प्राक् एव निवेदितम् ।"
+193,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+197,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,किम् च –
+201,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+201,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+202,1,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् जीव्यते क्षणम् अपि प्रथितम् मनुष्यैः
+205,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,काकः अपि जीवति चिरः च बलिम् च भुङ्क्ते ॥
+205,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,काकः अपि जीवति चिरः च बलिम् च भुङ्क्ते ॥
+207,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यः न आत्मना न च परेण च बन्धुवर्गे ,"
+208,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,दीने दयाम् न कुरुते न च मर्त्यवर्गे ।
+210,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,काकः अपि जीवति चिरम् च बलिम् च भुङ्क्ते ॥
+210,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,काकः अपि जीवति चिरम् च बलिम् च भुङ्क्ते ॥
+215,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,किम् च -
+217,8,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,आरोहति न यः स्वस्य वंशस्य अग्रे ध्वजः यथा ॥
+220,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,जातः तु गण्यते सः अत्र यः स्फुरेत् च श्रियाधिकः ॥
+222,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,किम् च -
+226,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+226,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+237,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+239,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,न केवलम् असम्मानम् लभते च विडम्बनम् ॥
+241,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+241,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+242,2,तत्र,AVK,AVN,AVP,Locative/temporal adverb (तत्र) tagged under AVK,High,contextual_mapping,वचः तत्र प्रयोक्तव्यम् यत्र उक्तम् लभते फलम् ।
+242,4,यत्र,AVK,AVN,AVP,Locative/temporal adverb (यत्र) tagged under AVK,High,contextual_mapping,वचः तत्र प्रयोक्तव्यम् यत्र उक्तम् लभते फलम् ।
+243,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,स्थायी भवति च अत्यन्तम् रागः शुक्लपटे यथा ” ॥
+249,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,यतः उक्तम् च -
+255,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+260,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सेवावृत्तिविदाम् च एव न आश्रयः पार्थिवम् विना ॥
+262,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ये जात्यादिमहोत्साहात् नरेन्द्रान् न उपयान्ति च ।
+274,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,धवलानि आतपत्राणि वाजिनः च मनोरमाः ।
+275,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सदा मत्ताः च मातङ्गाः प्रसन्ने सति भूपतौ ॥
+282,11,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सः अब्रवीत् - “ ज्ञेयम् किम् अत्र ? यतः उक्तम् च -
+286,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+286,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+287,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आकारैः इङ्गितैः गत्या चेष्टया भाषणेन च ।
+288,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,नेत्रवक्त्रविकारैः च लक्ष्यन्ते अन्तर्गतम् मनः ॥
+290,11,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तत् अद्य एनम् भयाकुलम् प्राप्य स्वबुद्धिप्रभावेण निर्भयम् कृत्वा , वशीकृत्य च निजाम् साचिव्यपदवीम् समासादयिष्यामि ।"
+294,16,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,सः अब्रवीत् - “ कथम् अहम् सेवानभिज्ञः ? मया हि तातोत्सङ्गे क्रीडता अभ्यागतसाधूनाम् नीतिशास्त्रम् पठताम् यत् श्रुतम् सेवाधर्मस्य सारभूतम् तद् हृदि स्थापितम् ।
+294,20,तद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तद्),High,approve,सः अब्रवीत् - “ कथम् अहम् सेवानभिज्ञः ? मया हि तातोत्सङ्गे क्रीडता अभ्यागतसाधूनाम् नीतिशास्त्रम् पठताम् यत् श्रुतम् सेवाधर्मस्य सारभूतम् तद् हृदि स्थापितम् ।
+295,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,श्रूयताम् तत् च इदम् -
+297,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,शूरः च कृतविद्यः च यः च जानाति सेवितुम् ॥
+317,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,राजमातरि देव्यान् च कुमारे मुख्यमन्त्रिणि ।
+324,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वस्त्राद्यम् च दधाति अङ्गे सः भवेत् राजवल्लभः ॥
+348,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,न निन्दाम् न विवादम् च सः भवेत् राजवल्लभः ॥
+356,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपायसन्दर्शनजाम् विपत्तिम् उपायसन्दर्शनजान् च सिद्धिम् ।
+362,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,न च अहम् अप्राप्तकालम् वक्ष्ये ।
+365,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,लभते बह्ववज्ञानम् अपमानम् च पुष्कलम् ॥
+371,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+373,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सुदुष्टाः मन्त्रसाध्याः च राजानः पन्नगा इव ॥
+388,1,किन्तु,AVK,AVN,SAMB,Clausal/discourse conjunction (किन्तु),High,approve,किन्तु -
+392,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,भर्त्तुः चित्तानुवर्तित्वम् सुवृत्तम् च अनुजीविनाम् ।
+393,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,राक्षसाः च अपि गृह्यन्ते नित्यम् छन्दानुवर्तिभिः ॥
+393,3,अपि,AVK,AVN,SAMB,Clausal/discourse conjunction (अपि),High,approve,राक्षसाः च अपि गृह्यन्ते नित्यम् छन्दानुवर्तिभिः ॥
+396,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत् दानस्य च शंसा अमन्त्रतन्त्रम् वशीकरणम् ॥
+399,5,यदि,AVK,AVN,SAMB,Clausal/discourse conjunction (यदि),High,approve,करटकः आह - “ यदि एवम् अभिमतम् तर्हि शिवाः ते पन्थानः सन्तु ।
+399,8,तर्हि,AVK,AVN,SAMB,Clausal/discourse conjunction (तर्हि),High,approve,करटकः आह - “ यदि एवम् अभिमतम् तर्हि शिवाः ते पन्थानः सन्तु ।
+401,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च -
+402,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अप्रमादः च कर्तव्यः त्वया राज्ञः समाश्रये ।
+409,5,यद्यपि,AVK,AVN,SAMB,Clausal/discourse conjunction (यद्यपि),High,approve,"दमनकः आह - “ यद्यपि न किंचित् देवपादानाम् अस्माभिः प्रयोजनम् , तथापि भवताम् प्राप्तकालम् वक्तव्यम्/KN, यत् उत्तममध्यमाधमैः सर्वैः अपि राज्ञाम् प्रयोजनम् ।"
+409,12,तथापि,AVK,AVN,SAMB,Clausal/discourse conjunction (तथापि),High,approve,"दमनकः आह - “ यद्यपि न किंचित् देवपादानाम् अस्माभिः प्रयोजनम् , तथापि भवताम् प्राप्तकालम् वक्तव्यम्/KN, यत् उत्तममध्यमाधमैः सर्वैः अपि राज्ञाम् प्रयोजनम् ।"
+410,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+414,9,यद्यपि,AVK,AVN,SAMB,Clausal/discourse conjunction (यद्यपि),High,approve,"तथा वयम् देवपादानाम् अन्वयागताः भृत्या आपत्सु अपि पृष्ठगामिनः यद्यपि स्वम् अधिकारम् न लभामहे ,"
+415,1,तथापि,AVK,AVN,SAMB,Clausal/discourse conjunction (तथापि),High,approve,तथापि देवपादानाम् एतत् युक्तम् न भवति ।
+416,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+423,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च - असमैः समीयमानः समैः च परिहीयमाणसत्कारः ।
+423,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च - असमैः समीयमानः समैः च परिहीयमाणसत्कारः ।
+424,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,धुरि च अनियुज्यमानः त्रिभिः अर्थपतिम् त्यजति भृत्यः ॥
+426,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यत् च अविवेकितया राजा भृत्यान् उत्तमपदयोग्यान् हीनाधमस्थाने नियोजयति न ते तत्र एव तिष्ठन्ति/KP, सः भूपतेः दोषः न तेषाम् ।"
+427,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+429,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,न सः विरौति न च अपि सः शोभते भवति योजयितुः वचनीयता ॥
+431,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यत् च स्वामि एवम् वदति - “ चिराद् दृश्यते ’’ , तत् अपि श्रूयताम् -"
+448,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तेषाम् च व्यवहारः अयम् परस्परनिबन्धनम् ॥
+453,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अरैः सन्धार्यते नाभिः नाभौ च अराः प्रतिष्ठिताः ।
+484,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"न च शीतातपाद्यैः च , सः भृत्यः अर्हः महीभुजाम् ॥"
+496,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"उक्तम् च , यतः -"
+506,2,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,दारुकृत्यम् यथा न अस्ति तथैव अज्ञैः प्रयोजनम् ॥
+506,5,तथैव,AVK,AVN,SAMB,Conjunction,Medium,expert_review,दारुकृत्यम् यथा न अस्ति तथैव अज्ञैः प्रयोजनम् ॥
+523,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+530,6,यदि,AVK,AVN,SAMB,Clausal/discourse conjunction (यदि),High,approve,सः अब्रवीत् - देव ! यदि अनाख्या इयम् तत् तिष्ठतु ।
+536,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+546,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तस्य च शब्दस्य अनुरूपेण सत्त्वेन भाव्यम् , सत्वानुरुपेण च पराक्रमेण भाव्यम् ” इति ।"
+562,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+562,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+566,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+566,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+575,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+585,2,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,तत् यावत् न अस्य प्रोच्चारितशब्दस्य दृष्टिगोचरम् गच्छामि तावत् अन्यतः व्रजामि ।
+585,8,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,तत् यावत् न अस्य प्रोच्चारितशब्दस्य दृष्टिगोचरम् गच्छामि तावत् अन्यतः व्रजामि ।
+586,1,अथवा,AVK,AVN,SAMB,Clausal/discourse conjunction (अथवा),High,approve,अथवा न एतत् युज्यते सहसा एव पितृपैतामहम् वनम् त्यक्तुम् ।
+588,3,यदि,AVK,AVN,SAMB,Clausal/discourse conjunction (यदि),High,approve,भये वा यदि वा हर्षे सम्प्राप्ते यः विमर्शयेत् ।
+591,2,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,तत् तावत् जानामि कस्य अयम् शब्दः ।
+592,5,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,इत्थम् धैर्यम् आलम्ब्य विमर्शयन् यावत् मन्दम् - मन्दम् गच्छति तावत् दुन्दुभिम् अपश्यत् ।
+592,10,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,इत्थम् धैर्यम् आलम्ब्य विमर्शयन् यावत् मन्दम् - मन्दम् गच्छति तावत् दुन्दुभिम् अपश्यत् ।
+593,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सः च तम् परिज्ञाय समीपम् गत्वा स्वयम् एव कौतुकात् अताडयत् ।
+594,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,भूतः च हर्षात् अचिन्तयत् - ” अहो ! चिरात् एतत् अस्माकम् महत् भोजनम् आपतितम् ।
+600,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः न शब्दमात्रात् भेतव्यम् ।
+604,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+608,5,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तत् पौरुषावष्टम्भम् कृत्वा त्वम् तावत् अत्र एव प्रतिपालय , यावत् अहम् एतत् शब्दस्वरूपम् ज्ञात्वा आगच्छामि ।"
+608,10,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तत् पौरुषावष्टम्भम् कृत्वा त्वम् तावत् अत्र एव प्रतिपालय , यावत् अहम् एतत् शब्दस्वरूपम् ज्ञात्वा आगच्छामि ।"
+613,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+617,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+624,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ दमनके गते , भयव्याकुलमनाः पिङ्गलकः चिन्तयामास - ” अहो न शोभनम् कृतम् मया यत् तस्य विश्वासम् गत्वा आत्माभिप्रायः निवेदितः ।"
+626,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+631,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+664,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+668,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+681,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+689,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+704,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आह च - ” भद्र ! भवान् साधुसमाचारः वचनपटुः च दृश्यते ।
+724,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च सहर्षम् - ” स्वामिनः सकाशात् अभयदक्षिणा दापयितव्या ” इति ।
+732,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अथवा साधु च इदम् उच्यते -
+736,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+742,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+746,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ सञ्जीवकसकाशम् आसाद्य सप्रश्रयम् उवाच - “ भोः मित्र ! प्रार्थितः असौ मया भवदर्थे स्वाम्यभयप्रदानम् ।
+752,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+756,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च –
+773,13,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तत्र तेन सर्वे पुरनिवासिनः , राजसंनिधिलोकाः च सम्मानपुरःसरम् आमन्त्र्य भोजिताः वस्त्रादिभिः सत्कृताः च ।"
+791,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+795,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+803,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+806,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"दूरोदारचरित्रचित्रविभवम् ध्यायन्ति च अन्यम् धिया ,"
+809,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+822,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,स्त्रियम् च यः प्रार्थयते सन्निकर्षम् च गच्छति ।
+823,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ईषत् च कुरुते सेवाम् तम् एव इच्छन्ति योषितः ॥
+839,14,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"दन्तिलः अपि अकस्मात् एव प्रसादपराङ्मुखम् अवनिपतिम् अवलोक्य चिन्तयामास - “ अहो , साधु च इदम् उच्यते -"
+845,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+853,12,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"“ भो भो द्वारपालाः ! राजप्रसादाधिष्ठितः अयम् दन्तिलः , स्वयम् निग्रहानुग्रहकर्ता च ।"
+866,31,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः अपि स्वर्गराज्योपमम् तत् वस्त्रयुगलम् आसाद्य परम् परितोषम् गत्वा , तम् उवाच - “ भोः श्रेष्ठिन् ! क्षान्तम् मया ते तत् , तत् अस्य सम्मानस्य कृते पश्य मे बुद्धिप्रभावम् राजप्रसादम् च ।"
+888,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आह च – “ देव ! मया आनीतः सः संजीवकः , अधुना देवः प्रमाणम् ।"
+905,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अन्यत् च , सिंहपराक्रमाभावात् सर्वः अपि मृगजनः तौ च शृगालौ क्षुधाव्याधिबाधिताः एकाम् दिशम् आश्रित्य स्थिताः ।"
+906,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+910,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+914,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+935,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तम् दृष्ट्वा शङ्कितमना व्यचिन्तयत् — यत् - “ अयम् दुरात्मा अद्य मम आश्रयवटपादपसंमुखः अभ्येति , तत् न ज्ञायते किम् अद्य वटवासिनाम् विहङ्गमानाम् सङ्क्षयः भविष्यति , न वा ? ”"
+935,7,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अथ तम् दृष्ट्वा शङ्कितमना व्यचिन्तयत् — यत् - “ अयम् दुरात्मा अद्य मम आश्रयवटपादपसंमुखः अभ्येति , तत् न ज्ञायते किम् अद्य वटवासिनाम् विहङ्गमानाम् सङ्क्षयः भविष्यति , न वा ? ”"
+941,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ ये पक्षिणः तत्र स्थिताः ते लघुपतनकवाक्यार्गलया निवारितान् तान् तण्डुलान् हालाहलाङ्कुरान् इव वीक्षमाणा निभृताः तस्थुः ।
+949,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+955,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+961,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+968,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् सर्वे वयम् हेलया उड्डीय सपाशजालाः अस्य अदर्शनम् गत्वा मुक्तिम् प्राप्नुमः ।
+969,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ चेत् भयविक्लवाः सन्तः हेलया समुत्पातम् न करिष्यथ , ततः मृत्युम् अवाप्स्यथ ।"
+970,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+974,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा अनुष्ठिते , लुब्धकः जालम् आदाय आकाशे गच्छताम् तेषाम् पृष्ठतः भूमिस्थः अपि पर्यधावत् ।"
+975,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः ऊर्ध्वाननः श्लोकम् एनम् अपठत् -
+980,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ दृष्टेः अगोचरताम् गतान् तान् विज्ञाय लुब्धकः निराशः श्लोकम् अपठत् , निवृत्तः च ।"
+981,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,“ उक्तम् च —
+985,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1006,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1011,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् दुर्गम् प्रशंसन्ति नीतिशास्त्रविदः जनाः ॥
+1013,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ चित्रग्रीवः बिलम् आसाद्य तारस्वरेण प्रोवाच - “ भोः भोः मित्र हिरण्यकः ! सत्वरम् आगच्छ ; महती मे व्यसनावस्था वर्तते ।
+1031,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ चित्रग्रीवम् सपरिवारम् पाशबद्धम् आलोक्य हिरण्यकः सविषादम् इदम् आह - भोः ! किम् एतत् ? ”
+1032,14,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,सः आह - “ भोः ! जानन् अपि किम् पृच्छसि ? उक्तम् च यतः -
+1045,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1050,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1059,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः स्वामिनोऽनन्तरं भृत्याः।/NP ” सः आह - “ भद्र ! मा मा एवं वद ।
+1063,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1067,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1072,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1079,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1088,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् मित्राणि कुर्वीत समानानि एव च आत्मनः ॥
+1112,6,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,मैत्री विरोधभावात् कथम् ? उक्तम् च -
+1116,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1158,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् मित्रत्वम् एव अत्र योज्यम् वैरम् न धीमता ॥
+1160,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् कुरु मया सह समागमम् मित्रधर्मार्थम् ।
+1167,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1183,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1183,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1189,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् सर्वथा साधुः एव अहम् ।
+1193,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1200,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+1204,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च —
+1217,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1230,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् युक्तम् अनेन मैत्रीकरणम् ।
+1231,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,” आह च — “ भोः ! परम् कदाचित् मम दुर्गे चरणपातः अपि न कार्यः ।
+1238,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः प्रभृति तौ द्वौ अपि सुभाषितगोष्ठीसुखम् अनुभवन्तौ तिष्ठतः ।
+1243,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1316,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1320,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+1320,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1327,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1380,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ बृहत्स्फिक्कथागोष्ठीषु सः ताम्रचूडः मूषकत्रासार्थम् व्याक्षिप्तमना जर्जरवंशेन भिक्षापात्रम् ताडयन् तस्य शून्यम् प्रतिवचनम् प्रयच्छति ।
+1385,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1398,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1416,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1420,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1436,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1446,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1449,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+1460,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1464,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1482,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1488,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1502,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ एवम् सा तेन प्रबोधिता ब्राह्मणि आह - “ यदि एवम् तत् अस्ति मे गृहे स्तोकः तिलराशिः ।
+1504,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तत् वचनम् श्रुत्वा ब्राह्मणः ग्रामम् गतः ।
+1531,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1558,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अचिन्त्यम् च - “ किम् करोमि , क्व गच्छामि , कथम् मे स्यात् मनसः प्रशान्तिः ? ”"
+1561,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ अस्मत् परिग्रहशब्दम् आकर्ण्य ताम्रचूडः अपि भूयः भिक्षापात्रम् जर्जरवंशेन ताडयितुम् प्रवृत्तः ।
+1568,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1574,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1585,16,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यतो मम अङ्गुलिमात्रम् अपि कूर्दनशक्तिः न अस्ति , तत् धिक् अर्थहीनस्य पुरुषस्य जीवितम् ! उक्तम् च -"
+1611,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च मत्भृत्याः प्रभाते गच्छन्तो मिथः जल्पन्ति -
+1614,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत् किम् अनेन आराधितेन ? उक्तम् च -
+1626,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ मया एकाकिना योगनिद्राम् गतेन भूयो विचिन्तितम् -
+1628,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1654,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1663,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च जर्जरवंशप्रहारेण शिरसि ताडितः कथञ्चित् आयुषः सावशेषतया निर्गतः अहम् न मृतः च ।
+1664,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1692,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,एवम् च श्रुत्वा सा सखी तत् सकाशम् गत्वा शीघ्रम् अब्रवीत् - यत् — ” अहम् चन्द्रवत्या तव अन्तिकम् प्रेषिता भणितम् च त्वाम् प्रति तया यत् मम त्वत् दर्शनात् मनोभवेन पश्चिमावस्था कृता ।
+1700,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1704,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपरम् च -
+1706,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,स्वार्थात् च भ्रश्यते येन तत् कर्म न समाचरेत् ॥
+1709,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ प्राप्तव्यमर्थः पर्यटन् धवलगृहपार्श्वे रात्रौ अलम्बितवरत्राम् दृष्ट्वा कौतुकाविष्टहृदयः ताम् आलम्ब्य अधिरूढः ।
+1716,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तत्र कयाचित् स्वैरिण्या दत्तसङ्केतकः यावत् दण्डपाशिकः प्राप्तः तावत् असौ पूर्वसुप्तः तेन दृष्टो , रहस्यसंरक्षणार्थम् अभिहितः च - “ कः भवान् ? ”"
+1721,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तस्य आरक्षकस्य कन्या विनयवती नाम रूपयौवनसम्पन्ना कस्यापि पुरुषस्य अनुरक्ता सङ्केतम् दत्त्वा तत्र शयने सुप्ता आसीत् ।
+1722,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ सा तम् आयान्तम् दृष्ट्वा “ सः एव अयम् अस्मत् वल्लभः ” इति रात्रौ घनतरान्धकारव्यामोहिता उत्थाय भोजनाच्छादनादिक्रियाम् कारयित्वा गान्धर्वविवाहेन आत्मानम् विवाहयित्वा तेन समं शयने स्थिता विकसितवदनकमला तम् आह - “ किम् अद्य अपि मया सह विश्रब्धम् भवान् न ब्रवीति ? ” ।
+1740,13,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अथ तम् महाजनसमवायम् श्रुत्वा राजा अपि तत्र एव आजगाम , प्राप्तव्यमर्थम् प्राह च - “ भोः ! विश्रब्धम् कथय , कीदृशः असौ वृत्तान्तः ? ”"
+1741,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ सः अब्रवीत् - “ प्राप्तव्यम् अर्थम् लभते मनुष्यः ” इति ।
+1754,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+1754,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+1761,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1773,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1778,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1782,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+1796,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+1803,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1830,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1834,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1850,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1857,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1863,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1904,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1909,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1913,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+1932,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1937,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1942,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1949,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+1954,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+1959,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"एतौ च मांसपिण्डौ पतनप्रायौ दृश्येते , तत् सर्वथा न अन्यथा कर्तव्यम् ” इति ।"
+1959,10,अन्यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (अन्यथा),High,approve,"एतौ च मांसपिण्डौ पतनप्रायौ दृश्येते , तत् सर्वथा न अन्यथा कर्तव्यम् ” इति ।"
+1993,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ असौ यावत् उत्तिष्ठति तावद् गुप्तधनः विषूचिकया खिद्यमानः रुजा अभिभूतः क्षणम् तिष्ठति ।
+2003,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2010,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ विद्यमानम् अपि धनम् भोगबन्ध्यतया तत् अविद्यमानम् मन्तव्यम् ।
+2011,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2015,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+2022,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+2028,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2072,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ एवम् जल्पताम् तेषाम् चित्राङ्गः नाम हरिणः लुब्धकत्रासितः तस्मिन् एव सरसि प्रविष्टः ।
+2081,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2106,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+2130,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2142,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2158,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2210,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2216,10,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अथवा स्वरूपम् एतत् सर्वेषाम् एव जन्तूनाम् जीवितधर्मस्य च। उक्तम् च -
+2220,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+2230,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2237,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+2248,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+2273,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+2496,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आह च — “ कः कः अत्र भोः ! किम् अद्य अपि न क्रियते मम अभिषेकः ? इति ।
+2541,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तेषाम् एकतमः वेशपरिवर्तनम् विधाय संमुखः भूत्वापरमार्गेण तम् आहिताग्निम् ऊचे — “ भोः भोः बालाग्निहोत्रिन् ! किम् एवम् जनविरुद्धम् हास्यकार्यम् अनुष्ठीयते , यत् एष सारमेयः अपवित्रः स्कन्धाधिरूढ़ः नीयते ।"
+2594,6,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,"तत् माम् विपक्षभूतम् कृत्वा अतिनिष्ठुरवचनैनिर्भत्स यथा विपक्षप्रणिधीनाम् प्रत्ययः भवति तथा समाहृतरुधिरैः आलिप्यस्य एव न्यग्रोधस्य अधस्तात् प्रक्षिप्य , गम्यताम् पर्वतम् ऋष्यमूकम् प्रति ।"
+2594,10,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तत् माम् विपक्षभूतम् कृत्वा अतिनिष्ठुरवचनैनिर्भत्स यथा विपक्षप्रणिधीनाम् प्रत्ययः भवति तथा समाहृतरुधिरैः आलिप्यस्य एव न्यग्रोधस्य अधस्तात् प्रक्षिप्य , गम्यताम् पर्वतम् ऋष्यमूकम् प्रति ।"
+2716,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"एवम् च किम् बहुना , परस्परम् द्वैधम् उत्पन्नम् ।"
+2724,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ लगुडहस्तान् राजपुरुषान् दृष्टवा तत्र एकेन पक्षिणा वृद्धेन उक्तम् - “ भोः स्वजनाः ! न शोभनम् आपतितम् ।
+2929,7,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,अथ कदाचित् सा तेन सकशयने पराङ्मुखी यावत् तिष्ठति तावद् गृहे चोरः प्रविष्टः ।
+2929,9,तावद्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावद्); AVP vs SAMB boundary,Medium,expert_review,अथ कदाचित् सा तेन सकशयने पराङ्मुखी यावत् तिष्ठति तावद् गृहे चोरः प्रविष्टः ।
+2931,16,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि विस्मयात्पुलकाङ्कितसर्वगात्रः चिन्तयामास — ” अहो , किम् एषा माम् अद्य अवगूहते ? ” यावत् निपुणतया पश्यति तावद् गृहकोणैकदेशे चौरम् दृष्टवा व्यचिन्तयत् - नूनम् एषा अस्य भयात् माम् आलिङ्गति ।"
+2931,19,तावद्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावद्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि विस्मयात्पुलकाङ्कितसर्वगात्रः चिन्तयामास — ” अहो , किम् एषा माम् अद्य अवगूहते ? ” यावत् निपुणतया पश्यति तावद् गृहकोणैकदेशे चौरम् दृष्टवा व्यचिन्तयत् - नूनम् एषा अस्य भयात् माम् आलिङ्गति ।"
+2941,12,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अपि च अयम् तैः विप्रकृतः अस्माकम् एव पुष्टये भविष्यति , तदीयरन्ध्रदर्शनाय च ; इति अनेककारणेन अयम् अवध्यः ” इति ।"
+3123,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तया सम्वर्द्धिता लालिता पालिता च यावद् द्वादशवर्षा सञ्जाता ।
+3128,4,तस्माद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्माद्),High,approve,भुञ्जते मानुषाः पश्चात् तस्माद् दोषो न विद्यते ॥
+3131,4,तस्मान्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मान्),High,approve,पावकः सर्वम् एध्यत्वम् तस्मान् निष्कल्मषाः स्त्रियः ॥
+3139,1,तस्माद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्माद्),High,approve,तस्माद् विवाहयेत् कन्याम् यावत् न ॠतुमती भवेत् ।
+3139,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,तस्माद् विवाहयेत् कन्याम् यावत् न ॠतुमती भवेत् ।
+3146,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् उद्वाहयेत् नग्नाम् मनुः स्वायम्भुवः अब्रवीत् ॥
+3152,4,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,पित्रा देया विनिश्चित्य यतः दोषः न विद्यते ॥
+3154,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,"अतः अहम् एनाम् सदृशाय प्रयच्चामि , न अन्यस्मै ।"
+3155,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3159,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3163,2,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,तत् यत् यस्याः रोचते तदा भगवन्तम् आदित्यम् आहूय तस्मै प्रयच्छामि ।
+3172,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् अन्यः प्रकृष्टतरः कश्चित् आहूयताम् ।
+3176,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अस्मात् अन्यस्य प्रधानस्य कस्यचित् माम् प्रयच्छ ।
+3180,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आह च - “ पुत्रिके ! किम् एष वायुः ते विवाहाय उत्तमः प्रतिभाति ? ” सा अब्रवीत् - “ तात ! अतिचपलः अयम् , तत् अस्मात् अपि अधिकः कश्चित् आनीयताम् ।"
+3180,25,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"आह च - “ पुत्रिके ! किम् एष वायुः ते विवाहाय उत्तमः प्रतिभाति ? ” सा अब्रवीत् - “ तात ! अतिचपलः अयम् , तत् अस्मात् अपि अधिकः कश्चित् आनीयताम् ।"
+3183,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अन्यस्मै देहि माम् ।
+3187,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः मुनिः मूषकम् आहूय तस्या अदर्शयत् ।
+3188,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आह च - “ पुत्रिके ! त्वाम् अस्मै प्रयच्छामि ? ” किम् एष प्रतिभाति ते मूषिकराजः ? ” सा अपि तम् दृष्ट्वा “ स्वजातीय एष ’ इति मन्यमाना पुलकोदधुषितशरीरा उवाच — “ तात ! माम् मूषिकाम् कृत्वा अस्मै प्रयच्छ , येन स्वजातिविहितम् गृहिणीधर्मम् अनुतिष्ठामि ।"
+3190,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सः अपि स्वतपोबलेन ताम् मूषिकाम् कृत्वा तस्मै प्रादात् ।
+3191,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः अहम् ब्रवीमि - “ सूर्यम् भर्त्तारम् उत्सृज्य ” इति ।
+3197,7,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,तदा यदि तस्य वचनम् अकरिष्यन् एते ततः न स्वल्पः अपि अनर्थः अभविष्यत् एतेषाम् ” ।
+3201,7,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"सः मया मध्यस्थेन न साध्यते , यतः मदीयम् इङ्गितादिकम् विचारयन्तः ते अपि सावधाना भविष्यन्ति ।"
+3205,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अहम् अत्र एव दुर्गद्वारस्थः प्रति अहम् भवत् पादपद्मरजःपवित्रीकृततनुः सेवाम् करिष्यामि ।
+3210,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3212,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः राजा च मन्त्री च सर्वम् वै मूर्खमण्डलम् ॥
+3216,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च सिन्धुकनामा कः अपि पक्षी प्रतिवसति स्म ।
+3223,21,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,अथ चिन्तयामास - “ किम् अनेन सापायेन पक्षिणा अहम् करिष्यामि ? यदि कदाचित् कः अपि अमुम् इदृशम् ज्ञात्वा राज्ञे निवेदयिष्यति तत् नुनम् प्राणसंशयः मे भवेत् अतः स्वयम् एव पक्षिणम् राज्ञे निवेदयामि ” इति विचार्य तथा एव अनुष्ठितवान् ।
+3223,26,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अथ चिन्तयामास - “ किम् अनेन सापायेन पक्षिणा अहम् करिष्यामि ? यदि कदाचित् कः अपि अमुम् इदृशम् ज्ञात्वा राज्ञे निवेदयिष्यति तत् नुनम् प्राणसंशयः मे भवेत् अतः स्वयम् एव पक्षिणम् राज्ञे निवेदयामि ” इति विचार्य तथा एव अनुष्ठितवान् ।
+3224,13,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अथ राजा अपि तम् पक्षिणम् दृष्ट्वा विकसितनयनवदनकमलः पराम् तुष्टिम् उपागतः ! प्राह च एवम् - “ हंहः ! रक्षापुरुषाः ! एनम् पक्षिणम् यत्नेन रक्षत ।
+3227,17,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,अथ मन्त्रिणा अभिहितम् - “ किम् अनेन अश्रद्धेयव्याधवचनप्रत्ययमात्रपरिगृहीतेन अण्डजेन ? किम् कदाचित् पक्षिपुरीषे सुवर्णम् सम्भवति ? तत् मुच्यताम् पञ्जरबन्धनात् अयम् पक्षी ” इति ।
+3229,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः अहम् ब्रवीमि - “ पूर्वम् तावत् अहम् मूर्खः ” इति ।
+3232,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् उपदिष्टम् मया यत्कुलक्रमागतः सचिवः अभिधत्ते ।
+3233,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् वयम् अन्यत्पर्वतदुर्गम् सम्प्रति समाश्रयामः ।
+3234,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+3234,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+3242,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च अस्तमनसमये महतीम् गिरिगुहाम् आसाद्य प्रविष्टः चिन्तयामासः - “ नूनम् एतस्याम् गुहायाम् रात्रौ केन अपि सत्त्वेन आगन्तव्यम् तत् निभृतः भूत्वा तिष्ठामि ।
+3242,19,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,ततः च अस्तमनसमये महतीम् गिरिगुहाम् आसाद्य प्रविष्टः चिन्तयामासः - “ नूनम् एतस्याम् गुहायाम् रात्रौ केन अपि सत्त्वेन आगन्तव्यम् तत् निभृतः भूत्वा तिष्ठामि ।
+3245,3,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सः च यावत् पश्यति तावत् सिंहपदपद्धतिः गुहायाम् प्रविष्टा , न च निष्क्रमणम् गता ।"
+3245,5,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सः च यावत् पश्यति तावत् सिंहपदपद्धतिः गुहायाम् प्रविष्टा , न च निष्क्रमणम् गता ।"
+3246,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः च अचिन्तयत् - “ अहो , विनष्टः अस्मि ।"
+3248,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् किम् करोमि ? कथम् ज्ञास्यामि ? ” ।
+3249,31,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"एवम् विचिन्त्य द्वारस्थः फूत्कर्तुम् आरब्धः - “ अहः बिल ! अहः बिल ! ” इति उक्त्वा तूष्णीभूय भूयः अपि तथा एव प्रत्यभाषत - “ भोः ! किम् न स्मरसि , यत् मया त्वया सह समयः कृतः अस्ति यत् मया बाह्यात् समागतेन त्वम् वक्तव्यः , त्वया च अहम् अकारणीयः इति ।"
+3249,38,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"एवम् विचिन्त्य द्वारस्थः फूत्कर्तुम् आरब्धः - “ अहः बिल ! अहः बिल ! ” इति उक्त्वा तूष्णीभूय भूयः अपि तथा एव प्रत्यभाषत - “ भोः ! किम् न स्मरसि , यत् मया त्वया सह समयः कृतः अस्ति यत् मया बाह्यात् समागतेन त्वम् वक्तव्यः , त्वया च अहम् अकारणीयः इति ।"
+3250,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् यदि माम् न आह्वयसि ततः अहम् द्वितीयम् विलम् यास्यामि ।
+3250,6,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,तत् यदि माम् न आह्वयसि ततः अहम् द्वितीयम् विलम् यास्यामि ।
+3257,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् अहम् अस्य आह्वानम् करोमि/KP, येन तत् अनुसारेण प्रविष्टः अयम् मे भोज्यताम् यास्यति ।"
+3264,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् एवम् मत्वा युष्माभिः मया सह गन्तव्यम् इति ।
+3266,13,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,अथ रक्ताक्षे गते स्थिरजीवी अतिहृष्टमना व्यचिन्तयम् - “ अहः कल्याणम् अस्माकम् उपस्थितम् यत् रक्ताक्षः गतः ।
+3267,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः सः दीर्घदर्शी ।
+3269,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः मम सुखघात्याः सञ्जाता ( एते ) ।
+3270,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+3270,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+3279,8,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"न च ते मूर्खाः उलूकाः विजानन्ति , यत् एष कुलायम् अस्मत् दाहाय वृद्धिम् नयति ।"
+3290,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"यतः कदाचित् अस्य रिपोः कश्चित् प्रणिधिः मम इह आगमनम् निवेदयिष्यति , तत् ज्ञानात् अन्धः अन्यत्र अपसरणम् करिष्यति ।"
+3290,12,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"यतः कदाचित् अस्य रिपोः कश्चित् प्रणिधिः मम इह आगमनम् निवेदयिष्यति , तत् ज्ञानात् अन्धः अन्यत्र अपसरणम् करिष्यति ।"
+3291,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् त्वर्यताम् , त्वर्यताम् ।"
+3294,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कृत्यम् देवताः तस्य कोपात् विघ्नन्त्यसंशयम् ॥
+3296,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3300,1,तद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तद्),High,approve,तद् गुहायाम् आयातस्य ते हतशत्रोः सर्वम् सविस्तरम् निर्व्याकुलतया कथयिष्यामि ।
+3303,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सर्वे ते दिवान्धा रक्ताक्षवाक्यानि स्मरन्तः द्वारस्य आवृतत्वात् अनिःसरन्तः गुहामध्ये कुम्भीपाकन्यायम् आपन्नाः मृताः च ।
+3305,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सिंहासनस्थः भूत्वा सभामध्ये प्रमुदितमनाः स्थिरजीविनम् अपृच्छत् - “ तात ! कथम् त्वया शत्रुमध्ये गतेन एतावत्पर्यन्तम् कालः नीतः ? तत् अत्र कौतुकम् अस्माकम् वर्तते ।
+3305,20,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,ततः सिंहासनस्थः भूत्वा सभामध्ये प्रमुदितमनाः स्थिरजीविनम् अपृच्छत् - “ तात ! कथम् त्वया शत्रुमध्ये गतेन एतावत्पर्यन्तम् कालः नीतः ? तत् अत्र कौतुकम् अस्माकम् वर्तते ।
+3307,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+3312,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+3312,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+3340,10,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,मेघवर्णः आह — “ तात ! असिधाराव्रतम् इदम् मन्ये यत् अरिणा सह संवासः ।
+3345,1,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् कारणम् तेन मदीयम् यथा अवस्थितम् चित्तम् ज्ञातम् ।
+3346,14,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,ये पुनः अन्ये मन्त्रिणः ते महामूर्खा मन्त्रिमात्रव्यपदेशोपजीविनः अतत्त्वकुशला यैः इदम् अपि न ज्ञातम् यत् -
+3353,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् सर्वम् प्रयत्नेन त्रिवर्गनिलयम् बुधः ।
+3363,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् राजन् ! असिधाराव्रतम् मया आचरितम् अरिसंसर्गात् इति यत् भवत उक्तम् तत् मया साक्षात् एव अनुभूतम् ।
+3363,9,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,तत् राजन् ! असिधाराव्रतम् मया आचरितम् अरिसंसर्गात् इति यत् भवत उक्तम् तत् मया साक्षात् एव अनुभूतम् ।
+3363,12,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् राजन् ! असिधाराव्रतम् मया आचरितम् अरिसंसर्गात् इति यत् भवत उक्तम् तत् मया साक्षात् एव अनुभूतम् ।
+3374,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः बहुमण्डूकम् ह्रदम् उपगम्य धृतिपरीतम् इव आत्मानम् दर्शितवान् ।
+3376,12,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,सः अब्रवीत् - “ भद्र ! कुतः मे मन्दभाग्यस्य आहाराभिलाषः ! यत् कारणम् - अद्य रात्रौ प्रदोषे एव मया आहारार्थम् विहरमाणेन दृष्ट एकः मण्डूकः ।
+3380,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः असौ सपदि पञ्चत्वम् उपागतः ।
+3382,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अनेन दोषेण त्वम् मण्डूकानाम् वाहनम् भविष्यसि ।
+3384,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः अहम् युष्माकम् वाहनार्थम् आगत अस्मि ।
+3386,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तैः प्रहृष्टमनोभिः सर्वैः एव गत्वा जलपादनाम्नः दर्दुरराजस्य विज्ञप्तम् ।
+3410,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आह च - “ वयस्य ! यत् अस्माकम् अशनम् तैः कथम् वाह्यसे ? विरुद्धम् एतत् ।
+3410,7,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,आह च - “ वयस्य ! यत् अस्माकम् अशनम् तैः कथम् वाह्यसे ? विरुद्धम् एतत् ।
+3424,8,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत्कारणम् देव्या निवेदितेन अनेन मदीयः भर्त्तैवम् मस्यते यत् मम ब्राह्मणी भगवत्याः कृते भक्ष्यविशेषात् नित्यम् एव नयति इति ।
+3427,16,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,तश्रुत्वा स्वरभेदेन देवीपृष्ठस्थितः ब्राह्मणः जगाद - “ यदि त्वम् अजस्रम् घृतपूर आदिभक्ष्यम् तस्मै भत्र प्रयच्छसि ततः सः शीघ्रम् अन्धः भविष्यति ।
+3435,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः अहम् ब्रवीमि - “ सर्वम् एतत् विजानामि ” इति ।
+3441,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः अहम् ब्रवीमि - “ स्कन्धेन अपि वहेत् शत्रुम् इति ।
+3448,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+3450,3,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,न मुञ्चन्ति यत् आरब्धम् कृच्छ्रे अपि व्यसनोदये ॥
+3452,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3460,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+3465,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् न केवलम् शौर्यम् कृत्यम् साधयति , किन्तु प्रज्ञया यत् क्रियते तत् एव विजयाय भवति ।"
+3466,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः —
+3473,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+3480,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3484,8,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,मेघवर्ण आह - “ नूनम् सद्यःफलानि नीतिशास्त्राणि यत् त्वया अनुकृत्येन अनुप्रविश्य अरिमर्दनः सपरिजनः निःशेषितः ।
+3489,9,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अथवा , स्वामिन् ! किम् तेन अभिहितेन , यत् अनन्तरकाले क्रियारहितम् , असुखसाध्यम् वा भवति ।"
+3495,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+3510,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अवसितकार्य्यारम्भस्य विश्राम्यतीव मे हृदयम् ।
+3511,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् इदम् अधुना निहतकण्टकम् राज्यम् प्रजापालनतत्परः भूत्वा पुत्रादिक्रमेण अचलत् छत्रासनश्रीः चिरम् भुङ्क्ष्व ।
+3512,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+3520,1,यत्कारणम्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्कारणम्),High,approve,यत्कारणम् - चला हि राज्ञः विभूतयः ।
+3533,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+3554,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+3571,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च रक्तमुखः नाम वानरः प्रतिवसति स्म ।
+3572,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च तस्य तरोः अधः कदाचित्करालमुखः नाम मकरः समुद्रसलिलात् निष्क्रम्य सुकोमलबालुकासनाथे तीरोपान्ते निरविशत् ।
+3573,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"ततः च रक्तमुखेन सः प्रोक्तः - "" भोः ! भवान् समभ्यागतः अतिथिः/NP, तत् भक्षयतु मया दत्तानि अमृततुल्यानि जम्बूफलानि ।"
+3574,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3595,2,यदि,AVK,AVN,SAMB,Clausal/discourse conjunction (यदि),High,approve,"तत् यदि मया भार्यया ते प्रयोजनम् , ततः तस्य हृदयम् मह्यम् प्रयच्छ , येन तत् भक्षयित्वा जरामरणरहिता त्वया सह भोगान्भुनज्मि ।"
+3597,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः सः प्रतिपन्नः अस्माकम् भ्राता ।
+3605,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः तस्या अनुरागतः सकलम् अपि दिनम् तत्र गमयसि ।
+3607,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+3630,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यतः त्वम् प्रतिदिनम् मित्रम् अपजीवसि , न च तस्य पुनः प्रत्युपकारम् गृहदर्शनमात्रेण अपि करोषि , तत् ते प्रायश्चित्तम् अपि न अस्ति ।"
+3631,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3642,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3646,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3660,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आह च - “ मित्र ! त्वम् मया वधाय समानीतः भार्यावाक्येन विश्वास्य ।
+3663,12,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः आह - “ भ्रातः ! किम् मया तस्याः तव अपि च अपकृतम् , येन मे वधोपायः चिन्तितः ? ” मकरः आह - “ भोः ! तस्याः तावत् तव हृदयस्य अमृतमयफलरसास्वादनम् इष्टस्य भक्षणे दोहदः सञ्जातः , तेन एतत् अनुष्ठितम् ।"
+3669,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"ततः च दीर्घतरचङ्क्रमणेन तम् एव जम्बूपादपम् आरूढः चिन्तयामास - “ अहो , लब्धाः तावत्प्राणाः ।"
+3676,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+3681,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आह च - “ मित्र ! हास्येन मया ते अभिप्रायः लब्धः , तस्या न किञ्चित् तव हृदयेन प्रयोजनम् ।"
+3687,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3696,15,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अथ तेन चिन्तितम् यत् - “ कथम् तेषाम् दायादानाम् मया प्रत्युपकारः कर्त्तव्यः ? उक्तम् च -
+3701,6,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"तम् दृष्ट्वा भूयः अपि अचिन्तयत् यत् - “ एनम् तत्र कूपे नीत्वा , सकलदायादानाम् उच्छेदम् करोमि ।"
+3706,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3712,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः न एषा सर्पवाणी ।
+3714,14,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत् अत्र एव दुर्गे स्थितः तावत् वेद्मि - कः अयम् भविष्यति ? उक्तम् च -
+3719,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आह च - “ भोः , कः भवान् ? ” सः आह - “ अहम् गङ्गदत्तः नाम मण्डूकाधिपतिः त्वत् सकाशे मैत्र्यर्थम् अभ्यागतः ।"
+3720,11,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"” तत् श्रुत्वा सर्पः आह - भोः , अश्रद्धेयम् एतत् यत् - तृणानाम् वह्निना सह सङ्गमः ।"
+3721,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3727,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3737,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"प्रविष्टस्य च स्थानम् न अस्ति , यत्र स्थितः तव दायादान् व्यापादयामि ।"
+3739,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3740,1,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् शक्यम् ग्रसितुम् शस्तम् ग्रस्तम् परिणमेत् च यत् ।
+3740,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,यत् शक्यम् ग्रसितुम् शस्तम् ग्रस्तम् परिणमेत् च यत् ।
+3740,8,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् शक्यम् ग्रसितुम् शस्तम् ग्रस्तम् परिणमेत् च यत् ।
+3741,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,हितम् च परिणामे यत् तत् आद्यम् भूतिम् इच्छता ” ॥
+3741,4,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,हितम् च परिणामे यत् तत् आद्यम् भूतिम् इच्छता ” ॥
+3741,5,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,हितम् च परिणामे यत् तत् आद्यम् भूतिम् इच्छता ” ॥
+3755,16,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"” गङ्गदत्तः आह - “ भोः प्रियदर्शन ! अहम् त्वाम् सुखोपायेन तत्र नेष्यामि , स्थानम् च दर्शयिष्यामि ।"
+3761,8,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"” एवम् उक्त्वा बिलात् निष्क्रम्य तम् आलिङ्ग्य च , तेन एव सह प्रस्थितः ।"
+3763,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च गङ्गदत्तेन कृष्णसर्पः कोटरे धृत्वा दर्शिताः ते दायादाः ।
+3764,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ते च तेन शनैः शनै भक्षिताः ।
+3776,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3780,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3783,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"प्रयच्छते न एव च कर्षमात्रम् ,"
+3826,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अपरम् च , तेन तव विरूद्धकरणे सुकृतम् अन्तरे धृतम् ।"
+3838,12,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"वानरः आह – “ मूढ ! किम् अहम् लम्बकर्णः मूर्खः , यत् दृष्टापायः अपि स्वयम् एव तत्र गत्वा आत्मानम् व्यापादयामि ?"
+3846,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तस्य च धृसरकः नाम श्रृगालः सदैव अनुयायी परिचारकः अस्ति ।
+3848,24,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तस्य अचलनात् च धूसरकः क्षुत्क्षामकण्ठः दौर्बल्यम् गतः अन्यस्मिन् अहनि तम् अवोचत् “ स्वामिन् ! बुभुक्षया पीङितः अहम् पदात्पदम् अपि चलितुम् न शक्नोमि , तत् कथम् ते शुश्रूषाम् करोमि ? ”"
+3852,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च समीपवर्त्तिना भूत्वा तेन अभिहितः – ” माम ! नमस्कारः अयम् मदीयः सम्भाव्यताम् ।
+3853,4,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,चिराद् दृष्टः असि तत् कथय किम् एवम् दुर्बलताम् गतः ? ”
+3857,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् कुतः मे शरीरे पुष्टिः ” ? शृगालः आह – ” माम ! यदि एवम् , तत् अस्ति मरकतसदृशशष्पप्रायः नदीसनाथः रमणीयतरः प्रदेशः ।"
+3874,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3878,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा अनुष्ठिते रासभः श्रृगालेन सह सिंहान्तिकम् आगतः ।
+3879,6,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सिंहः अपि व्यथाकुलितः तम् दृष्ट्वा यावत् समुत्तिष्ठति , तावत् रासभः पलायितुम् आरब्धवान् ।"
+3879,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सिंहः अपि व्यथाकुलितः तम् दृष्ट्वा यावत् समुत्तिष्ठति , तावत् रासभः पलायितुम् आरब्धवान् ।"
+3882,15,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अत्र अन्तरे श्रृगालः कोपाविष्टः तम् उवाच – ” भोः ! किम् एवंविधः प्रहारः ते यत् गर्दभः अपि तव पुरतः बलाद् गच्छति , तत्कथम् गजेन सह युद्धम् करिष्यसि ? तत् दृष्टम् ते बलम् ।"
+3882,17,अपि,AVK,AVN,SAMB,Clausal/discourse conjunction (अपि),High,approve,"अत्र अन्तरे श्रृगालः कोपाविष्टः तम् उवाच – ” भोः ! किम् एवंविधः प्रहारः ते यत् गर्दभः अपि तव पुरतः बलाद् गच्छति , तत्कथम् गजेन सह युद्धम् करिष्यसि ? तत् दृष्टम् ते बलम् ।"
+3889,21,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"” सिंह आह , - ” भद्र ! यः माम् प्रत्यक्षम् दृष्ट्वा गतः , सः पुनः कथम् अत्र गमिष्यति ? तत् अन्यत् किमपि सत्त्वम् अन्विष्यताम् ।"
+3891,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा अनुष्ठिते श्रृगालः अपि यावत् रासभमार्गेण गच्छति , तावत् तत्र एव स्थाने चरन् दृष्टः ।"
+3891,5,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तथा अनुष्ठिते श्रृगालः अपि यावत् रासभमार्गेण गच्छति , तावत् तत्र एव स्थाने चरन् दृष्टः ।"
+3891,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तथा अनुष्ठिते श्रृगालः अपि यावत् रासभमार्गेण गच्छति , तावत् तत्र एव स्थाने चरन् दृष्टः ।"
+3898,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् आगच्छ/KP, सा त्वत्कृते प्रायोपवेशनोपविष्टा तिष्ठति ।"
+3909,9,अपि,AVK,AVN,SAMB,Clausal/discourse conjunction (अपि),High,approve,"अथ असौ तत् वचनम् श्रद्धेयतया श्रुत्वा , भूयः अपि तेन सह प्रस्थितः ।"
+3916,2,अपि,AVK,AVN,SAMB,Clausal/discourse conjunction (अपि),High,approve,श्रृगालेन अपि लौल्योत्सुक्यात् तस्य कर्णहृदयम् भक्षितम् ।
+3917,10,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"अत्र अन्तरे सिंहः यावत्स्नात्वा , कृतदेवार्चनः , प्रतर्पितपितृगणः समायाति तावत् कर्णहृदयरहितः रासभः तिष्ठति ।"
+3933,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च अपथ्यसेवनात्स प्रहारः तस्य करालताम् गतः ।
+3934,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,कृच्छ्रेण च नीरोगताम् नीतः ।
+3936,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सः च राजा तस्य ललाटे विकरालम् प्रहारक्षतम् दृष्ट्वा चिन्तयामास यत् – “ वीरः पुरुषः कश्चित् अयम् ।
+3950,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3962,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः च बालकः अयम् इति अवधार्य्य , यत्नेन दंष्ट्रामध्यगतम् कृत्वा सिंह्यै जीवन्तम् एव समर्पितवान् ।"
+3965,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+3971,24,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"” सा प्राह – “ भोः कान्त ! त्वया बालकः अयम् इति विचिन्त्य न हतः , तत्कथम् एनम् अहम् स्वोदरार्थे विनाशयामि ? उक्तम् च -"
+3975,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् मम/ अयम् तृतीयः पुत्रः भविष्यति ।
+3979,11,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तम् दृष्ट्वा तौ सिंहसुतौ द्वौ अपि कुपिताननौ तम् प्रति प्रचलितौ यावत् , तावत् तेन श्रृगालसुतेन अभिहितम् – “ अहो , गजः अयम् युष्मत् कुलशत्रुः ।"
+3979,13,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तम् दृष्ट्वा तौ सिंहसुतौ द्वौ अपि कुपिताननौ तम् प्रति प्रचलितौ यावत् , तावत् तेन श्रृगालसुतेन अभिहितम् – “ अहो , गजः अयम् युष्मत् कुलशत्रुः ।"
+3980,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् न गन्तव्यम् एतस्य अभिमुखम् ” एवम् उक्त्वा गृहम् प्रधावितः ।
+3986,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+3988,5,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,शूरान् वीरान् कृतोत्साहान् वर्जयन्ति च कातरान् ॥
+3993,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सिंह्या एकान्ते नीत्वा प्रबोधितः असौ – “ वत्स ! मा एवम् कदाचित् जल्प ।
+3995,26,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"अथ असौ सान्त्ववचनेन प्रभूततरकोपाविष्टः ताम् उवाच – “ किम् अहम् एताभ्याम् शौर्येण , रूपेण , विद्याभ्यासेन , कौशलेन वा हीनः , येन माम् उपहसतः ? तत् मया अवश्यम् एतौ व्यापादनीयौ ।"
+4000,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् सम्यक् श्रृणु – “ वत्स ! त्वम् श्रृगालीसुतः ।
+4002,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् यावत् एतौ मत्पुत्रौ शिशुत्वात् त्त्वाम्/ श्रृगालम् न जानीतः , तावत् द्रुततरम् गत्वा स्वजातीयानाम् मध्ये मिलितः भव ।"
+4002,2,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तत् यावत् एतौ मत्पुत्रौ शिशुत्वात् त्त्वाम्/ श्रृगालम् न जानीतः , तावत् द्रुततरम् गत्वा स्वजातीयानाम् मध्ये मिलितः भव ।"
+4002,11,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तत् यावत् एतौ मत्पुत्रौ शिशुत्वात् त्त्वाम्/ श्रृगालम् न जानीतः , तावत् द्रुततरम् गत्वा स्वजातीयानाम् मध्ये मिलितः भव ।"
+4005,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,"तस्मात् त्वम् अपि यावत् एते राजपुत्राः त्वाम् कुलालम् न जानन्ति , तावत् द्रुततरम् अपसर ।"
+4005,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तस्मात् त्वम् अपि यावत् एते राजपुत्राः त्वाम् कुलालम् न जानन्ति , तावत् द्रुततरम् अपसर ।"
+4005,12,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तस्मात् त्वम् अपि यावत् एते राजपुत्राः त्वाम् कुलालम् न जानन्ति , तावत् द्रुततरम् अपसर ।"
+4009,4,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,धिक् मूर्ख ! यत् त्वया स्त्रियार्थे एतत् कार्य्यम् अनुष्ठातुम् आरब्धम् ।
+4011,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4022,5,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"” अथ असौ तदवचनानन्तरम् यावत् उदकम् गृहीत्वा समागच्छति , तावत् ताम् मृताम् अपश्यत् ।"
+4022,10,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"” अथ असौ तदवचनानन्तरम् यावत् उदकम् गृहीत्वा समागच्छति , तावत् ताम् मृताम् अपश्यत् ।"
+4023,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"अतिवल्लभतया विषादम् कुर्वन् यावत् विलपति , तावत् आकाशे वाचम् श्रृणोति ।"
+4023,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"अतिवल्लभतया विषादम् कुर्वन् यावत् विलपति , तावत् आकाशे वाचम् श्रृणोति ।"
+4024,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा हि - “ यदि ब्राह्मण ! त्वम् स्वकीयजीवितस्य अर्द्धम् ददासि , ततः ते जीवति ब्राह्मणी ।"
+4024,13,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"तथा हि - “ यदि ब्राह्मण ! त्वम् स्वकीयजीवितस्य अर्द्धम् ददासि , ततः ते जीवति ब्राह्मणी ।"
+4026,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वाक् समम् एव च सा ब्राह्मणी जीविता ।
+4029,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः क्रमेण कस्यचित् नगरस्य प्रदेशे पुष्पवाटिकाम् प्रविश्य ब्राह्मणः भार्याम् अभिहितवान् – “ भद्रे ! यावत् अहम् भोजनम् गृहीत्वा समागच्छामि , तावत् अत्र त्वया स्थातव्यम् ।"
+4029,15,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः क्रमेण कस्यचित् नगरस्य प्रदेशे पुष्पवाटिकाम् प्रविश्य ब्राह्मणः भार्याम् अभिहितवान् – “ भद्रे ! यावत् अहम् भोजनम् गृहीत्वा समागच्छामि , तावत् अत्र त्वया स्थातव्यम् ।"
+4029,21,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः क्रमेण कस्यचित् नगरस्य प्रदेशे पुष्पवाटिकाम् प्रविश्य ब्राह्मणः भार्याम् अभिहितवान् – “ भद्रे ! यावत् अहम् भोजनम् गृहीत्वा समागच्छामि , तावत् अत्र त्वया स्थातव्यम् ।"
+4036,8,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,सुरतानन्तरम् सा अब्रवीत् – “ इतः प्रभृति यावत् जीवम् मया आत्मा भवते दत्तः ” इति ज्ञात्वा भवान् अपि अस्माभिः सह आगच्छतु ।
+4047,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा अनुष्ठिते अन्यस्मिन् दिने कूपोपकण्ठे विश्रान्तः ब्राह्मणः तया पङ्गुपुरुषासक्तया सम्प्रेर्यम् कूपान्तः पातितः ।
+4050,1,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"यावत् ताम् उद्घाटयति , तावत् तम् पङ्गुम् ददर्श ।"
+4050,5,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"यावत् ताम् उद्घाटयति , तावत् तम् पङ्गुम् ददर्श ।"
+4054,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् श्रुत्वा राजा अब्रवीत् – “ ब्राह्मणि ! त्वम् मे भगिनी , ग्रामद्वयम् गृहीत्वा भर्त्रा सह भोगान् भुञ्जाना सुखेन तिष्ठः ।"
+4062,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सविस्मयम् राजा अब्रवीत् – “ किम् एतत् ? ” इति ।
+4065,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,वानरः पुनः आह – “ साधु च इदम् उपाख्यानकम् श्रूयते -
+4074,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तस्य च प्रणयकलहेन जाया कुपिता ।
+4075,12,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सा च अतीव वल्लभा अनेकप्रकारम् परितोष्यमाणा अपि न प्रसीदति ; ब्रवीति च भर्त्ता – ” भद्रे , येन प्रकारेण तुष्यसि तम् वद ।"
+4078,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः कथञ्चित् तया उक्तम् – ” यदि शिरः मुण्डयित्वा मम पादयोः निपतसि तदा प्रसादाभिमुखी भवामि ।
+4090,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् भो दुष्टमकर ! त्वम् अपि नन्दवररुचिवत् स्त्रीवश्यः ।
+4091,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः भद्रः ।
+4098,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4105,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तस्य च गर्दभः एकः अस्ति ।
+4118,22,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"” एवम् तत् वज्रपातसदृशवचनम् आकर्ण्य अतीव व्याकुलितहृदयः प्रलपितुम् एवम् चकार – “ अहो , किम् इदम् सञ्जातम् मे मन्दभाग्यस्य ? उक्तम् च -"
+4122,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् मित्र ! क्षम्यताम् मया ते अपराधः कृतः ।
+4124,15,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"” तत् श्रुत्वा वानरः प्रहसन् प्रोवाच – “ भोः ! ज्ञातम् मया प्रथमम् एव यत् त्वम् स्त्रीवश्यः/NP, स्त्रीजितः च ।"
+4125,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,साम्प्रतम् च प्रत्ययः सञ्जातः ।
+4126,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् मूढ ! आनन्दे अपि जाते त्वम् विषादम् गतः ।
+4128,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+4132,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् सर्वप्रयत्नेन नाम अपि परिवर्जयेत् ।
+4154,2,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"एकः तावत् गृहभङ्गः , अपरः त्वत् विधेन मित्रेण सह चित्तविश्लेषः ।"
+4156,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+4168,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तया अभिहितम् – “ भोः सुभग ! यदि एवम् , तत् अस्ति मे पत्युः प्रभूतम् धनम् ।"
+4170,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तत् धनम् आदाय अहम् आगच्छामि , येन त्वया सह अन्यत्र गत्वा यथेच्छया रतिसुखम् अनुभविष्यामि ।"
+4174,4,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"सा अपि “ तथा ” इति प्रतिज्ञाय , प्रहसितवदना स्वगृहम् गत्वा , रात्रौ प्रसुप्ते भर्त्तरि सर्वम् वित्तम् आदाय , प्रत्यूषसमये तत् कथितस्थानम् उपाद्रवत् ।"
+4181,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः त्वाम् एकाकिनीम् स्वपृष्ठम् आरोप्य सुखेन उत्तारयिष्यामि ।
+4186,7,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सा अपि कण्ठनिवेशितहस्तयुगला सोद्वेगा नदीपुलिनदेशे उपविष्टा यावत् तिष्ठति , तावत् एतस्मिन् अनन्तरे काचित् श्रृगालिका मांसपिण्डगृहीतवदना तत्र आजगाम ।"
+4186,10,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सा अपि कण्ठनिवेशितहस्तयुगला सोद्वेगा नदीपुलिनदेशे उपविष्टा यावत् तिष्ठति , तावत् एतस्मिन् अनन्तरे काचित् श्रृगालिका मांसपिण्डगृहीतवदना तत्र आजगाम ।"
+4187,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"आगत्य च यावत्पश्यति , तावत् नदीतीरे महान्मत्स्यः सलिलात् निष्क्रम्य बहिः स्थितः आस्ते ।"
+4187,5,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"आगत्य च यावत्पश्यति , तावत् नदीतीरे महान्मत्स्यः सलिलात् निष्क्रम्य बहिः स्थितः आस्ते ।"
+4188,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,एनम् च दृष्ट्वा सा मांसपिण्डम् समुत्सृज्य तम् मत्स्यम् प्रत्युपाद्रवत् ।
+4199,9,यद्,AVK,AVN,SAMB,Clausal/discourse conjunction (यद्),High,approve,"एवम् तस्य कथयतः पुनः अन्येन जलचरेण आगत्य निवेदितम् यद् – “ अहो , त्वदीयम् गृहम् अपि अपरेण महामकरेण गृहीतम् ।"
+4201,5,अपरम्,AVK,AVN,SAMB,Clausal/discourse conjunction (अपरम्),High,approve,मित्रम् हि अमित्रताम् यातम् अपरम् मे प्रिया मृता ।
+4209,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4213,20,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"एवम् सम्प्रधार्य , भूयः अपि तम् एव जम्बूवृक्षम् आरूढ कपिम् अपृच्छत् – “ भो मित्र ! पश्य मे मन्दभाग्यताम् यत् - सम्प्रति गृहम् अपि मे बलवत्तरेण मकरेण रुद्धम् ।"
+4216,11,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"” वानरः आह - ” न अहम् ते कथयिष्यामि , यत् भार्य्यावाक्येन भवता अहम् समुद्रे प्रक्षेप्तुम् नीतः , तत् एव न युक्तम् ।"
+4217,12,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यद्यपि भार्या सर्वलोकात् अपि वल्लभा भवति , तथापि न मित्राणि बान्धवाः च भार्यावाक्येन समुद्रे क्षिप्यन्ते ।"
+4219,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+4226,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः च अतीव दारिद्र्य उपहतः चिन्तितवान् – अहो/ABS, धिक् इयम् दरिद्रता अस्मत् गृहे , यतः सर्वः अपि जनः स्वकर्मणि एव रतः तिष्ठति ।"
+4226,15,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"सः च अतीव दारिद्र्य उपहतः चिन्तितवान् – अहो/ABS, धिक् इयम् दरिद्रता अस्मत् गृहे , यतः सर्वः अपि जनः स्वकर्मणि एव रतः तिष्ठति ।"
+4228,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"यतः सर्वलोकानाम् चिरन्तनाः चतुर्भूमिका गृहाः सन्ति , मम एकम् अपि तत् न अस्ति ।"
+4231,1,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"यावत् किञ्चित् वनम् गच्छति , तावत् गह्वराकारवनगहनमध्ये सूर्यास्तमनवेलायाम् स्वयूथाद् भ्रष्टाम् प्रसववेदनया पीड्यमानाम् उष्ट्रीम् अपश्यत् ।"
+4231,6,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"यावत् किञ्चित् वनम् गच्छति , तावत् गह्वराकारवनगहनमध्ये सूर्यास्तमनवेलायाम् स्वयूथाद् भ्रष्टाम् प्रसववेदनया पीड्यमानाम् उष्ट्रीम् अपश्यत् ।"
+4232,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सः च दासेरकयुक्ताम् उष्ट्रीम् गृहीत्वा स्वस्थानाभिमुखः प्रस्थितः ।
+4234,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च तीक्ष्णम् परशुम् आदाय तस्याः कृते पल्लवानयनार्थम् पर्वतैकदेशे गतः ।
+4234,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च तीक्ष्णम् परशुम् आदाय तस्याः कृते पल्लवानयनार्थम् पर्वतैकदेशे गतः ।
+4235,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"तत्र च नूतनानि कोमलानि बहूनि पल्लवानि छित्त्वा शिरसि समारोप्य , तस्याः अग्रे निचिक्षेप ।"
+4236,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तया च तानि शनैः शनैः भक्षितानि ।
+4237,1,पश्चात्,AVK,AVN,AVP,Locative/temporal adverb (पश्चात्) tagged under AVK,High,contextual_mapping,पश्चात् पल्लवभक्षणप्रभावात् अहर्निशम् पीवरतनुः उष्ट्री सञ्जाता ।
+4238,2,अपि,AVK,AVN,SAMB,Clausal/discourse conjunction (अपि),High,approve,सः अपि दासेरकः महान् उष्ट्रः सञ्जातः ।
+4239,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः सः नित्यम् एव दुग्धम् गृहीत्वा स्वकुटुम्बम् परिपालयति ।
+4241,1,पश्चात्,AVK,AVN,AVP,Locative/temporal adverb (पश्चात्) tagged under AVK,High,contextual_mapping,"पश्चात् रथकारः व्यचिन्तयत् – “ अहो , किम् अन्यैः दुष्कृतकर्मभिः ।"
+4242,1,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,यावत् मम एतस्मात् एव उष्ट्रीपरिपालनात् अस्य कुटुम्बस्य भव्यम् सञ्जातम् तत्किम् अन्येन व्यापारेण ? ”
+4244,14,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तव सम्मतिः चेत् कुतः अपि धनिकात् किञ्चित् द्रव्यम् आदाय मया गुर्जरदेशे गन्तव्यम् करभग्रहणाय/NP, तावत् त्वया एतौ यत्नेन रक्षणीयौ/NP, यावत् अहम् अपराम् उष्ट्रीम् नीत्वा समागच्छामि ।"
+4244,19,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तव सम्मतिः चेत् कुतः अपि धनिकात् किञ्चित् द्रव्यम् आदाय मया गुर्जरदेशे गन्तव्यम् करभग्रहणाय/NP, तावत् त्वया एतौ यत्नेन रक्षणीयौ/NP, यावत् अहम् अपराम् उष्ट्रीम् नीत्वा समागच्छामि ।"
+4246,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च गुर्जरदेशम् गत्वा ऊष्ट्रीम् गृहीत्वा स्वगृहम् आगतः ।
+4246,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च गुर्जरदेशम् गत्वा ऊष्ट्रीम् गृहीत्वा स्वगृहम् आगतः ।
+4247,4,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,किम् बहुना तेन तथा कृतम् यथा तस्य प्रचुराः उष्ट्र्यः करभाः च सम्मिलिताः ।
+4247,6,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,किम् बहुना तेन तथा कृतम् यथा तस्य प्रचुराः उष्ट्र्यः करभाः च सम्मिलिताः ।
+4248,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तेन महदुष्ट्रयूथम् कृत्वा रक्षापुरुषः धृतः ।
+4250,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च अहर्निशम् दुग्धपानम् तस्य निरूपितम् ।
+4255,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तैः कलभैः अभिहितम् – “ अहो , मन्दमतिः अयम् दासेरकः यथा यूथाद्भ्रष्टः पृष्ठे स्थित्वा घण्टाम् वादयन् आगच्छति ।"
+4259,15,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,इत्थम् तस्य तद्वनम् गाहमानस्य तत्रस्थः कश्चित् सिंहः घण्टारवम् आकर्ण्य शब्दानुसारेण दृष्टिम् निपात्य अवलोकयति - यत् उष्ट्रीदासेरकाणाम् यूथम् गच्छति ।
+4260,11,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सः तु पुनः प्रतिदिवसम् इव पृष्ठे क्रीडाम् कुर्वन् वल्लरीः चरन् यावत् तिष्ठति , तावत् अन्ये दासेरकाः पानीयम् पीत्वा स्वगृहे गताः ।"
+4260,14,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सः तु पुनः प्रतिदिवसम् इव पृष्ठे क्रीडाम् कुर्वन् वल्लरीः चरन् यावत् तिष्ठति , तावत् अन्ये दासेरकाः पानीयम् पीत्वा स्वगृहे गताः ।"
+4261,5,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि वनात् निष्क्रम्य यावत् दिशः अवलोकयति , तावत् न कञ्चित् मार्गम् पश्यति , वेत्ति वा ।"
+4261,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि वनात् निष्क्रम्य यावत् दिशः अवलोकयति , तावत् न कञ्चित् मार्गम् पश्यति , वेत्ति वा ।"
+4262,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः यूथात् भ्रष्टः मन्दम् मन्दम् बृहत् शब्दम् कुर्वन् यावत् कियत् दूरम् गच्छति , तावत् तत् शब्दानुसारी सिंहः अपि क्रमम् कृत्वा निभृतः अग्रे व्यवस्थितः ।"
+4262,9,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः यूथात् भ्रष्टः मन्दम् मन्दम् बृहत् शब्दम् कुर्वन् यावत् कियत् दूरम् गच्छति , तावत् तत् शब्दानुसारी सिंहः अपि क्रमम् कृत्वा निभृतः अग्रे व्यवस्थितः ।"
+4262,14,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः यूथात् भ्रष्टः मन्दम् मन्दम् बृहत् शब्दम् कुर्वन् यावत् कियत् दूरम् गच्छति , तावत् तत् शब्दानुसारी सिंहः अपि क्रमम् कृत्वा निभृतः अग्रे व्यवस्थितः ।"
+4263,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः यावत् उष्ट्रः समीपम् आगतः , तावत् सिंहेन लम्फयित्वा ग्रीवायाम् गृहीतः मारितः च ।"
+4263,2,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः यावत् उष्ट्रः समीपम् आगतः , तावत् सिंहेन लम्फयित्वा ग्रीवायाम् गृहीतः मारितः च ।"
+4263,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"ततः यावत् उष्ट्रः समीपम् आगतः , तावत् सिंहेन लम्फयित्वा ग्रीवायाम् गृहीतः मारितः च ।"
+4272,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् सर्वथा कृतघ्नस्य अपि मे कुरु प्रसादम् उपदेशप्रदानेन ।
+4273,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4278,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4292,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् एनम् भक्षयतु स्वामी ।
+4295,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4299,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् तव एव गजः अयम् मया प्रसादीकृतः ।
+4302,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+4302,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+4307,11,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तम् अपि दृष्ट्वा असौ व्यचिन्तयत् – “ अहो , एकः तावत् दुरात्मा प्रणिपातेन अपवाहितः तत् कथम् इदानीम् एनम् अपवाहयिष्यामि ! नूनम् शूरः अयम् ।"
+4309,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+4309,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+4311,4,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,भेदः तत्र प्रयोक्तव्यः यतः सः वशकारकः ॥
+4314,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+4314,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+4318,1,एवम्,AVK,AVN,SAMB,Clausal/discourse conjunction (एवम्),High,approve,"एवम् सम्प्रधार्य , तस्य अभिमुखः भूत्वा गर्वोन्नतकन्धऱः ससम्भ्रमम् उवाच – “ माम ! कथम् अत्र भवान् मृत्युमुखे प्रविष्टः ? येन , एषः गजः सिंहेन व्यापादितः , सः च माम एतत् रक्षणे नियुज्य नद्याम् स्नानार्थम् गतः ।"
+4318,20,येन,AVK,AVN,SAMB,Clausal/discourse conjunction (येन),High,approve,"एवम् सम्प्रधार्य , तस्य अभिमुखः भूत्वा गर्वोन्नतकन्धऱः ससम्भ्रमम् उवाच – “ माम ! कथम् अत्र भवान् मृत्युमुखे प्रविष्टः ? येन , एषः गजः सिंहेन व्यापादितः , सः च माम एतत् रक्षणे नियुज्य नद्याम् स्नानार्थम् गतः ।"
+4318,28,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"एवम् सम्प्रधार्य , तस्य अभिमुखः भूत्वा गर्वोन्नतकन्धऱः ससम्भ्रमम् उवाच – “ माम ! कथम् अत्र भवान् मृत्युमुखे प्रविष्टः ? येन , एषः गजः सिंहेन व्यापादितः , सः च माम एतत् रक्षणे नियुज्य नद्याम् स्नानार्थम् गतः ।"
+4319,18,येन,AVK,AVN,SAMB,Clausal/discourse conjunction (येन),High,approve,"तेन गच्छता मम समादिष्टम् – “ यदि कश्चित् इह व्याघ्रः समायाति तर्हि त्वया सुगुप्तम् माम् आवेदनीयम् , येन वनम् इदम् मया निर्व्याघ्रः कर्त्तव्यम् ।"
+4320,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"यतः पूर्वम् व्याघ्रेण एकेन मया व्यापादितः गजः शून्ये भक्षयित्वा उच्छिष्टताम् नीतः , तत् दिनात् आरभ्य व्याघ्रान् प्रति प्रकुपितः अस्मि ।"
+4327,6,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,"तत् अस्य पार्श्वात् अस्य गजस्य यथा चर्मच्छेदः भवति , तथा करोमि ।"
+4327,10,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तत् अस्य पार्श्वात् अस्य गजस्य यथा चर्मच्छेदः भवति , तथा करोमि ।"
+4329,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् एष गजः सिंहेन हतः तिष्ठति ।
+4330,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अहम् च अस्य तत् आदिष्टः रक्षपालः ।
+4331,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"परम् तथा अपि यावत् सिंहः न समायाति , तावत् अस्य गजस्य मांसम् भक्षयित्वा तृप्तिम् कृत्वा द्रुततरम् व्रज ।"
+4331,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"परम् तथा अपि यावत् सिंहः न समायाति , तावत् अस्य गजस्य मांसम् भक्षयित्वा तृप्तिम् कृत्वा द्रुततरम् व्रज ।"
+4334,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः जीवन्नरः भद्रशतानि पश्यति ।
+4335,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4336,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,यत् शक्यम् ग्रसितुम् शस्तम् ग्रस्तम् परिणमेत् च यत् ।
+4339,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् सर्वथा तत् एव भुज्यते , यत् एव परिणमति ।"
+4339,7,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"तत् सर्वथा तत् एव भुज्यते , यत् एव परिणमति ।"
+4340,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अहम् इतः अपयास्यामि ।
+4347,2,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"अथ यावत् असौ तत् भेदकृतद्वारेण किञ्चित् मांसम् भक्षयति , तावत् अतिसङ्क्रुद्धः अपरः श्रृगालः समाययौ ।"
+4347,10,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"अथ यावत् असौ तत् भेदकृतद्वारेण किञ्चित् मांसम् भक्षयति , तावत् अतिसङ्क्रुद्धः अपरः श्रृगालः समाययौ ।"
+4352,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च तदभिमुखम् कृतप्रयाणः स्वदंष्ट्राभिः तम् विदार्य दिगन्तभाजम् कृत्वा स्वयम् सुखेन चिरकालम् हस्तिमांसम् बुभुजे ।
+4352,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च तदभिमुखम् कृतप्रयाणः स्वदंष्ट्राभिः तम् विदार्य दिगन्तभाजम् कृत्वा स्वयम् सुखेन चिरकालम् हस्तिमांसम् बुभुजे ।
+4355,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च यतः -
+4355,3,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,उक्तम् च यतः -
+4359,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+4366,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च चिरकालम् दुर्भिक्षम् पतितम् ।
+4370,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तेन विचिन्तितम् – “ अहो , वरम् स्वदेशः यत्र दुर्भिक्षे अपि सुखेन आस्थीयते , न च कोपि युद्धम् करोति ।"
+4397,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः विभवक्षयाद् अपमानपरम्परया परं विषादं ।
+4400,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4428,1,एवम्,AVK,AVN,SAMB,Clausal/discourse conjunction (एवम्),High,approve,एवम् संप्रधार्य भूयः अपि अचिन्तयत् – ” तत् अहम् अनशनम् कृत्वा प्राणान् उत्सृजामि ।
+4428,8,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,एवम् संप्रधार्य भूयः अपि अचिन्तयत् – ” तत् अहम् अनशनम् कृत्वा प्राणान् उत्सृजामि ।
+4429,7,एवम्,AVK,AVN,SAMB,Clausal/discourse conjunction (एवम्),High,approve,किम् अनेन नः व्यर्थजीवितव्यसनेन ? ” एवम् निश्चयम् कृत्वा सुप्तः ।
+4432,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अनेन एव रूपेण प्रातः त्वद्गृहम् आगमिष्यामि ।
+4437,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः अहम् अहर्निशम् केवलम् वित्तम् एव चिन्तयामि ।
+4438,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4450,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् अहम् अपि प्रातः प्रभूतान् आहूय लगुडैः शिरसि हन्मि , येन प्रभूतम् हाटकम् मे भवति ।"
+4450,11,येन,AVK,AVN,SAMB,Clausal/discourse conjunction (येन),High,approve,"तत् अहम् अपि प्रातः प्रभूतान् आहूय लगुडैः शिरसि हन्मि , येन प्रभूतम् हाटकम् मे भवति ।"
+4457,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अन्यत् च -
+4459,7,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तौ एव च करौ श्लाघ्यौ यौ तत् पूजाकरौ करौ ॥
+4461,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4471,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् गम्यताम् , न एवम् भूयः अपि वाच्यम् ।"
+4473,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् श्रुत्वा नापितः आह - “ भगवन् ! वेद्मि अहम् युष्मद्धर्मम् ।
+4479,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः नापितः अपि स्वगृहम् गतः ।
+4492,12,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,ते च सर्वे तत् आदेशकारिणः तत् सहिता वेगात् तत् गृहम् गताः यावत् पश्यन्ति तावत् रुधिरप्लावितदेहाः पलायमाना नग्नका दृष्टाः ।
+4492,14,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,ते च सर्वे तत् आदेशकारिणः तत् सहिता वेगात् तत् गृहम् गताः यावत् पश्यन्ति तावत् रुधिरप्लावितदेहाः पलायमाना नग्नका दृष्टाः ।
+4499,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः श्रेष्ठिनम् आहूय , ते भणितवन्तः - “ भोः श्रेष्ठिन् ! किम् त्वया कश्चित् क्षपणकः व्यापादितः ? ” ततः तेन अपि सर्वः क्षपणकवृत्तान्तः तेषाम् निवेदितः ।"
+4517,6,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,अपत्यस्नेहस्य सर्वस्नेहातिरिक्ततया सततम् एवम् आशङ्कते यत् - कदाचित् एष स्वजातिदोषवशात् अस्य दारकस्य विरुद्धम् आचरिष्यति इति ।
+4528,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ सा कदाचित् शय्यायाम् पुत्रम् शाययित्वा जलकुम्भम् आदाय , पतिम् उवाच - “ ब्राह्मण ! जलार्थम् अहम् तडागे यास्यामि ।"
+4531,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तस्याम् गतायाम् , ब्राह्मणः अपि शून्यम् गृहम् मुक्त्वा भिक्षार्थम् क्वचित् निर्गतः ।"
+4536,5,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,एवम् सा नकुलम् व्यापाद्य यावत् प्रलपन्ती गृहे आगच्छति तावत् सुतः तथा एव सुप्तः तिष्ठति ।
+4536,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,एवम् सा नकुलम् व्यापाद्य यावत् प्रलपन्ती गृहे आगच्छति तावत् सुतः तथा एव सुप्तः तिष्ठति ।
+4538,6,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"अत्र अन्तरे ब्राह्मणः गृहीतनिर्वापः समायातः यावत् पश्यन्ति , तावत् पुत्रशोकाभितप्ता ब्राह्मणी प्रलपति - “ भो भो लोभात्मन् ! लोभाभिभूतेन त्वया न कृतम् मत् वचः ।"
+4538,9,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"अत्र अन्तरे ब्राह्मणः गृहीतनिर्वापः समायातः यावत् पश्यन्ति , तावत् पुत्रशोकाभितप्ता ब्राह्मणी प्रलपति - “ भो भो लोभात्मन् ! लोभाभिभूतेन त्वया न कृतम् मत् वचः ।"
+4548,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4554,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4579,6,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तत्र सिप्राजले कृतस्नानाः महाकालम् प्रणम्य यावत् निर्गच्छन्ति , तावद् भैरवानन्दः नाम योगी संमुखः बभूव ।"
+4579,9,तावद्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावद्); AVP vs SAMB boundary,Medium,expert_review,"तत्र सिप्राजले कृतस्नानाः महाकालम् प्रणम्य यावत् निर्गच्छन्ति , तावद् भैरवानन्दः नाम योगी संमुखः बभूव ।"
+4580,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तम् ब्राह्मणोचितविधिना संभाव्य , तेन एव सह तस्य मठम् जग्मुः ।"
+4582,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तैः अभिहितम् - “ वयम् सिद्धियात्रिकाः , तत्र यास्यामः यत्र धनाप्तिः मृत्युः वा भविष्यति इति एष निश्चयः ।"
+4583,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,“ उक्तम् च -
+4587,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4606,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कथ्यताम् अस्माकम् कश्चिद् धनोपायः विवरप्रदेशशाकिनीसाधनश्मशानसेवनमहामांसविक्रयसाधकवर्तिप्रभृतीनाम् एकतमः इति ।
+4609,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4614,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,आह च - “ गम्यताम् हिमालयदिशि ।
+4619,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ असौ यावत्तम् प्रदेशम् खनति , तावत् ताम्रमयी भूमिः ।"
+4619,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"अथ असौ यावत्तम् प्रदेशम् खनति , तावत् ताम्रमयी भूमिः ।"
+4620,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तेन अभिहितम् - “ अहो , गृह्यताम् स्वेच्छया ताम्रम् ” ।"
+4629,3,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,सः अपि यावत् खनितुम् आरब्धः तावद् रूप्यमयी क्षितिः ।
+4629,6,तावद्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावद्); AVP vs SAMB boundary,Medium,expert_review,सः अपि यावत् खनितुम् आरब्धः तावद् रूप्यमयी क्षितिः ।
+4630,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः प्रहर्षितः प्राह – यत् - “ भो भो , गृह्यताम् यथेच्छया रूप्यम् ।"
+4634,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् नूनम् अग्रे सुवर्णमयी भविष्यति ।
+4636,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् आवाम् अग्रे यास्यावः ।
+4640,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि प्रहृष्टः यावत् खनति , तावत् सुवर्णभूमिम् दृष्ट्वा द्वितीयम् प्राह - “ भोः , गृह्यताम् स्वेच्छया सुवर्णम् ।"
+4640,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"सः अपि प्रहृष्टः यावत् खनति , तावत् सुवर्णभूमिम् दृष्ट्वा द्वितीयम् प्राह - “ भोः , गृह्यताम् स्वेच्छया सुवर्णम् ।"
+4646,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् उत्तिष्ठ , अग्रे गच्छावः ।"
+4652,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः द्रुततरम् गत्वा तम् अवोचत् - “ भोः , कः भवान् ? किम् एव चक्रेण भ्रमता शिरसि तिष्ठसि ? तत् कथय मे यदि कुत्रचित् जलम् अस्ति ।"
+4652,20,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"ततः द्रुततरम् गत्वा तम् अवोचत् - “ भोः , कः भवान् ? किम् एव चक्रेण भ्रमता शिरसि तिष्ठसि ? तत् कथय मे यदि कुत्रचित् जलम् अस्ति ।"
+4667,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः मया अन्यः नरः मस्तकधृतचक्रः दृष्टः , पृष्टः च ।"
+4668,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च एतत् जातम् ।
+4668,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च एतत् जातम् ।
+4674,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् आज्ञापय माम् स्वगृहाय ।
+4676,9,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तस्मिन् चिरयति सः सुवर्णसिद्धिः तस्य अन्वेषणपरः तत् पदपङ्क्त्या यावत् किञ्चिद् वनान्तरम् आगच्छति , तावत् रुधिरप्लावितशरीरः तीक्ष्णचक्रेण मस्तके भ्रमता सवेदनः क्वणन् उपविष्टः तिष्ठति इति ददर्श ।"
+4676,14,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तस्मिन् चिरयति सः सुवर्णसिद्धिः तस्य अन्वेषणपरः तत् पदपङ्क्त्या यावत् किञ्चिद् वनान्तरम् आगच्छति , तावत् रुधिरप्लावितशरीरः तीक्ष्णचक्रेण मस्तके भ्रमता सवेदनः क्वणन् उपविष्टः तिष्ठति इति ददर्श ।"
+4677,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तत् समीपवर्तिना भूत्वा , सर्वार्थम् पृष्टः - “ भद्र ! किम् एतत् ? ”"
+4687,4,यथा,AVK,AVN,SAMB,Clausal/discourse conjunction (यथा),High,approve,"बुद्धिहीना विनश्यन्ति , यथा ते सिंहकारकाः ” ॥"
+4695,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् पूर्वदेशम् गच्छामः ।
+4697,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा अनुष्ठिते किञ्चित् मार्गम् गत्वा , तेषाम् ज्येष्ठतरः प्राह - “ अहो , अस्माकम् एकः चतुर्थः मूढः , केवलम् बुद्धिमान् ।"
+4698,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"न च राजप्रतिग्रहः बुद्ध्या लभ्यते , विद्याम् विना ।"
+4699,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् न अस्मै स्वोपार्जितम् दास्यामि ।
+4700,1,तद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तद्),High,approve,तद् गच्छतु गृहम् ।
+4701,2,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"“ ततः द्वितीयेन अभिहितम् - “ भोः , सुबुद्धे ! गच्छ त्वम् स्वगृहम् , यतः ते विद्या न अस्ति ।"
+4702,2,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"“ ततः तृतीयेन अभिहितम् - “ अहो , न युज्यते एवम् कर्त्तुम् , यतः वयम् बाल्यात् प्रभृति एकत्र क्रीडिताः ।"
+4703,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् आगच्छतु महानुभावः अस्मतदुपार्जितवित्तस्य समभागी भविष्यति इति ।
+4704,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4708,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4712,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् आगच्छतु एषः अपि ” इति ।
+4714,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः च एकेन अभिहितम् - “ अहो , अद्य विद्याप्रत्ययः क्रियते ।"
+4714,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"ततः च एकेन अभिहितम् - “ अहो , अद्य विद्याप्रत्ययः क्रियते ।"
+4716,1,तद्,AVK,AVN,SAMB,Clausal/discourse conjunction (तद्),High,approve,तद् विद्याप्रभावेण जीवनसहितम् कुर्मः ।
+4718,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,“ ततः च तेन औत्सुक्यात् अस्थिसञ्चयः कृतः ।
+4720,3,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तृतीयः अपि यावत् जीवनम् सञ्चारयति , तावत् सुबुद्धिना निषिद्धः - “ भोः तिष्ठतु भवान् ।"
+4720,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तृतीयः अपि यावत् जीवनम् सञ्चारयति , तावत् सुबुद्धिना निषिद्धः - “ भोः तिष्ठतु भवान् ।"
+4724,2,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"“ ततः तेन अभिहितम् - “ तर्हि प्रतीक्षस्व क्षणम् , यावत् अहम् वृक्षम् आरोहामि ।"
+4726,4,यावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (यावत्); AVP vs SAMB boundary,Medium,expert_review,"तथा अनुष्ठिते , यावत् सजीवः कृतः तावत् ते त्रयः अपि सिंहेन उत्थाय व्यापादिताः ।"
+4726,7,तावत्,AVK,AVN,SAMB,Temporal/correlative discourse connector (तावत्); AVP vs SAMB boundary,Medium,expert_review,"तथा अनुष्ठिते , यावत् सजीवः कृतः तावत् ते त्रयः अपि सिंहेन उत्थाय व्यापादिताः ।"
+4727,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः च पुनः वृक्षात् अवतीर्य , गृहम् गतः ।"
+4729,4,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अतः परम् उक्तम् च सुवर्णसिद्धिना -
+4739,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत्र च विद्यामठे गत्वा पठन्ति ।
+4741,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तैः चतुर्भिः मिलित्वा उक्तम् - “ वयम् सर्वविद्यापारङ्गताः ।
+4742,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् उपाध्यायम् उत्कलापयित्वा स्वदेशे गच्छामः ।
+4749,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् महाजनमार्गेण गच्छामः ।
+4750,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ ते पण्डिता यावत् महाजनमेलापकेन सह यान्ति , तावत् रासभः कश्चित् तत्र श्मशाने दृष्टः ।"
+4755,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अहो ! अयम् अस्मदीयः बान्धवः ।
+4756,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः कश्चित् तस्य ग्रीवायाम् लगति , पादौ प्रक्षालयति ।"
+4757,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ यावत् ते पण्डिताः दिशावलोकनम् कुर्वन्ति तावत् कश्चित् उष्ट्रः दृष्टः ।
+4760,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् नूनम् एष धर्मः तावत ।
+4762,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तैः च रासभः उष्ट्रगीवायाम् बद्धः ।
+4765,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः यावत् अग्रे किञ्चित् स्तोकम् मार्गम् यान्ति तावत् काचित् नदी समासादिता ।
+4774,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः , एकस्य सूत्रिका घृतखण्डसंयुता भोजने दत्ता ।"
+4775,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः विचिन्त्य पण्डितेन उक्तम् यत् - “ दीर्घसूत्री विनश्यति ” एवम् उक्त्वा भोजनम् परित्यज्य गतः ।
+4775,5,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,ततः विचिन्त्य पण्डितेन उक्तम् यत् - “ दीर्घसूत्री विनश्यति ” एवम् उक्त्वा भोजनम् परित्यज्य गतः ।
+4776,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा द्वितीयस्य मण्डका दत्ताः , तेन अपि उक्तम् - “ अतिविस्तारविस्तीर्णं तत् भवेत् न चिरायुषम् ” ।"
+4778,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तृतीयस्य वटिका भोजने दत्ता ।
+4780,10,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"एवम् ते त्रयः अपि पण्डिताः क्षुत्क्षामकण्ठाः , लोकैः हास्यमानाः ततः स्थानात् स्वदेशम् गताः ” ।"
+4781,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ सुवर्णसिद्धिः आह - “ यत् त्वम् लोकव्यवहारम् अजानन् मया वार्यमाणः अपि न स्थितः ततः ईदृशीम् अवस्थाम् उपगतः ।
+4781,15,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,अथ सुवर्णसिद्धिः आह - “ यत् त्वम् लोकव्यवहारम् अजानन् मया वार्यमाणः अपि न स्थितः ततः ईदृशीम् अवस्थाम् उपगतः ।
+4782,1,अतः,AVK,AVN,SAMB,Clausal/discourse conjunction (अतः),High,approve,अतः अहम् ब्रवीमि - “ अपि शास्त्रेषु कुशलाः ” इति ।
+4783,10,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"तत् श्रुत्वा चक्रधरः आह - अहो , अकारणम् एतत् यतः हि -"
+4787,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4791,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा च -
+4798,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तयोः एकबुद्धिः नाम मण्डूकः मित्रताम् गतः ।
+4800,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ कदाचित् तेषाम् गोष्ठीगतानाम् जालहस्ता धीवराः प्रभूतैः मत्स्यैः व्यापादितः मस्तके विधृतैः अस्तमनवेलायाम् तस्मिन् जलाशये समायाताः ।
+4801,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः सलिलाशयम् दृष्ट्वा मिथः प्रोचुः - “ अहो ! बहुमत्स्यः अयम् ह्रदः दृश्यते , स्वल्पसलिलः च ।"
+4802,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् प्रभाते अत्र आगमिष्यामः ” ।
+4805,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः मण्डूकः आह - “ भोः , शतबुद्धे ! श्रुतम् धीवरोक्तम् भवता ? तत् किम् अत्र युज्यते कर्त्तुम् , पलायनम् अवष्टम्भः वा ? यत् कर्त्तुम् युक्तम् भवति , तत् आदिश्यताम् अद्य ” ।"
+4805,14,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"ततः मण्डूकः आह - “ भोः , शतबुद्धे ! श्रुतम् धीवरोक्तम् भवता ? तत् किम् अत्र युज्यते कर्त्तुम् , पलायनम् अवष्टम्भः वा ? यत् कर्त्तुम् युक्तम् भवति , तत् आदिश्यताम् अद्य ” ।"
+4805,29,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"ततः मण्डूकः आह - “ भोः , शतबुद्धे ! श्रुतम् धीवरोक्तम् भवता ? तत् किम् अत्र युज्यते कर्त्तुम् , पलायनम् अवष्टम्भः वा ? यत् कर्त्तुम् युक्तम् भवति , तत् आदिश्यताम् अद्य ” ।"
+4807,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4811,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् तावत् तेषाम् आगमनम् अपि न सम्पत्स्यते ।
+4820,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4824,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः वचनश्रवणमात्रात् अपि पितृपर्यायागतम् जन्मस्थानम् त्यक्तुम् न शक्यते ।
+4825,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4832,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अहम् अन्यम् जलाशयम् अद्य एव सभार्यः यास्यामि ” ।
+4836,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ अपराह्णसमये प्रहृष्टाः ते धीवराः स्वगृहम् प्रति प्रस्थिताः ।
+4839,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च वापीकण्ठोपगतेन मण्डूकेन तौ तथा नीयमानौ दृष्ट्वा अभिहिता स्वपत्नी - “ प्रिये ! पश्य पश्य -
+4842,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"अतः च “ वरम् बुद्धिः न सा विद्या ” यत् भवता उक्तम् तत्र इयम् मे मतिः यत् , न एकान्तेन बुद्धिः अपि प्रमाणम् ” ।"
+4842,10,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अतः च “ वरम् बुद्धिः न सा विद्या ” यत् भवता उक्तम् तत्र इयम् मे मतिः यत् , न एकान्तेन बुद्धिः अपि प्रमाणम् ” ।"
+4842,17,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अतः च “ वरम् बुद्धिः न सा विद्या ” यत् भवता उक्तम् तत्र इयम् मे मतिः यत् , न एकान्तेन बुद्धिः अपि प्रमाणम् ” ।"
+4855,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तस्य रात्रौ पर्यटतः , कदाचित् शृगालेन सह मैत्री संजाता ।"
+4858,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ कदाचित् तेन मदोद्धतेन रासभेन क्षेत्रमध्यस्थितेन शृगालः अभिहितः - “ भो भगिनीसुत ! पश्य पश्य , अतीव निर्मला रजनी , तत् अहम् गीतम् करिष्यामि ।"
+4858,21,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"अथ कदाचित् तेन मदोद्धतेन रासभेन क्षेत्रमध्यस्थितेन शृगालः अभिहितः - “ भो भगिनीसुत ! पश्य पश्य , अतीव निर्मला रजनी , तत् अहम् गीतम् करिष्यामि ।"
+4859,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कथय कतमेन रागेण करोमि ?
+4860,12,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,"सः आह - “ माम ! किम् अनेन वृथा अनर्थप्रचालनेन ? यतः चौरकर्मप्रवृत्तौ आवाम् , निभृतैः च चौरजारैः अत्र स्थातव्यम् ।"
+4861,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4865,1,अपरम्,AVK,AVN,SAMB,Clausal/discourse conjunction (अपरम्),High,approve,"अपरम् त्वदीयम् गीतम् न मधुरस्वरम् , शङ्खशब्दानुकार दूरात् अपि श्रूयते ।"
+4866,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अत्र क्षेत्रे रक्षापुरुषाः सुप्ताः सन्ति ।
+4868,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् भक्षय तावत् अमृतमयीः चिर्भटीः ।
+4871,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् श्रुत्वा रासभः आह - “ भोः , वनाश्रयत्वात् त्वम् गीतरसम् न वेत्सि , तेन एतत् ब्रवीषि ।"
+4872,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4877,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् किम् तेन स्वार्थभ्रंशकेन ? ”
+4878,15,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,रासभः आह - “ धिक धिक् मूर्ख ! किम् अहम् न जानामि गीतम् ? तत् यथा तस्य भेदाः शृणु -
+4891,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् कथम् भगिनीसुत ! माम् अनभिज्ञम् वदन् विनारयसि ? शृगालः आह - माम ! यदि एवम् , तत् अहम् तावत् वृतेः द्वारस्थितः क्षेत्रपालम् अवलोकयामि/KP, त्वम् पुनः स्वेच्छया गीतम् कुरु ” ।"
+4891,18,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् कथम् भगिनीसुत ! माम् अनभिज्ञम् वदन् विनारयसि ? शृगालः आह - माम ! यदि एवम् , तत् अहम् तावत् वृतेः द्वारस्थितः क्षेत्रपालम् अवलोकयामि/KP, त्वम् पुनः स्वेच्छया गीतम् कुरु ” ।"
+4892,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा अनुष्ठिते रासभरटनम् आकर्ण्य क्षेत्रपः क्रोधात् दन्तान् घर्षयन् प्रधावितः ।
+4894,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः च सच्छिद्रम् उलूखलम् तस्य गले बद्ध्वा क्षेत्रपालः प्रसुप्तः ।
+4894,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,ततः च सच्छिद्रम् उलूखलम् तस्य गले बद्ध्वा क्षेत्रपालः प्रसुप्तः ।
+4896,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4900,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तम् एव उदूखलम् आदाय वृत्तिम् चूणयित्वा पलायितुम् आरब्धः ।
+4917,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अनेन कर्त्तितेन प्रभूतानि पटकर्मोपकरणानि भविष्यन्ति ” ।
+4919,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तत्र वृक्षे कश्चित् व्यन्तरः समाश्रित आसीत् ।
+4920,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तेन अभिहितम् - “ भोः ! मदाश्रयः अयम् पादपः सर्वथा रक्षणीयः ।
+4923,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् अन्यत्र शीघ्रम् गम्यताम् ।
+4929,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ “ तथा” इति व्यन्तरेण प्रतिज्ञाते , सः कौलिकः प्रहृष्टः स्वगृहम् प्रति निवृत्तः यावत् अग्रे गच्छति ,"
+4931,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तस्य व्यन्तरवाक्यम् निवेदयामास यत् -
+4933,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कथय किम् प्रार्थये ? '
+4935,9,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"नापितः आह - “ भद्र ! यदि एवम् तत् राज्यम् प्रार्थयस्व , येन त्वम् राजा भवसि , अहम् त्वत् मन्त्री ।"
+4937,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4943,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः ताः स्वल्पमतयः भवन्ति ।
+4944,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4946,3,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,भूषणात् यम् च नारीणाम् न ताभिः मन्त्रयेत् सुधीः ॥
+4962,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अहम् त्वाम् प्रष्टुम् आगतः ।
+4963,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कथय किम् प्रार्थये ? एष तावत् मम मित्र नापितः वदति एवम् यत् - “ राज्यम् प्रार्थयस्व ” ।
+4963,13,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,तत् कथय किम् प्रार्थये ? एष तावत् मम मित्र नापितः वदति एवम् यत् - “ राज्यम् प्रार्थयस्व ” ।
+4965,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+4970,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+4974,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+4978,5,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,"दृष्ट्वा राज्यकृते विडम्बनगतम् , तस्मात् न तत् वाच्छयेत् ॥"
+4984,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् कथय किम् प्रार्थये ?
+4992,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् एवम् करिष्यामि ।
+5009,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तम् च घटम् नागदन्ते अवलम्ब्य तस्य अधस्तात् खट्वाम् निधाय सततम् एकदृष्ट्या तम् अवलोकयति ।
+5010,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ कदाचित् रात्रौ सुप्तः चिन्तयामास - यत् परिपूर्णः अयम् घटः तावत् शक्तुभिः वर्त्तते ।
+5010,7,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,अथ कदाचित् रात्रौ सुप्तः चिन्तयामास - यत् परिपूर्णः अयम् घटः तावत् शक्तुभिः वर्त्तते ।
+5011,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् यदि दुर्भिक्षम् भवति , तदा अनेन रूप्यकाणाम् शतम् उत्पत्स्यते ।"
+5033,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5041,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ वानरयूथाधिपः यः सः औशनसबार्हस्पत्यचाणक्यमतवित् , तत् अनुष्ठाता च तान् सर्वान् अपि अध्यापयति स्म ।"
+5041,7,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"अथ वानरयूथाधिपः यः सः औशनसबार्हस्पत्यचाणक्यमतवित् , तत् अनुष्ठाता च तान् सर्वान् अपि अध्यापयति स्म ।"
+5042,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तस्मिन् राजगृहे लघुकुमारवाहनयोग्यम् मेषयूथम् अस्ति ।
+5047,7,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तद्यदि वस्तुनः अभावात् कदाचित् उल्मुकेन ताडयिष्यन्ति तत् उर्णप्रचुरः अयम् मेषः स्वल्पेन अपि वह्निना प्रज्वलयिष्यति ।
+5051,5,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,शालिहोत्रेण पुनः एतत् उक्तम् यत् - “ वानरवसया अश्वानाम् वह्निदाहदोषः प्रशाम्यति ” तत् नूनम् एतेन भाव्यम् ।
+5051,13,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,शालिहोत्रेण पुनः एतत् उक्तम् यत् - “ वानरवसया अश्वानाम् वह्निदाहदोषः प्रशाम्यति ” तत् नूनम् एतेन भाव्यम् ।
+5054,1,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् -
+5058,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् स्यात् कलहः यत्र गृहे नित्यम् अकारणः ।
+5061,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+5065,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् न यावत् सर्वेषाम् संक्षयः भवति , तावत् एव एतत् राजगृहम् सन्त्यज्य वनम् गच्छामः ।"
+5066,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तत् तस्य वचनम् अश्रद्धेयम् श्रुत्वा मदोद्धता वानराः प्रहस्य प्रोचुः - “ भोः ! भवतः वृद्धभावात् बुद्धिवैकल्यम् सञ्जातम् , येन एतत् ब्रवीषि ।"
+5067,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5073,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् श्रुत्वा अश्रुकलुषाम् दृष्टिम् कृत्वा सः प्रोवाच - “ रे रे मूर्खाः ! यूयम् एतस्य सुखस्य परिणामम् न जानीथ ।
+5077,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5082,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तस्मिन् गते अन्यस्मिन् अहनि सः मेषः महानसे प्रविष्टः , यावत् सूपकारेण न अन्यत् किञ्चित् समासादितम् तावत् अर्द्धज्वलितकाष्ठेन ताड्यमानः जाज्वल्यमानशरीरः शब्दायमानः अश्वकुट्याम् प्रत्यासन्नवर्तिन्याम् प्रविष्टः ।"
+5085,1,अत्र,AVK,AVN,AVP,Locative/temporal adverb (अत्र) tagged under AVK,High,contextual_mapping,"अत्र अन्तरे राजा सविषादः शालिहोत्रज्ञान वैद्यान् आहूय , प्रोवाच - “ भोः ! प्रोच्यताम् एषाम् अश्वानाम् कश्चित् दाहोपशमनोपायः ” ।"
+5086,16,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"ते अपि शास्त्राणि विलोक्य प्रोचुः - “ देव ! प्रोक्तम् अत्र विषये भगवता शालिहोत्रेण , यत् -"
+5093,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ सः अपि वानरयूथपः तम् पुत्रपौत्रभ्रातृसुतभागिनेयादिसंक्षयम् ज्ञात्वा विषादम् उपागतः , सन्त्यक्ताहारक्रियः वनात् वनम् पर्यटति ।"
+5095,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5099,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तेन वृद्धवानरेण कुत्रचित् पिपासाकुलेन भ्रमता पद्मिनीखण्डमण्डितम् सरः समासादितम् ।
+5111,16,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,सः अपि श्रद्धा इयम् वचः तस्य श्रुत्वा रत्नमालाम् दत्वा प्राह - “ भो मित्र ! यत् समुचितम् भवति तत् कर्त्तव्यम् ” इति ।
+5116,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ भूभुजा तत् आकर्ण्य , सः वानरः समाहूतः , पृष्टः च - “ भो यूथाधिप ! किम् सत्यम् एतत् , रत्नमालासनाथम् सरः अस्ति क्व अपि ” ?"
+5118,5,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् यदि रत्नमालया प्रयोजनम् तत् मया सह कमपि प्रेषय , येन दर्शयामि ” ।"
+5134,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तत् सरः समासाद्य वानरः प्रत्यूषसमये राजानम् उवाच -
+5135,10,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,“ देव ! अत्र अर्धोदिते सूर्ये अन्तर्प्रविष्टानाम् सिद्धिः भवति तत् सर्वः अपि जन एकदा एव प्रविशतु ।
+5137,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ प्रविष्टाः ते लोकाः सर्वे भक्षिता राक्षसेन ।
+5138,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तेषु चिरमाणेषु राजा वानरम् आह - “ भो यूथाधिप ! किम् इति चिरायति मे परिजनः ” ?
+5140,5,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"साधितम् मया कुलक्षयजम् वैरम/NP, तत् गम्यताम् ।"
+5142,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5147,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ एतत् आकर्ण्य , राजा कोपाविष्टः पदाति एकाकी यथा आयात मार्गेण निष्क्रान्तः ।"
+5148,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तस्मिन् भूपतौ गते राक्षसः तृप्तः जलात् निष्क्रम्य सानन्दम् इदम् आह -
+5155,9,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तत् माम् एवंविधम् त्यक्त्वा क्व यास्यसि ? उक्तम् च -
+5163,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+5184,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ असौ भयत्रस्तमनाः प्रधावितुम् आरब्धः ।
+5187,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तम् तथा अगणितखलीनाकर्षणम् मत्वा चौरः चिन्तयामास - “ अहो , न एवंविधा वाजिनः भवन्ति अगणितखलीनाः ।"
+5188,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् नूनम् अनेन अश्वरूपेण राक्षसेन भवितव्यम् ।
+5189,1,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,यत् यदि कञ्चित् पांशुलम् भूमिदेशम् अवलोकयामि तदा आत्मानम् तत्र पातयामि ।
+5193,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः द्वौ अपि तौ पृथक्भूतौ परमानन्दभाजौ , जीवितविषये लब्धप्रत्याशौ सम्पन्नौ ।"
+5194,2,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,“ अथ तत्र वटे कश्चित् राक्षससुहृत् वानरः स्थितम् आसीत् ।
+5204,2,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"“ तत् प्रेषय माम् , येन गृहम् गच्छामि ।"
+5207,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5211,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+5220,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ ताम् त्रिस्तनीम् जाताम् श्रुत्वा/KKS, सः राजा कञ्चुकिनः प्रोवाच यत् -"
+5220,10,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"अथ ताम् त्रिस्तनीम् जाताम् श्रुत्वा/KKS, सः राजा कञ्चुकिनः प्रोवाच यत् -"
+5222,10,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,तत् श्रुत्वा कञ्चुकिनः प्रोचुः - “ महाराज ! ज्ञायते यत् अनिष्टकारिणी त्रिस्तनी कन्या भवति ।
+5224,1,यतः,AVK,AVN,SAMB,Clausal/discourse conjunction (यतः),High,approve,यतः -
+5228,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+5238,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तस्य कमलोदरकोमलौ पादौ दृष्ट्वा ब्राह्मणः राक्षसम् अपृच्छत् - “ भोः ! किम् एवंविधौ ते पादौ अतिकोमलौ ” ? राक्षसः आह - “ भोः ! व्रतम् अस्ति , न अहम् आर्द्रपादः भूमिम् स्पृशामि ” ।"
+5239,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः तत् श्रुत्वा आत्मनः मोक्षोपायम् चिन्तयन् सरः प्राप्तः ।
+5240,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः राक्षसेन अभिहितम् - “ भोः ! यावत् अहम् स्नानम् कृत्वा/KKS, देवतार्चनविधिम् विधाय आगच्छामि/KP, तावत् त्वया अतः स्थानात् अन्यत्र न गन्तव्यम् ” ।"
+5243,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,तथा अनुष्ठिते राक्षसः व्रतभङ्गभयात् तस्य पृष्ठम् न गतः ” ।
+5245,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तेभ्यः तत् श्रुत्वा राजा द्विजान् आहूय प्रोवाच - “ भो ब्राह्मणाः ! त्रिस्तनी मे कन्या समुत्पन्ना , तत् किम् तस्याः प्रतिविधानम् अस्ति , न वा ” ?"
+5245,19,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"अथ तेभ्यः तत् श्रुत्वा राजा द्विजान् आहूय प्रोवाच - “ भो ब्राह्मणाः ! त्रिस्तनी मे कन्या समुत्पन्ना , तत् किम् तस्याः प्रतिविधानम् अस्ति , न वा ” ?"
+5253,1,तस्मात्,AVK,AVN,SAMB,Clausal/discourse conjunction (तस्मात्),High,approve,तस्मात् अस्याः दर्शनम् परिहरतु देवः ।
+5254,1,तथा,AVK,AVN,SAMB,Clausal/discourse conjunction (तथा),High,approve,"तथा यदि कश्चित् उद्वाहयति , तत् एनाम् तस्मै दत्त्वा , देशत्यागेन सः नियोजयितव्यः इति ।"
+5254,6,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तथा यदि कश्चित् उद्वाहयति , तत् एनाम् तस्मै दत्त्वा , देशत्यागेन सः नियोजयितव्यः इति ।"
+5257,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तेषाम् तत् वचनम् आकर्ण्य सः राजा पटहशब्देन सर्वत्र घोषणाम् आज्ञापयामास -
+5263,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तत्र एव नगरे कश्चित् अन्धः तिष्ठति ।
+5264,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तस्य च मन्थरकनामा कुब्जः अग्रेसरः यष्टिग्राही ।
+5266,9,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"यदि कथम् अपि दैवात् कन्या लभ्यते , सुवर्णप्राप्तिः च भवति , तदा सुखेन सुवर्णप्राप्त्या कालः व्रजति ।"
+5267,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ यदि तस्य दोषतः मृत्युः भवति , दारिद्र्योपात्तस्य अस्य क्लेशस्य पर्यन्तः भवति ।"
+5268,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5277,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः तैः राजपुरुषैः गत्वा , राज्ञे निवेदितम् - “ देव ! अन्धेन केनचित् पटहः स्पृष्टः ।"
+5278,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् अत्र विषये देवः प्रमाणम् ” ।
+5283,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ राजादेशात् तैः रक्षापुरुषैः तम् नदीतीरे नीत्वा सुवर्णलक्षेण समम् विवाहविधिना त्रिस्तनीम् तस्मै दत्त्वा , जलयाने निधाय कैवर्ताः प्रोक्ताः - “ भोः ! देशान्तरम् नीत्वा कस्मिंश्चित् अधिष्ठाने अन्धः सपत्नीकः , कुब्जकेन सह मोचनीयः ” ।"
+5289,4,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,सुस्वादुः सागरः स्त्रीणाम् तत् सतीत्वम् प्रजायते ॥
+5291,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ अन्येद्युः त्रिस्तन्या मन्थरकः अभिहितः - “ भोः सुभग ! यदि एषः अन्धः कथञ्चित् व्यापाद्यते , तत् आवयोः सुखेन कालः याति ।"
+5292,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् अन्विष्यताम् कुत्रचित् विषम् , येन अस्मै तत् प्रदाय सुखिनी भवामि ।"
+5302,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"तत् यावत् अहम् गृहकृत्यम् करोमि , तावत् त्वम् दर्वीम् आदाय क्षणम् एकम् तान् प्रचालय ” ।"
+5304,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ तस्य मत्स्यात् मथ्नतः विषगर्भवाष्पेण संस्पृष्टम् नीलपटलम् चक्षुर्भ्याम् अगलत् ।
+5306,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः लब्धदृष्टः जातः यावत् पश्यति , तावत् तक्रमध्ये कृष्णसर्पखण्डानि केवलानि एव अवलोकयति ।"
+5314,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ कुब्जप्रहारेण तस्याः तृतीयः स्तनः उरसि प्रविष्टः ।
+5321,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ एवम् एव यः वर्त्तते , सः त्वम् इव नूनम् विनश्यति ।"
+5322,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,तथा च -
+5332,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् किम् पारिजातहरिचन्दनतरुसंभवम् ? किम् वा किञ्चित् अमृतमयफलम् अयम् अव्यक्तेन अपि विधिना आपतितम् “ !
+5334,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,"ततः विहस्य प्रथमवक्त्रेण अभिहितम् - “ आवयोः तावत् एकम् उदरम् , एका तृप्तिः च भवति ।"
+5335,1,ततः,AVK,AVN,SAMB,Temporal/correlative discourse connector (ततः); AVP vs SAMB boundary,Medium,expert_review,ततः किम् पृथक्भक्षितेन ? वरम् अनेन शेषेण प्रिया तोष्यते ” ।
+5337,7,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,सा अपि तत् आस्वाद्य प्रहृष्टतमालिङ्गनचुम्बनसम्भावनादि अनेकचाटुपरा च बभूव ।
+5339,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ अन्येद्युः द्वितीयमुखेन विषफलम् प्राप्तम् ।
+5341,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् तव अपमानात् भक्षयामि ” ।
+5344,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,अथ एवम् वदता तेन अपमानेन तत् फलम् भक्षितम् ।
+5348,1,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,तत् गच्छ गृहम् ।
+5350,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,उक्तम् च -
+5354,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,अपि च -
+5361,2,च,AVK,AVN,SAMB,Clausal/discourse conjunction (च),High,approve,"सः च प्रयोजनवशात् ग्रामे प्रस्थितः स्वमात्राभिहितः , यत् - “ वत्स ! कथम् एकाकी व्रजसि ? तत् अन्विष्यताम् कश्चित् द्वितीयः सहायः ” ।"
+5361,8,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,"सः च प्रयोजनवशात् ग्रामे प्रस्थितः स्वमात्राभिहितः , यत् - “ वत्स ! कथम् एकाकी व्रजसि ? तत् अन्विष्यताम् कश्चित् द्वितीयः सहायः ” ।"
+5365,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ तस्य तम् निश्चयम् ज्ञात्वा/KKS, समीपस्थवाप्याः सकाशात् कर्कटम् आदाय मात्राभिहितः - “ वत्स ! अवश्यम् यदि गन्तव्यम् , तत् एष कर्कटः अपि सहायः भवतु ।"
+5365,19,तत्,AVK,AVN,SAMB,Clausal/discourse conjunction (तत्),High,approve,"अथ तस्य तम् निश्चयम् ज्ञात्वा/KKS, समीपस्थवाप्याः सकाशात् कर्कटम् आदाय मात्राभिहितः - “ वत्स ! अवश्यम् यदि गन्तव्यम् , तत् एष कर्कटः अपि सहायः भवतु ।"
+5368,1,अथ,AVK,AVN,SAMB,Temporal/correlative discourse connector (अथ); AVP vs SAMB boundary,Medium,expert_review,"अथ गच्छन् ग्रीष्मोष्मणा सन्तप्तः कश्चित् मार्गस्थम् वृक्षम् आसाद्य , तत्र एव प्रसुप्तः ।"
+5374,12,यत्,AVK,AVN,SAMB,Clausal/discourse conjunction (यत्),High,approve,प्रसन्नः भूत्वा अब्रवीत् - “ भोः ! सत्यम् अभिहितम् मम मात्रा यत् - ‘ पुरुषेण कोपि सहायः कार्यः ।

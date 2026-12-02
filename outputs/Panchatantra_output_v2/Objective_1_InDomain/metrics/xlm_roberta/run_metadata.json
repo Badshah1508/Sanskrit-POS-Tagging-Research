@@ -1,0 +1,12 @@
+{
+  "run_id": "obj1_xlm_roberta_s42",
+  "objective": "Objective_1_InDomain",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "dataset_version": "panchatantra_v2",
+  "seed": 42,
+  "train_time_sec": 308.7,
+  "inference_time_sec": 2.37,
+  "val_macro_f1": 0.5169277846779893,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/xlm_roberta/checkpoint"
+}

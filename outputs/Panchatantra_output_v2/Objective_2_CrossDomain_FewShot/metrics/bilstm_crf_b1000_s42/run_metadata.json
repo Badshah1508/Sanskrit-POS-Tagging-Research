@@ -1,0 +1,14 @@
+{
+  "run_id": "obj2_fs_bilstm_crf_b1000_s42",
+  "objective": "Objective_2_FewShot",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "model_key": "bilstm_crf",
+  "budget": 1000,
+  "seed": 42,
+  "annotated_sentences": 1000,
+  "annotated_tokens": 9224,
+  "train_time_sec": 14.07,
+  "inference_time_sec": 0.45,
+  "checkpoint_retained": true
+}

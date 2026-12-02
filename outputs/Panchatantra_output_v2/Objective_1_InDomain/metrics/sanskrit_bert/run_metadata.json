@@ -1,0 +1,12 @@
+{
+  "run_id": "obj1_sanskrit_bert_s42",
+  "objective": "Objective_1_InDomain",
+  "model_id": "M5",
+  "model_name": "Sanskrit-BERT",
+  "dataset_version": "panchatantra_v2",
+  "seed": 42,
+  "train_time_sec": 439.62,
+  "inference_time_sec": 1.08,
+  "val_macro_f1": 0.49622264053334497,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/sanskrit_bert/checkpoint"
+}

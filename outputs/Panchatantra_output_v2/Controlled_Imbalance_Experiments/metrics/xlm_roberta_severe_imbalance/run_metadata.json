@@ -1,0 +1,8 @@
+{
+  "run_id": "ctrl_xlm_roberta_severe_imbalance",
+  "objective": "Controlled_Imbalance",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "condition": "severe_imbalance",
+  "train_time_sec": 411.78
+}

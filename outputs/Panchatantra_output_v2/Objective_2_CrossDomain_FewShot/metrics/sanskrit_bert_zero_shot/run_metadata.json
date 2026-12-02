@@ -1,0 +1,9 @@
+{
+  "run_id": "obj2_zeroshot_sanskrit_bert_s42",
+  "objective": "Objective_2_ZeroShot",
+  "model_id": "M5",
+  "model_name": "Sanskrit-BERT",
+  "seed": 42,
+  "inference_time_sec": 1.1,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/sanskrit_bert/checkpoint"
+}

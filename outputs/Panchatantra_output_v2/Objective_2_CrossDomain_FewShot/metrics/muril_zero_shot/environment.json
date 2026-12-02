@@ -1,0 +1,9 @@
+{
+  "python_version": "3.12.12",
+  "pytorch_version": "2.10.0+cu128",
+  "transformers_version": "5.2.0",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "gpu_name": "NVIDIA H100 NVL",
+  "timestamp_utc": "2026-12-01T12:19:49.561739+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_sanskrit_bert_data_augmentation",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M5",
+  "model_name": "Sanskrit-BERT",
+  "model_key": "sanskrit_bert",
+  "technique": "data_augmentation",
+  "train_time_sec": 854.66,
+  "inference_time_sec": 3.76,
+  "checkpoint_retained": false
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_muril_data_augmentation",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "technique": "data_augmentation",
+  "train_time_sec": 1319.36,
+  "inference_time_sec": 4.49,
+  "checkpoint_retained": false
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_indicbert_focal_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "model_key": "indicbert",
+  "technique": "focal_loss",
+  "train_time_sec": 1410.6,
+  "inference_time_sec": 4.96,
+  "checkpoint_retained": false
+}

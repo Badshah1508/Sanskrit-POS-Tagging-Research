@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_bilstm_crf_weighted_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "model_key": "bilstm_crf",
+  "technique": "weighted_loss",
+  "train_time_sec": 124.59,
+  "inference_time_sec": 0.46,
+  "checkpoint_retained": true
+}

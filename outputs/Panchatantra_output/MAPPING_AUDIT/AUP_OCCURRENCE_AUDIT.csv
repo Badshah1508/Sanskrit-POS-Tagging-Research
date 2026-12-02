@@ -1,0 +1,118 @@
+sentence_id,word_number,token,source_tag,current_target_tag,proposed_target_tag,grammatical_justification,confidence,decision,sentence
+57,8,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"” भो भगवन् ! मदनुग्रहार्थम् एतान् अर्थशास्त्रम् प्रति द्राक् यथा अनन्यसदृशान् विदधासि तथा कुरु ,"
+68,7,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"यदि अहम् षड्मासाभ्यन्तरे तव पुत्रान् नयशास्त्रम् प्रति अनन्यसदृशान् न करिष्यामि , ततः न अर्हति देवः देवमार्गम् संदर्शयितुम् ।"
+113,6,दूरतः,AUP,UP,AVP,Spatial/manner adverbial indeclinable (दूरतः),High,contextual_mapping,त्यक्त्वा जनयितारम् स्वम् निःस्वम् गच्छति दूरतः ॥
+260,7,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,सेवावृत्तिविदाम् च एव न आश्रयः पार्थिवम् विना ॥
+272,1,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,विना मलयम् अन्यत्र चन्दनम् न प्ररोहति ॥
+326,2,सार्धम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सार्धम्),High,approve,अन्तःपुरचरैः सार्धम् यः न मन्त्रम् समाचरेत् ।
+444,4,समम्,AUP,UP,AVP,Adverbial usage ('equally' among servants),High,contextual_mapping,निर्विशेषम् यदा स्वामी समम् भृत्येषु वर्तते ।
+447,2,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,न विना पार्थिवः भृत्यैः न भृत्याः पार्थिवम् विना ।
+447,8,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,न विना पार्थिवः भृत्यैः न भृत्याः पार्थिवम् विना ।
+450,2,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,भृत्यैः विना स्वयम् राजा लोकानुग्रहकारिभिः ।
+486,6,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,श्रुत्वा साङ्ग्रामिकीम् वार्ताम् भविष्याम् स्वामिनम् प्रति ।
+593,5,समीपम्,AUP,UP,AVP,Spatial/manner adverbial indeclinable (समीपम्),High,contextual_mapping,सः च तम् परिज्ञाय समीपम् गत्वा स्वयम् एव कौतुकात् अताडयत् ।
+641,3,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,न विश्वासम् विना शत्रुः देवानाम् अपि सिद्ध्यति ।
+729,3,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,मम हृदयेन सह सम्मन्त्र्य भवता इदम् अभिहितम् ।
+748,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,परम् त्वया राजप्रसादम् आसाद्य मया सह समयधर्मेण वर्तितव्यम् ।
+800,2,सार्धम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सार्धम्),High,approve,जल्पन्ति सार्धम् अन्येन पश्यन्ति अन्यम् सविभ्रमाः ।
+851,20,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,अपरम् मया अस्य भूपतेः अथवा अन्यस्य अपि कस्यचित् राजसंबन्धिनः स्वप्ने अपि न अनिष्टम् कृतम् तत् किम् एवम् पराङ्मुखः माम् प्रति भूपतिः ? “ इति ।
+892,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"तेन अपि आत्मवृत्तान्तः कथितः , यथा सार्थवाहेन वर्धमानेन सह वियोगः सञ्जातः तथा सर्वम् निवेदितम् ।"
+897,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,ततः च करटकदमनकनिक्षिप्तराज्यभारः सञ्जीवकेन सह सुभाषितगोष्ठीसुखम् अनुभवन् आस्ते ।
+952,5,सहसा,AUP,UP,AVP,Spatial/manner adverbial indeclinable (सहसा),High,contextual_mapping,"अक्षैः च अपि युधिष्ठिरेण सहसा प्राप्तः हि अनर्थः कथम् ,"
+1083,16,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,एवम् उक्त्वा सर्वेषाम् पाशच्छेदम् कृत्वा हिरण्यकः चित्रग्रीवम् आह - “ मित्र ! गम्यताम् अधुना स्वाश्रयम् प्रति ।
+1104,16,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"वायसः आह - “ अहम् तव पार्श्वे गुरुकार्येण समागतः , तत् किम् न क्रियते मया सह दर्शनम् ? ”"
+1105,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,हिरण्यकः आह - “ न मे अस्ति त्वया सह सङ्गमेन प्रयोजनम् ” इति ।
+1108,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् क्रियताम् मया सह मैत्री ।
+1111,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् का त्वया सह मम मैत्री ? तद् गम्यताम् ।
+1124,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,हिरण्यकः आह - “ भोः ! त्वया वैरिणा सह कथम् मैत्रीम् करोमि ? उक्तम् च -
+1128,8,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"वायसः आह — “ भोः ! त्वया सह दर्शनम् अपि न अस्ति , कुतः वैरम् ? तत् किम् अनुचितम् वदसि ? ”"
+1160,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तस्मात् कुरु मया सह समागमम् मित्रधर्मार्थम् ।
+1162,8,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,हिरण्यकः आह — “ भोः ! त्वया सह मम कः समागमः ! श्रूयताम् नीतिसर्वस्वम् -
+1227,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"दुर्गस्थेन अपि त्वया मया सह नित्यम् एव आलापः गुणदोषसुभाषितगोष्ठीकथाः सर्वदा कर्तव्याः , यदि एवम् न विश्वसिषि ।"
+1247,3,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,न उपकारम् विना प्रीतिः कथञ्चित् कस्यचित् भवेत् ।
+1265,13,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,एवम् सः मूषकः तत् उपकाररञ्जितः तथा विश्वस्तः यथा तस्य पक्षमध्ये प्रविष्टः तेन सह सर्वदा एव गोष्ठीम् करोति ।
+1279,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् भक्षणात् तेन सह सुभाषितगोष्ठीसुखम् अनुभवन् सुखेन कालम् नयिष्यामि ।
+1291,11,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,हिरण्यकः आह — ‘ यदि एवम् तत् अहम् अपि त्वया सह गमिष्यामि ।
+1299,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् कथम् भवतः मया सह गमनम् “ ?
+1301,17,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,” तत् श्रुत्वा सानन्दं वायसः आह - “ यदि एवम् तत् धन्यः अहम् यत् भवता अपि सह तत्र कालम् नयामि ।
+1376,3,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,एवम् तेन सह सकलाम् रात्रिम् विग्रहपरस्य मे कालः व्रजति ।
+1383,3,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तेन मया सह साह्लादम् न जल्पसि ।
+1471,6,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,सः च पापर्द्धिं कर्तुम् वनम् प्रति प्रस्थितः ।
+1521,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"किन्तु असंख्ययूथपरिवृतः पश्यतः मे परिभ्रमन् इतः ततः सर्वजनेन सह आगच्छति , याति च ।"
+1526,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"अभ्यागतः आह - “ तर्हि प्रत्यूषे त्वया मया सह स्थातव्यम् , येन द्वौ अपि जनचरणामलिनायाम् भूमौ तत्पदानुसारेण गच्छावः ।"
+1566,2,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,वित्तेन सह गतः अस्य कूर्दनोत्साहः ।
+1692,23,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,एवम् च श्रुत्वा सा सखी तत् सकाशम् गत्वा शीघ्रम् अब्रवीत् - यत् — ” अहम् चन्द्रवत्या तव अन्तिकम् प्रेषिता भणितम् च त्वाम् प्रति तया यत् मम त्वत् दर्शनात् मनोभवेन पश्चिमावस्था कृता ।
+1710,14,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तथा च राजपुत्र्या “ सः एव अयम् ” इति आश्वस्तचित्तया स्नानखादनपानाच्छादनादिना सम्मान्य तेन सह शयनतलम् आश्रितया तत् अङ्गसंस्पर्शसंजातहर्षरोमाञ्चितगात्रया उक्तम् — ” युष्मद् दर्शनमात्रानुरक्तया मया आत्मा प्रदत्तः अयम् ।
+1712,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् कस्मात् मया सह न ब्रवीषि ? ” ।
+1722,23,समं,AUP,UP,K,Case-governing postposition (Karmapravacanīya: समं),High,approve,अथ सा तम् आयान्तम् दृष्ट्वा “ सः एव अयम् अस्मत् वल्लभः ” इति रात्रौ घनतरान्धकारव्यामोहिता उत्थाय भोजनाच्छादनादिक्रियाम् कारयित्वा गान्धर्वविवाहेन आत्मानम् विवाहयित्वा तेन समं शयने स्थिता विकसितवदनकमला तम् आह - “ किम् अद्य अपि मया सह विश्रब्धम् भवान् न ब्रवीति ? ” ।
+1722,35,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,अथ सा तम् आयान्तम् दृष्ट्वा “ सः एव अयम् अस्मत् वल्लभः ” इति रात्रौ घनतरान्धकारव्यामोहिता उत्थाय भोजनाच्छादनादिक्रियाम् कारयित्वा गान्धर्वविवाहेन आत्मानम् विवाहयित्वा तेन समं शयने स्थिता विकसितवदनकमला तम् आह - “ किम् अद्य अपि मया सह विश्रब्धम् भवान् न ब्रवीति ? ” ।
+1727,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,प्राप्तव्यमर्थः अपि तैः सह गन्तुम् आरब्धवान् ।
+1734,11,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"सः अब्रवीत् - “ भोः ! अहम् अपि हस्तिभयपलायितः भवद्भिः सह आयातः , न जाने किम् इदम् वृत्तम् ।"
+1745,15,समम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: समम्),High,approve,"अभयदानम् दत्वा राजा पृथक् - पृथक्/A वृत्तान्तान् ज्ञात्वा अवगततत्त्वः तस्मै प्राप्तव्यमर्थाय स्वदुहितरम् सबहुमानम् ग्रामसहस्रेण समम् सर्वालङ्कारपरिवारयुताम् दत्वा , “ त्वम् मे पुत्रः असि ” इति नगरविदितम् तम् यौवराज्ये अभिषिक्तवान् ।"
+1748,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,अथ सः अपि स्वगोत्रेण सह विविधभोगान् उपभुञ्जानः सुखेन अवस्थितः ।
+1765,16,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"तत् मम अपि अद्य अस्य विषये विश्वासः समुत्पन्नः , यतः नीतिविरुद्ध इयम् मैत्री मांसाशिभिः वायसैः सह जलचराणाम् ।"
+1841,2,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,शेते सह शयानेन गच्छन्तम् अनुगच्छति ।
+1885,10,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,तत्र च वर्षमात्रेण अपि सुवर्णशतपञ्चकम् उपार्ज्य भूयः अपि स्वस्थानम् प्रति प्रस्थितो यावत् अर्धपथे स्थितम् अटवीगतम् तम् वटम् समासादयति तावत् भगवान् भानुः अस्तम् जगाम ।
+1896,12,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"न ते भोजनाच्छादनाभिः अधिकाम्/ वराटिकाम् अपि सहे , तत् गच्छ स्वगृहम् प्रति ।"
+1922,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,सः कदाचित् स्वभार्यया सह नदीतीरे सुखोपविष्टः तिष्ठति ।
+1928,28,समम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: समम्),High,approve,श्रृगालः आह - प्रिये ! न ज्ञायते कदाचित् एतयोः पतनम् भविष्यति वा न वा ? तत् किम् वृथाश्रमाय माम् नियोजयसि ? अत्रस्थः तावत् जलार्थम् आगतान् मूषकान् भक्षयिष्यामि समम् त्वया ।
+2129,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् युक्तम् सम्पन्नम् यत् भवता सह मे दर्शनम् सञ्जातम् ।
+2147,4,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,हिरण्यकम् च चित्राङ्गपाशमोक्षणम् प्रति कृतनिश्चयम् पृष्ठम् आरोप्य भूयः अपि सत्त्वरम् चित्राङ्गसमीपे गतः ।
+2155,17,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"तत् आकर्ण्य विहसि आह हिरण्यकः - “ किम् मयि अपि समायाते लुब्धकात् बिभेषि ? यतः शास्त्रम् प्रति महती मे विरक्तिः सम्पन्ना यद् भवद्विधा अपि नीतिशास्त्रविदः एनाम् अवस्थाम् प्राप्नुवन्ति , तेन त्वाम् पृच्छामि ।"
+2195,11,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,एवम् विचिन्त्य तम् दर्भैः सञ्छाद्य धनुषि समारोप्य स्कन्धे कृत्वा गृहम् प्रति प्रस्थितः ।
+2261,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"चित्राङ्गः अपि अप्राप्तस्य अपि तस्य/SN, ततः उत्थाय वायसेन सह पलायितः ।"
+2266,7,समम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: समम्),High,approve,"क्षुत्क्षामः अत्र वने भ्रमामि शिशुकैः त्यक्तः समम् भार्यया/NP,"
+2272,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,न च मित्रेण सह व्याजेन वर्त्तितव्यम् ” इति ।
+2275,2,समम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: समम्),High,approve,तैः समम् न पराभूतिम् सम्प्राप्नोति कथञ्चन ॥
+2357,8,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,सः आह - “ भवत अतीतदिवसे यूथेन सह आगच्छता प्रभूताः शशका निपातिताः ।
+2366,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"शशकः आह - “ भोः ! आगच्छ मया सह एकाकी , येन दर्शयामि ।"
+2385,7,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,अथ कदाचित् कपिञ्जलः प्राणयात्रार्थम् अन्यैः चटकैः सह अन्यम् पक्वशालिप्रायम् देशम् गतः ।
+2386,42,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,"ततः यावत् निशासमये अपि न आयातः तावत् अहम् सः उद्वेगमनाः तत् वियोगदुःखितः चिन्तितवान् - “ अहो , किम् अद्य कपिञ्जलः न आयातः ? किम् केन अपि पाशेन बद्धः , आहास्वित् केन अपि व्यापादितः ? सर्वथा यदि कुशला भवति , तत् माम् विना न तिष्ठति ।"
+2411,14,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"कपिञ्जलः आह - “ भोः ! यदि स्मृतिम् प्रमाणीकरोषि , तत् आगच्छ मया सह , येन स्मृतिपाठकम् पृच्छावः ।"
+2474,4,दूरात्,AUP,UP,AVP,Spatial/manner adverbial indeclinable (दूरात्),High,contextual_mapping,किन्तु अहम् वृद्धः दूरात् युवयोः भाषान्तरम् सम्यङ्क न श्रृणोमि ।
+2495,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,केवलम् अवशिष्टः भद्रासनोपविष्टाभिषेकाभिमुखः दिवान्धः कृकालिकया सह आस्ते ।
+2506,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,इति एवम् अभिधाय कृकालिकया सह स्वाश्रयम् गतः ।
+2523,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तदा प्रभृति अस्माभिः सह कौशिकानाम् अन्वयगतम् वैरम् अस्ति ।
+2550,5,अन्तरम्,AUP,UP,N,Nominal/distance complement (अन्तरम्),Medium,expert_review,"अथ यावत् किञ्चित् अध्वनः अन्तरम् गच्छति , तावत् द्वितीयः धूर्त्तः सम्मुखे समुपेत्य तम् उवाच - “ भोः ब्रह्मन् ! कष्टम् कष्टम् ! यदा अपि वल्लभः अयम् ते मृतवत्सः तथापि स्कन्धम् आरोपयितुम् अयुक्तम् ।"
+2573,7,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"किम् च , दुर्बलैः अपि बहुभिः सह विरोधः न युक्तः ।"
+2583,4,सर्वतः,AUP,UP,AVP,Spatial/manner adverbial indeclinable (सर्वतः),High,contextual_mapping,अथ ब्रणशोणितगन्धानुसारिणीभिः पिपीलिकाभिः सर्वतः व्याप्तः व्याकुलीकृतः च ।
+2594,21,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"तत् माम् विपक्षभूतम् कृत्वा अतिनिष्ठुरवचनैनिर्भत्स यथा विपक्षप्रणिधीनाम् प्रत्ययः भवति तथा समाहृतरुधिरैः आलिप्यस्य एव न्यग्रोधस्य अधस्तात् प्रक्षिप्य , गम्यताम् पर्वतम् ऋष्यमूकम् प्रति ।"
+2613,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,“ इति उक्त्वा तेन सह शुष्ककलहम् कर्त्तुम् आरब्धः ।
+2643,2,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तेन सह बहुवक्तव्यम् अस्ति !
+2661,6,सार्द्धम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सार्द्धम्),High,approve,अथ अरिमर्दनः तत् आकर्ण्य पितृपितामहक्रमागतमन्त्रिभिः सार्द्धम् मन्त्रयाञ्चक्रे ।
+2730,7,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,तदा सर्पः चिरम् वल्मीकद्वारान्तर्लीनं एव ब्राह्मणम् प्रति उवाच - “ त्वम् लोभात् अत्र आगतः पुत्रशोकम् अपि विहाय ।
+2858,4,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,नूनम् मम नृशंसस्य प्रति आदर्शः सुदर्शितः ।
+2873,10,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,“ न कार्यम् अद्य मे नाथ ! जीवितेन त्वया विना ।
+3055,5,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,अथ पूर्वपरिचितविटगृहे गत्वा तम् प्रति उक्तवती - “ सः दुरात्मा मे पतिः ग्रामान्तरम् गतः ।
+3060,31,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"तम् दृष्टवा रोषाविष्टचित्तः रथकारः व्यचिन्तयत् – “ किम् एनम् उत्थाय हन्मि ? अथवा हेलया एव प्रसुप्तौ द्वौ अपि एतौ व्यापादयामि ? परम् पश्यामि तावत् अस्याः चेष्टितं , श्रृणोमि च अनेन सह अलापान् ” ।"
+3079,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"अथ देव्या अभिहितम् - “ यदि अद्य परपुरुषेण सह एकस्मिन् शयने समारुह्य आलिङ्गनम् करोषि , तत् तव भर्त्तृसक्तः अपमृत्युः तस्य सञ्चरति ।"
+3205,6,प्रति,AUP,UP,AVUP,Distributive 'प्रति अहम्' (praty-aham = daily),Medium,expert_review,तत् अहम् अत्र एव दुर्गद्वारस्थः प्रति अहम् भवत् पादपद्मरजःपवित्रीकृततनुः सेवाम् करिष्यामि ।
+3209,10,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"अथ रक्ताक्षः स्थिरजीविनम् पोष्यमाणम् दृष्ट्वा सविस्मयः मन्त्रिजनम् राजानम् च प्रति आह - “ अहो , मूर्खः अयम् मन्त्रिजनः भवान् चेत् एवम् अहम् अवगच्छामि ।"
+3249,34,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"एवम् विचिन्त्य द्वारस्थः फूत्कर्तुम् आरब्धः - “ अहः बिल ! अहः बिल ! ” इति उक्त्वा तूष्णीभूय भूयः अपि तथा एव प्रत्यभाषत - “ भोः ! किम् न स्मरसि , यत् मया त्वया सह समयः कृतः अस्ति यत् मया बाह्यात् समागतेन त्वम् वक्तव्यः , त्वया च अहम् अकारणीयः इति ।"
+3264,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् एवम् मत्वा युष्माभिः मया सह गन्तव्यम् इति ।
+3340,12,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,मेघवर्णः आह — “ तात ! असिधाराव्रतम् इदम् मन्ये यत् अरिणा सह संवासः ।
+3344,7,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,न च महाप्रज्ञम् अनेकशास्त्रेषु अप्रतिमबुद्धिम् रक्ताक्षम् विना धीमान् ।
+3535,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,घटा हि राज्ञाम् अभिषेककाले सह अम्भसा इव अपदम् उद्गिरन्ति ॥
+3720,15,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"” तत् श्रुत्वा सर्पः आह - भोः , अश्रद्धेयम् एतत् यत् - तृणानाम् वह्निना सह सङ्गमः ।"
+3882,19,पुरतः,AUP,UP,AVP,Spatial/manner adverbial indeclinable (पुरतः),High,contextual_mapping,"अत्र अन्तरे श्रृगालः कोपाविष्टः तम् उवाच – ” भोः ! किम् एवंविधः प्रहारः ते यत् गर्दभः अपि तव पुरतः बलाद् गच्छति , तत्कथम् गजेन सह युद्धम् करिष्यसि ? तत् दृष्टम् ते बलम् ।"
+3896,6,विना,AUP,UP,K,Case-governing postposition (Karmapravacanīya: विना),High,approve,सा पुनः न शक्ता त्वाम् विना स्थातुम् ।
+3979,9,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"तम् दृष्ट्वा तौ सिंहसुतौ द्वौ अपि कुपिताननौ तम् प्रति प्रचलितौ यावत् , तावत् तेन श्रृगालसुतेन अभिहितम् – “ अहो , गजः अयम् युष्मत् कुलशत्रुः ।"
+3983,6,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,एकेन अपि सुधीरेण सोत्साहेन रणम् प्रति ।
+4092,5,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,तत् भणितेन त्वया माम् प्रति वधोपायप्रयासः प्रारब्धः ।
+4263,4,समीपम्,AUP,UP,AVP,Spatial/manner adverbial indeclinable (समीपम्),High,contextual_mapping,"ततः यावत् उष्ट्रः समीपम् आगतः , तावत् सिंहेन लम्फयित्वा ग्रीवायाम् गृहीतः मारितः च ।"
+4320,17,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"यतः पूर्वम् व्याघ्रेण एकेन मया व्यापादितः गजः शून्ये भक्षयित्वा उच्छिष्टताम् नीतः , तत् दिनात् आरभ्य व्याघ्रान् प्रति प्रकुपितः अस्मि ।"
+4750,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"अथ ते पण्डिता यावत् महाजनमेलापकेन सह यान्ति , तावत् रासभः कश्चित् तत्र श्मशाने दृष्टः ।"
+4836,7,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,अथ अपराह्णसमये प्रहृष्टाः ते धीवराः स्वगृहम् प्रति प्रस्थिताः ।
+4855,8,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"अथ तस्य रात्रौ पर्यटतः , कदाचित् शृगालेन सह मैत्री संजाता ।"
+4929,12,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,"अथ “ तथा” इति व्यन्तरेण प्रतिज्ञाते , सः कौलिकः प्रहृष्टः स्वगृहम् प्रति निवृत्तः यावत् अग्रे गच्छति ,"
+4939,7,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,तत् प्रभावात् पुनः स्वर्गम् स्पर्धते त्रिदशैः सह ॥
+4942,11,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,सः आह – “ भद्र ! शास्त्रविरुद्धम् एतत् यत् स्त्रिया सह मन्त्रः ।
+4967,5,सार्द्धम्,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सार्द्धम्),High,approve,न मन्त्रम् मतिमान् कुर्यात् सार्द्धम् भिक्षुभिः एव च ॥
+4972,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,घटा नृपाणाम् अभिषेककाले सह अम्भसा एव आपदम् उद्गिरन्ति ॥
+5109,9,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,वानरः आह - “ अस्ति मे केनचित् भूपतिना सह अत्यन्तम् वैरम् ।
+5118,7,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"तत् यदि रत्नमालया प्रयोजनम् तत् मया सह कमपि प्रेषय , येन दर्शयामि ” ।"
+5121,5,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"तथा अनुष्ठिते , भूपतिना सह रत्नमालालोभेन सर्वे कलत्रभृत्याः प्रस्थिताः ।"
+5136,4,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"त्वया पुनः मया सह प्रवेष्टव्यम् , येन पूर्वदृष्टस्थानम् आसाद्य , प्रभूताः ते रत्नमाला दर्शयामि ” ।"
+5283,31,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,"अथ राजादेशात् तैः रक्षापुरुषैः तम् नदीतीरे नीत्वा सुवर्णलक्षेण समम् विवाहविधिना त्रिस्तनीम् तस्मै दत्त्वा , जलयाने निधाय कैवर्ताः प्रोक्ताः - “ भोः ! देशान्तरम् नीत्वा कस्मिंश्चित् अधिष्ठाने अन्धः सपत्नीकः , कुब्जकेन सह मोचनीयः ” ।"
+5286,6,सह,AUP,UP,K,Case-governing postposition (Karmapravacanīya: सह),High,approve,एवम् गच्छता कालेन त्रिस्तन्याः कुब्जकेन सह विकृतिः समपद्यत ।
+5386,6,प्रति,AUP,UP,K,Case-governing postposition (Karmapravacanīya: प्रति),High,approve,एवम् सुवर्णसिद्धिः तम् अनुज्ञाप्य स्वगृहम् प्रति निवृत्तः ।

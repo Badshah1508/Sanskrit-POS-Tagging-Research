@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_muril_oversampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "technique": "oversampling",
+  "train_time_sec": 620.29,
+  "inference_time_sec": 1.65,
+  "checkpoint_retained": false
+}

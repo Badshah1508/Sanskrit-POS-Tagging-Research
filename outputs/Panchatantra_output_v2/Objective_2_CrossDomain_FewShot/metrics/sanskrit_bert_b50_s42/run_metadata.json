@@ -1,0 +1,14 @@
+{
+  "run_id": "obj2_fs_sanskrit_bert_b50_s42",
+  "objective": "Objective_2_FewShot",
+  "model_id": "M5",
+  "model_name": "Sanskrit-BERT",
+  "model_key": "sanskrit_bert",
+  "budget": 50,
+  "seed": 42,
+  "annotated_sentences": 50,
+  "annotated_tokens": 485,
+  "train_time_sec": 14.78,
+  "inference_time_sec": 1.06,
+  "checkpoint_retained": false
+}

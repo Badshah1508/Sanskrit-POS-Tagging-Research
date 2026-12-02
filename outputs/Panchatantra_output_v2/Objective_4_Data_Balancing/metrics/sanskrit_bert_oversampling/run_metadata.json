@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_sanskrit_bert_oversampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M5",
+  "model_name": "Sanskrit-BERT",
+  "model_key": "sanskrit_bert",
+  "technique": "oversampling",
+  "train_time_sec": 568.75,
+  "inference_time_sec": 1.11,
+  "checkpoint_retained": false
+}

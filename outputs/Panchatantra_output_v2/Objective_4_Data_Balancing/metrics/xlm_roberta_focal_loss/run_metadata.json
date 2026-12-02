@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_xlm_roberta_focal_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "technique": "focal_loss",
+  "train_time_sec": 1393.42,
+  "inference_time_sec": 6.24,
+  "checkpoint_retained": false
+}

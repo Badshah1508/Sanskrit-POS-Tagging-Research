@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_xlm_roberta_class_aware_sampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "technique": "class_aware_sampling",
+  "train_time_sec": 1328.29,
+  "inference_time_sec": 6.14,
+  "checkpoint_retained": false
+}

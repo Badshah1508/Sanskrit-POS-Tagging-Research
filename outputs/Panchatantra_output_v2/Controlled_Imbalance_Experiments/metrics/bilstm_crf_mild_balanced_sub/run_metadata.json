@@ -1,0 +1,8 @@
+{
+  "run_id": "ctrl_bilstm_crf_mild_balanced_sub",
+  "objective": "Controlled_Imbalance",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "condition": "mild_balanced_sub",
+  "train_time_sec": 83.82
+}

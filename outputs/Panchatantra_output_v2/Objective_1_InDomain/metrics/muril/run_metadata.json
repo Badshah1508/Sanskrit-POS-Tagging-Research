@@ -1,0 +1,12 @@
+{
+  "run_id": "obj1_muril_s42",
+  "objective": "Objective_1_InDomain",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "dataset_version": "panchatantra_v2",
+  "seed": 42,
+  "train_time_sec": 545.88,
+  "inference_time_sec": 1.56,
+  "val_macro_f1": 0.46921618705083024,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/muril/checkpoint"
+}

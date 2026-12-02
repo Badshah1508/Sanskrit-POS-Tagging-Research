@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_muril_focal_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "technique": "focal_loss",
+  "train_time_sec": 1378.1,
+  "inference_time_sec": 4.93,
+  "checkpoint_retained": false
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_indicbert_class_aware_sampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "model_key": "indicbert",
+  "technique": "class_aware_sampling",
+  "train_time_sec": 895.97,
+  "inference_time_sec": 4.75,
+  "checkpoint_retained": false
+}

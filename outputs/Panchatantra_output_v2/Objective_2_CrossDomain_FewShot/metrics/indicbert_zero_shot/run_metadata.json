@@ -1,0 +1,9 @@
+{
+  "run_id": "obj2_zeroshot_indicbert_s42",
+  "objective": "Objective_2_ZeroShot",
+  "model_id": "M3",
+  "model_name": "IndicBERT v2",
+  "seed": 42,
+  "inference_time_sec": 1.7,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/indicbert/checkpoint"
+}

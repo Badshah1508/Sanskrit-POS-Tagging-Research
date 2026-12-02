@@ -1,0 +1,14 @@
+{
+  "run_id": "obj2_fs_muril_b200_s2026",
+  "objective": "Objective_2_FewShot",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "budget": 200,
+  "seed": 2026,
+  "annotated_sentences": 200,
+  "annotated_tokens": 1824,
+  "train_time_sec": 23.97,
+  "inference_time_sec": 1.48,
+  "checkpoint_retained": false
+}

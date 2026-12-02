@@ -1,0 +1,9 @@
+{
+  "run_id": "obj2_zeroshot_muril_s42",
+  "objective": "Objective_2_ZeroShot",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "seed": 42,
+  "inference_time_sec": 1.5,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/muril/checkpoint"
+}

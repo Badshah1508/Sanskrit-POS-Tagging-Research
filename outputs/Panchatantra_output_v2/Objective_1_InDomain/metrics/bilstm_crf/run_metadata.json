@@ -1,0 +1,12 @@
+{
+  "run_id": "obj1_bilstm_crf_s42",
+  "objective": "Objective_1_InDomain",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "dataset_version": "panchatantra_v2",
+  "seed": 42,
+  "train_time_sec": 67.86,
+  "inference_time_sec": 0.15,
+  "val_macro_f1": 0.4541207566613905,
+  "checkpoint_path": "/home/siba/P25DS023/Cross-Domain-23/outputs/Panchatantra_output_v2/Objective_1_InDomain/models/bilstm_crf/checkpoint/model.pt"
+}

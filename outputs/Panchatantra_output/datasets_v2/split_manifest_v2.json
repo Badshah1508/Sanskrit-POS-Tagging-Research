@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "raw_tokens": 43653,
+    "raw_sentences": 5393,
+    "excluded_sentences": 7,
+    "excluded_tokens": 85,
+    "mapped_tokens_v2": 43646,
+    "mapped_sentences_v2": 5386,
+    "slash_artifacts_resolved": 112
+  },
+  "splits": {
+    "panchatantra_train": [
+      3928,
+      30652
+    ],
+    "panchatantra_validation": [
+      764,
+      6563
+    ],
+    "panchatantra_test": [
+      694,
+      6431
+    ]
+  },
+  "train_tiers_v2": {
+    "frequent": [
+      "N",
+      "NV",
+      "SN",
+      "KP",
+      "AVN",
+      "SAMB",
+      "A",
+      "PU"
+    ],
+    "medium": [
+      "NS",
+      "SNV",
+      "AVP"
+    ],
+    "rare_active": [
+      "AVU",
+      "K",
+      "AVC",
+      "DVI"
+    ],
+    "absent": [
+      "KNV",
+      "SNS",
+      "SAM",
+      "SAMY",
+      "SAMP",
+      "UP",
+      "AVUP",
+      "AKV",
+      "AB"
+    ],
+    "counts": {
+      "N": 6832,
+      "NS": 495,
+      "NV": 2684,
+      "KNV": 0,
+      "SN": 3457,
+      "SNV": 286,
+      "SNS": 0,
+      "SAM": 0,
+      "SAMY": 0,
+      "SAMP": 0,
+      "KP": 2721,
+      "UP": 0,
+      "AVN": 3236,
+      "AVP": 800,
+      "AVUP": 0,
+      "SAMB": 1585,
+      "AVU": 196,
+      "K": 96,
+      "AKV": 0,
+      "AB": 0,
+      "AVC": 106,
+      "DVI": 62,
+      "A": 1384,
+      "PU": 6712
+    }
+  },
+  "integrity_checks": {
+    "token_tag_parity_100pct": true,
+    "valid_24_target_tags_100pct": true,
+    "zero_sentence_id_overlap": true,
+    "zero_normalized_text_overlap": true,
+    "v2_train_token_sum_30652": true,
+    "token_accounting_43646": true,
+    "news_splits_unchanged": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_bilstm_crf_oversampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "model_key": "bilstm_crf",
+  "technique": "oversampling",
+  "train_time_sec": 167.22,
+  "inference_time_sec": 0.46,
+  "checkpoint_retained": true
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_bilstm_crf_focal_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "model_key": "bilstm_crf",
+  "technique": "focal_loss",
+  "train_time_sec": 610.55,
+  "inference_time_sec": 2.74,
+  "checkpoint_retained": true
+}

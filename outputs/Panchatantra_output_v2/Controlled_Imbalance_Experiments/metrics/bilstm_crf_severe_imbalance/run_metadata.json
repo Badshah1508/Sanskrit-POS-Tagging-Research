@@ -1,0 +1,8 @@
+{
+  "run_id": "ctrl_bilstm_crf_severe_imbalance",
+  "objective": "Controlled_Imbalance",
+  "model_id": "M1",
+  "model_name": "BiLSTM-CRF",
+  "condition": "severe_imbalance",
+  "train_time_sec": 102.6
+}

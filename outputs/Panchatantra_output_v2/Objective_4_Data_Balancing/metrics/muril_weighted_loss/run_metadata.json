@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_muril_weighted_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "technique": "weighted_loss",
+  "train_time_sec": 1336.18,
+  "inference_time_sec": 4.65,
+  "checkpoint_retained": true
+}

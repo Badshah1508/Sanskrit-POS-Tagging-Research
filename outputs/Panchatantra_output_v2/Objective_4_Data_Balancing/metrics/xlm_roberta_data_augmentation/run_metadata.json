@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_xlm_roberta_data_augmentation",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "technique": "data_augmentation",
+  "train_time_sec": 1352.15,
+  "inference_time_sec": 5.71,
+  "checkpoint_retained": false
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_xlm_roberta_weighted_loss",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M2",
+  "model_name": "XLM-RoBERTa",
+  "model_key": "xlm_roberta",
+  "technique": "weighted_loss",
+  "train_time_sec": 509.56,
+  "inference_time_sec": 6.34,
+  "checkpoint_retained": true
+}

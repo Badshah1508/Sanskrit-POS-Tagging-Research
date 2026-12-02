@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.7333424358274168,
+  "macro_precision": 0.25063341087905106,
+  "macro_recall": 0.2590104990859567,
+  "macro_f1": 0.2527315181594443,
+  "weighted_precision": 0.7120936426491682,
+  "weighted_recall": 0.7333424358274168,
+  "weighted_f1": 0.7212357436044293,
+  "total_tokens": 7324,
+  "total_sentences": 791
+}

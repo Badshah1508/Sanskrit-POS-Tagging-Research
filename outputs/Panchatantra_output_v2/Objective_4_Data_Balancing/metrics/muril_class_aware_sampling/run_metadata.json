@@ -1,0 +1,11 @@
+{
+  "run_id": "obj4_muril_class_aware_sampling",
+  "objective": "Objective_4_DataBalancing",
+  "model_id": "M4",
+  "model_name": "MuRIL",
+  "model_key": "muril",
+  "technique": "class_aware_sampling",
+  "train_time_sec": 1419.05,
+  "inference_time_sec": 4.83,
+  "checkpoint_retained": false
+}

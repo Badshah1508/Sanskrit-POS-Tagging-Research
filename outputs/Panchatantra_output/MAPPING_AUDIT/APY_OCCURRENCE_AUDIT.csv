@@ -1,0 +1,542 @@
+sentence_id,word_number,token,source_tag,current_target_tag,proposed_target_tag,grammatical_justification,confidence,decision,sentence
+18,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य त्रयः पुत्राः परमदुर्मेधसः बहुशक्तिः उग्रशक्तिः अनन्तशक्तिः च इति नामानः बभूवुः ॥
+19,23,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ राजा तान् शास्त्रविमुखान् आलोक्य सचिवान् आहूय प्रोवाच - ” भोः ! ज्ञातम् एतत् भवद्भिः यत् मम एते पुत्राः शास्त्रविमुखाः , विवेकरहिताः च ॥"
+90,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यतः उक्तम् च -
+130,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"मिथ्याक्रयकथनम् , कूटतुलामानम्/NP, देशान्तरात् भाण्डनयनम् च इति ।"
+167,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत्र मरकतसदृशानि बालतृणाग्राणि भक्षयन् कतिपयैः अहोभिः हरवृषभः इव पीनः ककुद्मान् बलवान् च संवृत्तः , प्रत्यहम् वल्मीकशिखराग्राणि श्रृङ्गाभ्याम् विदारयन् प्रगर्जः च आस्ते ।"
+174,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"चतुर्मण्डलावस्थानम् तु इदम् - सिंहः/NP, सिंहानुयायिनः , काकरवाः/NP, किंवृत्ताः च इति ।"
+187,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ कदाचित् आनुषङ्गिकम् वानरयूथम् इतः च इतः च परिभ्रमत् आगतम् ।
+187,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ कदाचित् आनुषङ्गिकम् वानरयूथम् इतः च इतः च परिभ्रमत् आगतम् ।
+252,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रायेण भूमिपतयः प्रमदा लताः च
+278,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अब्रवीत् - “ अद्य अस्मत् स्वामी पिङ्गलकः भीतः भीतपरिवारः च वर्तते ।
+283,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"उदीरितः अर्थः पशुना अपि गृह्यते , हयाः च नागाः च वहन्ति चोदिताः ।"
+297,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शूरः च कृतविद्यः च यः च जानाति सेवितुम् ॥
+297,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शूरः च कृतविद्यः च यः च जानाति सेवितुम् ॥
+417,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्थानेषु एव नियोक्तव्याः भृत्याः च आभराणानि च ।
+417,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्थानेषु एव नियोक्तव्याः भृत्याः च आभराणानि च ।
+441,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लोहिताख्यस्य च मणेः पद्मरागस्य च अन्तरम् ।
+441,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लोहिताख्यस्य च मणेः पद्मरागस्य च अन्तरम् ।
+474,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अनादिष्टः अपि भूतस्य दृष्ट्वा हानिकरम् च यः ।
+480,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न गर्वम् कुरुते माने न अपमाने च तप्यते ।
+484,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"न च शीतातपाद्यैः च , सः भृत्यः अर्हः महीभुजाम् ॥"
+509,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भक्तम् शक्तम् च माम् राजन् ! न अवज्ञातुम् त्वम् अर्हसि ॥
+512,3,वा,APY,AVN,SAMB,Coordinating/clausal conjunction (वा),High,approve,"असमर्थः समर्थः वा , चिरंतनः त्वम् अस्माकम् मन्त्रिपुत्रः , तत् विश्रब्धम् ब्रूहि - यत् किंचित् वक्तुकामः ।"
+546,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्य च शब्दस्य अनुरूपेण सत्त्वेन भाव्यम् , सत्वानुरुपेण च पराक्रमेण भाव्यम् ” इति ।"
+556,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अति उत्कटे च रौद्रे च शत्रौ प्राप्ते न हीयते ।
+556,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अति उत्कटे च रौद्रे च शत्रौ प्राप्ते न हीयते ।
+568,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,जन्मिनः मानहीनस्य तृणस्य च समा गतिः ॥
+577,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अनुप्रविश्य विज्ञातम् यावत् चर्म च दारु च ॥
+577,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अनुप्रविश्य विज्ञातम् यावत् चर्म च दारु च ॥
+605,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अश्वः शस्त्रम् शास्त्रम् वीणा वाणी नरः च नारी च ।
+605,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अश्वः शस्त्रम् शास्त्रम् वीणा वाणी नरः च नारी च ।
+606,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पुरुषविशेषं प्राप्ताः भवन्ति अयोग्याः च योग्याः च ॥
+606,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पुरुषविशेषं प्राप्ताः भवन्ति अयोग्याः च योग्याः च ॥
+618,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्वाम्यादिष्टः तु यः भृत्यः समम् विषमम् एव च ।
+636,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यः इच्छेत् आत्मनः वृद्धिम् आयुष्यम् च सुखानि च ॥
+636,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यः इच्छेत् आत्मनः वृद्धिम् आयुष्यम् च सुखानि च ॥
+666,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,देवानाम् च विनश्येत् सः द्रुतम् सुमहान् अपि ॥
+704,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आह च - ” भद्र ! भवान् साधुसमाचारः वचनपटुः च दृश्यते ।
+740,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दमनकः अपि तम् प्रणम्य सञ्जीवकसकाशम् प्रस्थितः सहर्षम् अचिन्तयत् - ” अहो ! प्रसादसंमुखीनः स्वामीः वचनवशगः च सवृत्तः
+764,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तेन पुरकार्यम् नृपकार्यम् च कुर्वता तुष्टिम् नीताः तत् पुरवासिनः लोकाः नृपतिः च ।
+764,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तेन पुरकार्यम् नृपकार्यम् च कुर्वता तुष्टिम् नीताः तत् पुरवासिनः लोकाः नृपतिः च ।
+773,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत्र तेन सर्वे पुरनिवासिनः , राजसंनिधिलोकाः च सम्मानपुरःसरम् आमन्त्र्य भोजिताः वस्त्रादिभिः सत्कृताः च ।"
+825,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अनर्थित्वात् मनुष्याणाम् भयात् परिजनस्य च ।
+846,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,काके शौचम् द्यूतकारे च सत्यम्
+870,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अहो ! सुसदृशी चेष्टा तुलायष्टेः खलस्य च ॥
+883,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् अभावेन राजकृत्यानि , पौरकृत्यानि च सर्वाणि शिथिलताम् व्रजन्ति ।"
+905,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अन्यत् च , सिंहपराक्रमाभावात् सर्वः अपि मृगजनः तौ च शृगालौ क्षुधाव्याधिबाधिताः एकाम् दिशम् आश्रित्य स्थिताः ।"
+907,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,फलहीनम् नृपम् भृत्याः कुलीनम् अपि च उन्नतम् ।
+942,23,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अत्र अन्तरे चित्रग्रीवः नाम कपोतराजः सहस्रपरिवारः प्राणयात्रार्थम् परिभ्रमन् तान् तण्डुलान् दूरतः अपि पश्यन् लघुपतनकेन निवार्यमाणः अपि जिह्वालौल्यात् भक्षणार्थम् अपतत् , सपरिवारः निबद्धः च ।"
+952,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अक्षैः च अपि युधिष्ठिरेण सहसा प्राप्तः हि अनर्थः कथम् ,"
+965,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सम्पत्तौ च विपत्तौ च महताम् एकरूपता ।
+965,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सम्पत्तौ च विपत्तौ च महताम् एकरूपता ।
+966,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उदये सविता रक्तः रक्तः च अस्तमये तथा ॥
+980,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ दृष्टेः अगोचरताम् गतान् तान् विज्ञाय लुब्धकः निराशः श्लोकम् अपठत् , निवृत्तः च ।"
+982,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,नहि भवति यत् न भाव्यम् भवति च भाव्यम् विना अपि यत्नेन ।
+993,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+1007,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न गजानाम् सहस्रेण न च लक्षेण वाजिनाम् ।
+1026,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,इष्टा भार्या सुमित्रम् च अपूर्वाणि दिने दिने/NP ॥
+1029,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,चित्ते च तस्य सौख्यस्य न किञ्चित् प्रतिमम् सुखम् ॥
+1033,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्मात् च येन च यदा च यथा च यत् च ,"
+1033,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्मात् च येन च यदा च यथा च यत् च ,"
+1033,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्मात् च येन च यदा च यथा च यत् च ,"
+1033,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्मात् च येन च यदा च यथा च यत् च ,"
+1033,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्मात् च येन च यदा च यथा च यत् च ,"
+1034,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यावत् च यत्र च शुभाशुभम् आत्मकर्म ।
+1034,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यावत् च यत्र च शुभाशुभम् आत्मकर्म ।
+1035,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्मात् च तेन च तथा च तथा च तत् च ,"
+1035,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्मात् च तेन च तथा च तथा च तत् च ,"
+1035,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्मात् च तेन च तथा च तथा च तत् च ,"
+1035,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्मात् च तेन च तथा च तथा च तत् च ,"
+1035,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्मात् च तेन च तथा च तथा च तत् च ,"
+1036,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तावत् च तत्र च कृतान्तवशात् उपैति ॥
+1036,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तावत् च तत्र च कृतान्तवशात् उपैति ॥
+1043,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अपि पार्श्वस्थितम् दैवाद् बन्धनम् न च पश्यति ॥
+1047,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"मतिमताम् च निरीक्ष्य दरिद्रताम् ,"
+1053,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"दुर्नीतम् किम् इह अस्ति किम् च सुकृतम् कः स्थानलाभे गुणः ,"
+1056,28,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् उक्त्वा चित्रग्रीवस्य पाशम् छेत्तुम् उद्यतम् सः तम् आह - “ भद्र ! मा मा एवम् कुरु ; प्रथमम् मम भृत्यानाम् पाशच्छेदम् कुरु , तदनु मम अपि च ।"
+1073,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सदाचारेषु भृत्येषु संसीदत्सु च यः प्रभुः ।
+1074,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सुखी स्यात् नरकम् याति परत्रेहि च सीदति ॥
+1080,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कारुण्यम् संविभागः च तस्य भृत्येषु सर्वदा ।
+1088,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्मात् मित्राणि कुर्वीत समानानि एव च आत्मनः ॥
+1090,18,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लघुपतनकः अपि वायसः सर्वम् तम् चित्रग्रीवबन्धमोक्षम् अवलोक्य विस्मितमना व्यचिन्तयत् - “ अहो ! बुद्धिः अस्य हिरण्यकस्य शक्तिः च दुर्गसामग्री च ।
+1090,20,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लघुपतनकः अपि वायसः सर्वम् तम् चित्रग्रीवबन्धमोक्षम् अवलोक्य विस्मितमना व्यचिन्तयत् - “ अहो ! बुद्धिः अस्य हिरण्यकस्य शक्तिः च दुर्गसामग्री च ।
+1092,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यद्यपि अहम् न कस्यचित् विश्वसिमि चलप्रकृतिः च , तथापि एनम् मित्रम् करोमि ।"
+1093,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+1099,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,” आह च - “ भोः ! को भवान् ?
+1116,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+1124,15,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,हिरण्यकः आह - “ भोः ! त्वया वैरिणा सह कथम् मैत्रीम् करोमि ? उक्तम् च -
+1129,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"हिरण्यकः प्राह - “ द्विविधम् वैरम् भवति , सहजम् कृत्रिमम् च ।"
+1131,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+1163,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सकृत् दुष्टम् च यः मित्रम् पुनः सन्धातुम् इच्छति ।
+1174,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उपकारात् च लोकानाम् निमित्तात् मृगपक्षिणाम् ।
+1175,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भयात् लोभात् च मूर्खाणाम् मैत्री स्याद् दर्शनात् सताम् ॥
+1177,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मृद्घट इव सुखभेद्यः दुःसन्धानः च दुर्जनः भवति ।
+1178,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सुजनः तु कनकघट इव दुर्भेदः सुकरसन्धिः च ॥
+1185,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लघ्वी पुरा वृद्धिमती च पश्चात् ।
+1202,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,य इच्छेत् आत्मनः वृद्धिम् आयुष्यम् च सुखानि च ॥
+1202,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,य इच्छेत् आत्मनः वृद्धिम् आयुष्यम् च सुखानि च ॥
+1212,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,विश्वस्ताः च आशु वध्यन्ते बलवन्तः अपि दुर्बलैः ॥
+1214,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सुकृत्यम् विष्णुगुप्तस्य मित्राप्तिः भार्गवस्य च ।
+1219,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भार्यासु च विरक्तासु तत् अन्तम् तस्य जीवितम् “ ॥
+1229,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत् श्रुत्वा हिरण्यकः अपि व्यचिन्तयत् - “ विदग्धवचनः अयम् दृश्यते लघुपतनकः सत्यवाक्यः च ।
+1232,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+1241,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,हिरण्यकः अपि तण्डुलान् अन्यान् च भक्ष्यविशेषान् लघुपतनकार्थम् रात्रौ आहृत्य तत्काल आयातस्य अर्पयति ।
+1245,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भुङ्क्ते भोजयते च एव षड्विध प्रीतिलक्षणम् ॥
+1263,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मूषकः वायसः च एव गतौ एकान्तमित्रताम् ॥
+1278,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च मे मत्स्यमांसखण्डानि दास्यति ।
+1281,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+1282,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अनावृष्टिहते देशे सस्ये च प्रलयङ्गते ।
+1288,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,विद्वत्त्वम् च नृपत्वम् च न एव तुल्यम् कदाचन ।
+1288,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,विद्वत्त्वम् च नृपत्वम् च न एव तुल्यम् कदाचन ।
+1308,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ सपातम् च विपातम् च महापातम् निपातनम् ।
+1308,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ सपातम् च विपातम् च महापातम् निपातनम् ।
+1309,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,वक्रम् तिर्यक् तथा च उर्ध्वम् अष्टमम् लघुसंज्ञकम् ॥
+1317,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,किम् चन्दनैः सकर्पूरैः तुहिनैः किम् च शीतलैः ? ।
+1322,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आपदाम् च परित्राणम् शोकसंतापभेषजम् ” ॥
+1343,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पर्जन्यस्य यथा धारा यथा च दिवि तारकाः ।
+1367,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उत्पत्य च तस्मिन् भिक्षापात्रे समारूढः ।
+1407,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एष दुरात्मा मूषकः प्रोन्नतस्थाने धृतम् अपि भिक्षापात्रम् उत्प्लुत्य आरोहति , भिक्षाशेषम् च तत्रस्थम् भक्षयति ।"
+1433,24,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् किम् न लज्जसे एवम् ब्रुवाणः ? अपि च न मया तव हस्तलग्नया क्वचित् अपि लब्धम् सुखम् , न मिष्ठान्नस्य आस्वादनम् , न च हस्तपादकण्ठादिभूषणम् ।"
+1437,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ग्रासात् अपि तदर्धम् च कस्मात् न दीयते अर्थिषु ।
+1441,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दरिद्रः तत् च काकिण्या प्राप्नुयात् इति नः श्रुतम् ॥
+1459,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् ज्ञात्वा दारिद्र्याभिभूतैः अपि स्वल्पात् स्वल्पतरम् काले पात्रे च देयम् ।
+1483,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यस्मिन् देशे च काले च वयसा यादृशेन च ।
+1483,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यस्मिन् देशे च काले च वयसा यादृशेन च ।
+1483,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यस्मिन् देशे च काले च वयसा यादृशेन च ।
+1499,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आयुः कर्म वित्तम् च विद्या निधनम् एव च ।
+1499,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आयुः कर्म वित्तम् च विद्या निधनम् एव च ।
+1521,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"किन्तु असंख्ययूथपरिवृतः पश्यतः मे परिभ्रमन् इतः ततः सर्वजनेन सह आगच्छति , याति च ।"
+1552,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः च सुहस्तिकया खनितुम् आरब्धः ।
+1575,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अर्थेन बलवान् सर्वः अपि अर्थयुक्तः च पण्डितः ।
+1586,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अर्थेन च विहीनस्य पुरुषस्य अल्पमेधसः ।
+1599,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तरोः अपि उषरस्थस्य वरम् जन्म न च अर्थिनः ॥
+1625,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ते च माम् एकाकिनम् दृष्ट्वा बिडम्बनाम् कुर्वन्ति ।
+1629,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,व्यथयन्ति परम् च इतः मनोरथशतैः जनाः ।
+1638,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लज्जन्ते बान्धवाः तेन संबन्धम् गोपयन्ति च ।
+1658,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+1659,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,गवार्थे ब्राह्मणार्थे च स्त्रीवित्तहरणे तथा ।
+1659,5,तथा,APY,AVN,SAMB,Coordinating/clausal conjunction (तथा),High,approve,गवार्थे ब्राह्मणार्थे च स्त्रीवित्तहरणे तथा ।
+1663,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः च जर्जरवंशप्रहारेण शिरसि ताडितः कथञ्चित् आयुषः सावशेषतया निर्गतः अहम् न मृतः च ।
+1672,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्मिन् च लिखितम् अस्ति -
+1681,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च तेन निवदेन विप्रकृष्टम् देशान्तरम् गत्वा किम् अपि नगरम् आसाद्य अवस्थितः ।
+1689,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र एव च कश्चित् राजपुत्रः अतीवरूपसम्पन्नः मनोरमः च कथम् अपि तस्या दृष्टिगोचरम् गतः ।
+1689,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र एव च कश्चित् राजपुत्रः अतीवरूपसम्पन्नः मनोरमः च कथम् अपि तस्या दृष्टिगोचरम् गतः ।
+1692,21,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् च श्रुत्वा सा सखी तत् सकाशम् गत्वा शीघ्रम् अब्रवीत् - यत् — ” अहम् चन्द्रवत्या तव अन्तिकम् प्रेषिता भणितम् च त्वाम् प्रति तया यत् मम त्वत् दर्शनात् मनोभवेन पश्चिमावस्था कृता ।
+1710,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च राजपुत्र्या “ सः एव अयम् ” इति आश्वस्तचित्तया स्नानखादनपानाच्छादनादिना सम्मान्य तेन सह शयनतलम् आश्रितया तत् अङ्गसंस्पर्शसंजातहर्षरोमाञ्चितगात्रया उक्तम् — ” युष्मद् दर्शनमात्रानुरक्तया मया आत्मा प्रदत्तः अयम् ।
+1716,17,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ तत्र कयाचित् स्वैरिण्या दत्तसङ्केतकः यावत् दण्डपाशिकः प्राप्तः तावत् असौ पूर्वसुप्तः तेन दृष्टो , रहस्यसंरक्षणार्थम् अभिहितः च - “ कः भवान् ? ”"
+1772,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् च वित्तनाशः विदेशवासः च ते सञ्जातः तत्र विषये सन्तापः न कर्त्तव्यः ।
+1774,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अभ्रः छाया खलप्रीतिः सिद्धम् अन्नम् च योषितः ।
+1775,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,किञ्चित् कालोपभोग्यानि यौवनानि धनानि च ॥
+1784,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आकाशे पक्षिभिः च एव तथा सर्वत्र वित्तवान् ॥
+1789,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अर्थानाम् अर्जने दुःखम् अर्जितानाम् च रक्षणे ।
+1810,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शूरम् कृतज्ञम् दृढसौहृदम् च लक्ष्मीः स्वयम् मार्गति वासहेतोः ॥
+1835,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"न हि भवति यत् न भाव्यम् , भवति च भाव्यम् विना यत्नेन ।"
+1845,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् कर्म च कर्ता च शंश्लिष्टौ इतरेतरम् ॥
+1845,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् कर्म च कर्ता च शंश्लिष्टौ इतरेतरम् ॥
+1884,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत् व्यर्थश्रमः अकिञ्चनः कथम् स्वपत्न्या मित्राणाम् च मुखम् दर्शयिष्यामि ” ? इति निश्चित्य तत् एव पत्तनम् गतः ।
+1887,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अत्रान्तरे द्वौ पुरुषौ तादृशौ दृष्टिदेशे समागच्छन्तौ जल्पन्तौ च अश्रृणोत् ।
+1914,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शिथिलौ च सुवृद्धौ च पततः पततो न वा ।
+1914,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शिथिलौ च सुवृद्धौ च पततः पततो न वा ।
+1915,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,निरीक्षितौ मया भद्रे ! दशवर्षाणि पञ्च च ॥
+1924,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः च तस्य लम्बमानौ वृषणौ अवलोक्य श्रृगाल्या श्रृगालः अभिहितः - “ स्वामिन् , पश्य अस्य वृषभस्य मांसपिण्डौ लम्बमानौ यथा स्थितौ ।"
+1934,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ध्रुवाणि तस्य नश्यन्ति अध्रुवम् नष्टम् एव च ॥
+1971,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ शिथिलौ च सुवृद्धौ च पततः पततः न वा ।
+1971,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ शिथिलौ च सुवृद्धौ च पततः पततः न वा ।
+1972,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,निरीक्षतः मया भद्रे ! दशवर्षाणि पञ्च च ॥
+1975,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः अहम् ब्रवीमि - “ शिथिलौ च सुवृद्धौ च ” इति ।
+1975,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः अहम् ब्रवीमि - “ शिथिलौ च सुवृद्धौ च ” इति ।
+2032,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सर्पाः पिबन्ति पवनम् न च दुर्बलाः ते , शुष्कैः तृणैः वनगजा बलिनः भवन्ति ।"
+2036,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कुतः तत् अनलुब्धानाम् इतः चेतः च धावताम् ? ॥
+2053,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"दानेन तुल्यः निधिः अस्ति न अन्यः , लोभात् च न अन्यः अस्ति रिपुः पृथिव्याम् ।"
+2054,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"विभूषणम् शीलसमम् न च अन्यत्/SN, सन्तोषतुल्यम् धनम् अस्ति न अन्यत् ॥"
+2067,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥
+2067,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥
+2117,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ मन्थरकः वायसम् आह - “ भो लघुपतनक ! अहम् हिरण्यकः च तावद् द्वौ अपि अशक्तौ तस्य अन्वेषणम् कर्तुम् मन्दगतित्वात् , ।"
+2132,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,द्वयोः सुखप्रदम् तत् च जीवितः अपि मृतस्य च ॥
+2132,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,द्वयोः सुखप्रदम् तत् च जीवितः अपि मृतस्य च ॥
+2147,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,हिरण्यकम् च चित्राङ्गपाशमोक्षणम् प्रति कृतनिश्चयम् पृष्ठम् आरोप्य भूयः अपि सत्त्वरम् चित्राङ्गसमीपे गतः ।
+2182,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दयितजनविप्रयोगः वित्तवियोगाः च केन सह्याः स्युः ।
+2191,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,लघुपतनकः वृक्षम् आरूढः हिरण्यकः च समीपवर्तिबिलम् प्रविष्टः ।
+2193,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अचिन्तयत् च - “ यद्यपि कुरङ्गः धात्रा अपहृतः तथापि अयम् कूर्मः आहारार्थम् सम्पादितः ।
+2201,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्खलिते च समुत्पन्ने विषमम् च पदे पदे/NP ॥
+2201,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्खलिते च समुत्पन्ने विषमम् च पदे पदे/NP ॥
+2203,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् नम्रम् सगुणम् च अपि यत् च आपत्सु न सीदति ।
+2203,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् नम्रम् सगुणम् च अपि यत् च आपत्सु न सीदति ।
+2204,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,धनुः मित्रम् कलत्रम् च दुर्लभम् शुद्धवंशजम् ॥
+2206,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न मातरि न दारेषु न सोदर्ये न च आत्मजे ।
+2212,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आपद्विमोक्षणम् च एव मित्रस्य एतत् फलत्रयम् ॥
+2238,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अतीतलाभस्य सुरक्षणार्थं , भविष्यलाभस्य च सङ्गमर्थम् ।"
+2239,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आपत् प्रपन्नस्य च मोक्षणार्थम् यत् मन्त्र्यते असौ परमः हि मन्त्रः ॥
+2265,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सम्प्राप्तः कमठः सः च अपि नियतम् नष्टम् तव आदेशतः ।
+2267,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् च अन्यत् न कृतम् कृतान्त ! कुरुते तत् च अपि सह्यम् मया ” ॥
+2267,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् च अन्यत् न कृतम् कृतान्त ! कुरुते तत् च अपि सह्यम् मया ” ॥
+2285,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ तैः समस्तगजैः सः गजराजः प्रोक्तः — “ देव ! पिपासाकुला गजकलभाः मृतप्रायाः अपरे मृताः च ।
+2303,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च मनुना व्यासेन च -
+2320,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा च चतुरदूतायत्ता विभीषिका ।
+2327,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च वचनरचनाचतुरः दूतकर्मज्ञः ।
+2329,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+2331,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,परचित्तावगन्ता च राज्ञः दूतः सः इष्यते ॥
+2342,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ लम्बकर्णः गजयूथाधिपसमीपे निरूपितः गतः च ।
+2384,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ सदा एव अस्तमयवेलायाम आगतयः द्वयः अनेकसुभाषितगोष्ठया देवर्षिब्रह्मर्षिपुराणचरितकीर्त्तनेन च पर्यटनदृष्टानेककौतूहलप्रकथनेन च परमसुखम् अनुभवतोः कालः व्रजति ।
+2425,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यस्य धर्मविहीनानि दिनानि आयान्ति यान्ति च ।
+2436,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,श्रेयः तैलम् च पिण्याकात् श्रेयान् धर्मः तु मानुषात् ॥
+2438,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सृष्टा मूत्रपुरीषार्थम् आहाराय च केवलम् ।
+2447,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,श्रूयताम् धर्मसर्वस्वम् श्रुत्वा च एव अवधार्यताम् ।
+2464,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः याति नरक घोरम् किम् पुनः यः शुभानि च ॥
+2469,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+2489,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः च तेन अपि समकालम् एव एकः पदान्तेन आक्रान्तः , अन्यः दंष्ट्राक्रकचेन च ।"
+2498,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,गताः च सर्वे विहगा यथेप्सितासु दिक्षु ।
+2503,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,रोहति सायकैः विद्धम् छिन्नम् रोहति च असिना ।
+2510,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अदेशकालज्ञम् अनायतिक्षमम् , यत् अप्रियम् लाघवकारि च आत्मनः ।"
+2511,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यत् च अब्रवीत् कारणवर्जितम् वचः , न तत् वचः स्यात् विषम एव तत् वचः ॥"
+2519,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सुहृद्भिः आप्तैः सकृत् विचारितम् , स्वयम् च बुद्धया प्रविचारि्ताश्रयम् ।"
+2520,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"करोति कार्यम् खलु यः सः बुद्धिमान् , सः एव लक्ष्म्या यशसाम् च भाजनम् ॥"
+2537,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अपि तम् असमर्थम् इतः च इतः च गच्छन्तम् विज्ञाय स्कन्धे कृत्वा सत्वरम् स्वपुराभिमुखः प्रतस्थे ।
+2537,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अपि तम् असमर्थम् इतः च इतः च गच्छन्तम् विज्ञाय स्कन्धे कृत्वा सत्वरम् स्वपुराभिमुखः प्रतस्थे ।
+2539,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तैः च तादृशम् पीवरम् पशुम् स्कन्धे आरूढम् अवलोक्य मिथः अभिहितम् - “ अहो , अस्य पशोः भक्षणात् अद्यतनीयः हिमपातः व्यर्थताम् नीयते ।"
+2553,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पंचगव्येन शुद्धिः स्यात् तस्य चान्द्रायणेन च ॥
+2573,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"किम् च , दुर्बलैः अपि बहुभिः सह विरोधः न युक्तः ।"
+2582,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,निष्क्रामतः च तस्य महाकायत्वात् दैववशतया लघुविवरत्वात् च शरीरे व्रणः समुत्पन्नः ।
+2582,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,निष्क्रामतः च तस्य महाकायत्वात् दैववशतया लघुविवरत्वात् च शरीरे व्रणः समुत्पन्नः ।
+2583,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ ब्रणशोणितगन्धानुसारिणीभिः पिपीलिकाभिः सर्वतः व्याप्तः व्याकुलीकृतः च ।
+2603,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च त्वया मत् अर्थम् कृपा कार्या ।
+2618,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ उलूकाधिपः तदाकर्ण्य अस्तमनवेलायाम् समागत्यः सपरिजनः वायसवधार्थम् प्रचलितः , प्राह च — “ त्वर्यताम् त्वर्यताम् , भीतः शत्रुः पलायनपरः पुण्यैः लभ्यते ।"
+2619,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+2620,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शत्रोः प्रचलने छिद्रम् एकम् अन्यत् च संश्रयम् ।
+2627,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+2636,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तद् वरम् अनारम्भः , न च आरम्भविघातः ।"
+2648,19,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः मया अभिहितम् — “ स्वामिन् ! न युक्तम् भवतः तद् उपरि गन्तुम् ; बलवन्तः एते , बलहीनाः च वयम् ।"
+2662,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च पञ्चमन्त्रिणः ।
+2663,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् यथा रक्ताक्षः , क्रूराक्षः , दीप्ताक्षः , वक्रनासः , प्राकारकर्णः च इति ।"
+2678,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,चितिकाम् दीपिताम् पश्य फटाम् भग्नाम् मम एव च ।
+2685,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च कृषिम् कुर्वतः सदा एव निष्फलः कालः अतिवर्तते ।
+2691,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् उक्त्वा दुग्धम् च निवेद्य गृहाभिमुखम् प्रायात ।
+2693,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् च प्रतिदिनम् एकाकी समागत्य तस्मै क्षीरम् ददाति , एकैकम् च दीनारम् गृह्णाति ।"
+2695,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पुत्रः अपि क्षीरम् तत्र नीत्वा संस्थाप्य च पुनः गृहम् समायातः ।
+2696,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दिनान्तरे तत्र गत्वा दीनारम् एकम् च दृष्टवा गृहीत्वा च चिन्तितवान् – ” नूनम् सौवर्णदीनारपूर्णः वल्मीकः ।
+2696,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दिनान्तरे तत्र गत्वा दीनारम् एकम् च दृष्टवा गृहीत्वा च चिन्तितवान् – ” नूनम् सौवर्णदीनारपूर्णः वल्मीकः ।
+2700,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्वजनैः च न अतिदूरे क्षेत्रस्य काष्ठसञ्चयैः संस्कृतः ।
+2711,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च प्रभूताः जाम्बूनदमयाः हंसाः तिष्ठन्ति ।
+2714,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तैः च उक्तः — “ अस्माकम् मध्ये त्वया न वस्तव्यम् ।
+2717,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च राज्ञः शरणम् गतः अब्रवीत् — “ देव ! एते पक्षिणः एवम् वदन्ति यत् — अस्माकम् राजा किम् करिष्यति ! न कस्या अपि आवासम् दद्मः ।
+2718,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ मया च उक्तम् - “ न शोभनम् युष्माभिः अभिहितम् ।
+2727,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तैः च तथा अनुष्ठितम् ।
+2731,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः परम् तव मम च प्रीतिः न उचिता ।
+2733,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"कथम् मया लुगडप्रहारः विस्मर्तव्यः , त्वया च पुत्रशोकदुःखम् विस्मर्तव्यम् ? इति उक्त्वा बहुमूल्यम् हरिकमणिम् तस्मै दत्त्वा - “ अतः परम् पुनः त्वया न आगन्त्वयम् ” इति पुनः उक्त्वा विवरान्तर्गतः ।"
+2734,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ब्राह्मणम् च मणिं गृहीत्वा पुत्रबुद्धिम् निन्दयन् स्वगृहम् आगतः ।
+2742,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पूजितः च यथान्यायम् स्वैः च मांसैः निमन्त्रितः ॥
+2742,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,पूजितः च यथान्यायम् स्वैः च मांसैः निमन्त्रितः ॥
+2756,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः पञ्जरकम् आदाय पाशम् च लगुडम् तथा ।
+2763,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,वातवृष्टिः च महती क्षयकाल इव अभवत् ॥
+2772,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शीतेन भिद्यमानम् च क्षुधया गतचेतसम् ” ॥
+2777,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ वातवर्षः महान आसीत् न च आगच्छति मे प्रिया ।
+2787,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कपोतिका सुसन्तुष्टा वाक्यम् च इदम् अथ आह सा ॥
+2803,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शीतार्त्तः च क्षुधार्त्तः च पूजाम् अस्मै समाचर ॥
+2803,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शीतार्त्तः च क्षुधार्त्तः च पूजाम् अस्मै समाचर ॥
+2806,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य असौ दुष्कृतम् दत्त्वा सुकृतम् च अपकर्षति ॥
+2808,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मा च अस्मै त्वम् कृथा द्वेषम् बद्धा अनेन इति मत् प्रिया ।
+2812,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दारिद्र्यरोगदुःखानि बन्धनव्यसनानि च ।
+2822,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सन्तापः च न कर्त्तव्यः स्वगृहे वर्तते भवान् ” ॥
+2833,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च अस्ति विभवः कश्चित् नाशये येन ते क्षुधम् ।
+2855,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अहम् पापमतिः च एव पापकर्मरतः सदा ।
+2867,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततो यष्टिम् शलाकाम् च जालकम् पञ्जरम् तथा ।
+2868,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,बभञ्ज लुब्धकः दीनाम् कपोतीम् च मुमोच ताम् ॥
+2876,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मानः दर्पः तु अहङ्कारः कुलपूजा च बन्धुषु ।
+2888,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तिस्रः कोट्यः अर्द्धकोटी च यानि रोमाणि मानुषे ।
+2894,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शोकाविष्टः ततः व्याधः विवेश च वनम् घनम् ।
+2907,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,चौरेण च अपि उक्तम् -
+2911,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अरिमर्दनः पृष्टवान् – “ का च न अवगूहते ? कः च अयम् चौरः ? इति विस्तरतः श्रोतुम् इच्छामि ” ।
+2911,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अरिमर्दनः पृष्टवान् – “ का च न अवगूहते ? कः च अयम् चौरः ? इति विस्तरतः श्रोतुम् इच्छामि ” ।
+2915,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तेन च कामोपहतचेतसा मृतभार्येण काचित् निर्धनवणिकसुता प्रभूतम् धनम् दत्त्वा उद्वाहिता ।
+2917,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,युक्तम् च एतत् -
+2923,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+2924,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"गात्रम् सङ्कुचितम् गतिविगलिता दन्ताः च नाशङ्गताः ,"
+2925,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दृष्टिः भ्राम्यति रूपम् अपि उपहतम् वक्त्रम् च लालायते ।
+2941,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अपि च अयम् तैः विप्रकृतः अस्माकम् एव पुष्टये भविष्यति , तदीयरन्ध्रदर्शनाय च ; इति अनेककारणेन अयम् अवध्यः ” इति ।"
+2952,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च केन अपि यजमानेन अनुकम्पया शिशुगोयुगम् दत्तम् ।
+2953,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ब्राह्मणेन च बालभावात् आरभ्य याचितघृततैलयवसादिभिः सम्वर्ध्य सुपुष्टम् कृतम् ।
+2954,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् च दृष्टवा सहसा एव कश्चित् चौरः चिन्तितवान् - “ अहम् अस्य ब्राह्मणस्य गोयुगम् इदम् अपहरिष्यामि ” इति निश्चित्य निशायाम् बन्धनपाशम् गृहीत्वा यावत् प्रस्थितः तावत् अर्धमार्गे प्रविरलतीक्ष्णदन्तपङ्क्तिः , उन्नतनासावंशः , प्रकटरक्तान्तनयनः , उपचितस्नायुसन्ततगात्रः , शुष्ककपोलः , सुहुतहुतवहपिङ्गलश्मश्रुकेशशरीरः कश्चित् दृष्टः ।"
+2955,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दृष्टवा च तम् तीव्रभयत्रस्तः अपि चौरः अब्रवीत् - “ कः भवान् ? ” इति ।
+2967,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रसुप्ते च ब्राह्मणे तद्भक्षणार्थम् प्रस्थितम् राक्षसम् दृष्टवा चौरः अब्रवीत् - “ भद्र ! न एष न्यायः ।
+2975,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,इत्थम् च अहमहमिकया तयोः विवदतोः समुत्पन्ने द्वैधे प्रतिरववशात् ब्राह्मणः जजागार ।
+2978,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् श्रुत्वा उत्थाय ब्राह्मणः सावधानः भूत्वा इष्टदेवतामन्त्रध्यानेन आत्मानम् राक्षसात् उद्गूर्णलगुडेन च चौराद् गोयुगम् ररक्ष ।
+2983,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+2991,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च पुत्रः जठरवल्मीकाश्रयेणोरगेण प्रतिदिनम् प्रत्यङ्गम् क्षीयते ।
+2996,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च द्वे दुहितरौ यौवनस्थे तिष्ठतः ।
+2997,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ते च प्रतिदिवसमादित्योदये पितुः पादान्तिकम् आगत्य नमस्कारम् चक्रतुः ।
+2998,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च एक अब्रवीत् - “ विजयस्व महाराज ! यस्य प्रसादात्सर्वम् सुखम् लभ्यते ।
+3004,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा अपि प्रहृष्टमनसा तम् पतिम् देववत् प्रतिपद्य आदाय च अन्यविषयम् गता ।
+3005,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः कस्मिंश्चित् दूरतरनगरप्रदेशे गत्वा तडागतटे राजपुत्रम् आवासरक्षायै निरूप्य स्वयम् च घृततैललवणतण्डलादिक्रयनिमित्तम् सपरिवारा गता ।
+3006,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कृत्वा च क्रयविक्रयम् यावत् आगच्छति तावत् सः राजपुत्रः वल्मीकोपरि कृतमूर्धा प्रसुप्तः ।
+3007,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च मुखाद् भुजगः फणम् निष्क्रम्य वायुम् अश्नाति ।
+3008,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र एव च वल्मीके अपरः सर्पः निष्क्रम्य तथा एव आसीत् ।
+3014,17,वा,APY,AVN,SAMB,Coordinating/clausal conjunction (वा),High,approve,अथ उदरस्थः अहिः अब्रवीत् - तव अपि एतत् भेषजम् किम् कश्चित् अपि न वेत्ति यत् उष्णतैलेन वा महोष्णोदकेन वा तव विनाशः स्यात् ? ” इति ।
+3014,19,वा,APY,AVN,SAMB,Coordinating/clausal conjunction (वा),High,approve,अथ उदरस्थः अहिः अब्रवीत् - तव अपि एतत् भेषजम् किम् कश्चित् अपि न वेत्ति यत् उष्णतैलेन वा महोष्णोदकेन वा तव विनाशः स्यात् ? ” इति ।
+3015,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् च सा राजकन्या विटपान्तरिता तयोः परस्परालापान् मर्ममयान् आकर्ण्य तथा एव अनुष्ठितवती ।
+3016,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,विधायाव्यङ्गनीरोगम् भर्तारम् निधिम् च परम् आसाद्य स्वदेशाभिमुखम् प्रायात् ।
+3020,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च अनुष्ठितम् दृष्ट्वा अन्तर्लीनम् विहस्य रक्ताक्षः पुनः अब्रवीत् - “ कष्टम् ! विनाशितः अयम् भवद्भिः अन्यायेन स्वामी ।
+3021,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3033,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा च पुंश्चली जनापवादयुक्ता ।
+3035,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च यतः -
+3036,6,वा,APY,AVN,SAMB,Coordinating/clausal conjunction (वा),High,approve,यदि स्यात् पावकः शीतः प्रोष्णः वा शशलाञ्छनः ।
+3039,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,जानामि च एनाम् लोकवचनात् असतीम् ।
+3040,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3041,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् च वेदेषु शास्त्रेषु न दृष्टम् न च संश्रुतम् ।
+3041,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यत् च वेदेषु शास्त्रेषु न दृष्टम् न च संश्रुतम् ।
+3060,29,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तम् दृष्टवा रोषाविष्टचित्तः रथकारः व्यचिन्तयत् – “ किम् एनम् उत्थाय हन्मि ? अथवा हेलया एव प्रसुप्तौ द्वौ अपि एतौ व्यापादयामि ? परम् पश्यामि तावत् अस्याः चेष्टितं , श्रृणोमि च अनेन सह अलापान् ” ।"
+3066,19,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ तया कृताञ्जलिपुटया अभिहितम् - भो महानुभाव ! न मे शरीरम् त्वया स्पर्शनीयम् , यतः अहम् पतिव्रता महासती च ।"
+3089,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मम आयुः वृद्धिकृते अपमृत्युविनाशार्थम् च त्वमेवम् कृतवती ।
+3094,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः च नृत्यम् कृत्वा - “ हे ब्रह्मव्रतधारिणाम् धुरीण ! त्वया अपि मयि उपकृतम् ” इत्यादि उक्त्वा स्कन्धात् उत्तार्य यत्र यत्र स्वजनगृहद्वारादिषु बभ्राम तत्र तत्र तयोः उभयोः अपि तत् गुणवर्णनम् अकरोत् ।
+3101,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+3110,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत् श्रुत्वा राजनीतिकुशलः रक्त्ताक्षः प्राह – ” भद्र ! कुटिल: त्वम् कृतकवचनचतुरः च ।
+3112,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,श्रूयते च एतत् आख्यानकम् -
+3121,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ताम् दृष्टवा न्यग्रोधपत्रे अवस्थाप्य पुनः स्नात्वोपस्पृश्य च प्रायश्चितादिक्रियाम् कृत्वा मूषिकाम् ताम् स्वतपः बलेन कन्यकाम् कृत्वा समादाय स्वाश्रमम् अनिनाय ।
+3122,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अनपत्याम् च जायाम् आह - “ भद्रे ! गृह्यताम् इयम् तव दुहितोत्न्ना , प्रयत्नेन सम्वर्द्धनीया ” इति ।"
+3123,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः तया सम्वर्द्धिता लालिता पालिता च यावद् द्वादशवर्षा सञ्जाता ।
+3126,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3134,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अव्यञ्जना भवेत् कन्या कुचहीना च नग्निका ॥
+3140,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,विवाहः च अष्टवर्षायाः कन्यायाः तु प्रशस्यते ॥
+3143,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,रतिः अरिष्टाः तथा लोकान् हन्यात् च पितरम् रजः ॥
+3151,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,श्रेष्ठेभ्यः सदृशेभ्यः च जघन्येभ्यः रजस्वला ।
+3157,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तयोः विवाहः सख्यम् च न तु पुष्टविपुष्टयोः ॥
+3160,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"कुलञ्च शीलञ्च सनाथता च/APY, विद्या च वित्तम् च वपुः वयः च ।"
+3160,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"कुलञ्च शीलञ्च सनाथता च/APY, विद्या च वित्तम् च वपुः वयः च ।"
+3160,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"कुलञ्च शीलञ्च सनाथता च/APY, विद्या च वित्तम् च वपुः वयः च ।"
+3175,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा प्राह - “ कृष्णवर्णः अयम् जडात्मा च ।
+3182,27,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ अथ मुनिः पर्वतम् आहूय कन्याम् उवाच - “ पुत्रिके ! किम् त्वाम् अस्मै प्रयच्छामि ? ” सा प्राह – “ तात ! कठिनात्मकः अयम् स्तब्धः च ।
+3193,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,नीयमानः च अन्तर्लीनमवहस्य स्थिरजीवी व्यचिन्तयत् -
+3203,20,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ इति निश्चित्य उलूकपतिम् आह - “ देव ! युक्तम् इदम् यत्स्वामिना प्रोक्तम् परम् अहम् अपि नीतिज्ञः ते अहितः च ।
+3209,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ रक्ताक्षः स्थिरजीविनम् पोष्यमाणम् दृष्ट्वा सविस्मयः मन्त्रिजनम् राजानम् च प्रति आह - “ अहो , मूर्खः अयम् मन्त्रिजनः भवान् चेत् एवम् अहम् अवगच्छामि ।"
+3212,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः राजा च मन्त्री च सर्वम् वै मूर्खमण्डलम् ॥
+3212,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः राजा च मन्त्री च सर्वम् वै मूर्खमण्डलम् ॥
+3219,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च पक्षी तदग्रत एव पुरीषम् उत्ससर्ज ।
+3220,22,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ पातसमकालम् एव तत्सुवर्णींभूतम् दृष्ट्वा व्याधः विस्मयम् अगमत् - “ अहो , मम शिशुकालात् आरभ्य शकुनिबन्धव्यसनिनः अशीति वर्षाणि समभूवन् , न च कदाचित् अपि पक्षिपुरीषे सुवर्णम् दृष्टम् ” इति विचिन्त्य तत्र वृक्षे पाशम् बबन्ध ।"
+3225,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अशनपानादिक च अस्य यथेच्छम् प्रयच्छत ।
+3231,17,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ रक्ताक्षः स्ववर्गम् आहूय रहः प्रोवाच - “ अहो , एतावत् एव अस्मत् भूपतेः कुशलम् दुर्गः च ।"
+3241,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः कदाचित् इतिश्चेतः च परिभ्रमन् क्षुत्क्षामकण्ठः न किञ्चित् अपि सत्त्वम आससाद ।
+3242,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः च अस्तमनसमये महतीम् गिरिगुहाम् आसाद्य प्रविष्टः चिन्तयामासः - “ नूनम् एतस्याम् गुहायाम् रात्रौ केन अपि सत्त्वेन आगन्तव्यम् तत् निभृतः भूत्वा तिष्ठामि ।
+3245,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सः च यावत् पश्यति तावत् सिंहपदपद्धतिः गुहायाम् प्रविष्टा , न च निष्क्रमणम् गता ।"
+3245,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सः च यावत् पश्यति तावत् सिंहपदपद्धतिः गुहायाम् प्रविष्टा , न च निष्क्रमणम् गता ।"
+3246,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः च अचिन्तयत् - “ अहो , विनष्टः अस्मि ।"
+3249,46,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् विचिन्त्य द्वारस्थः फूत्कर्तुम् आरब्धः - “ अहः बिल ! अहः बिल ! ” इति उक्त्वा तूष्णीभूय भूयः अपि तथा एव प्रत्यभाषत - “ भोः ! किम् न स्मरसि , यत् मया त्वया सह समयः कृतः अस्ति यत् मया बाह्यात् समागतेन त्वम् वक्तव्यः , त्वया च अहम् अकारणीयः इति ।"
+3255,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रवर्तन्ते न वाणी च वेपथुः च अधिकः भवेत् ॥
+3255,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रवर्तन्ते न वाणी च वेपथुः च अधिकः भवेत् ॥
+3268,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एते च मूढमनसः ।
+3279,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"न च ते मूर्खाः उलूकाः विजानन्ति , यत् एष कुलायम् अस्मत् दाहाय वृद्धिम् नयति ।"
+3281,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अमित्रम् कुरुते मित्रम् मित्रम् द्वेष्टि हिनस्ति च ।
+3292,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3303,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः सर्वे ते दिवान्धा रक्ताक्षवाक्यानि स्मरन्तः द्वारस्य आवृतत्वात् अनिःसरन्तः गुहामध्ये कुम्भीपाकन्यायम् आपन्नाः मृताः च ।
+3309,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च अरिजनसंसर्गः मुहूर्तम् अपि सेवितः ” ॥
+3320,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दर्वीव्यग्रकरेण धूम्रमलिनेन आयासमुक्तेन च
+3344,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च महाप्रज्ञम् अनेकशास्त्रेषु अप्रतिमबुद्धिम् रक्ताक्षम् विना धीमान् ।
+3348,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अपसर्पसधर्मत्वात् नित्योद्वेगी च दूषितः ॥
+3356,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,साधु च इदम् उच्यते -
+3383,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्प्रसादलब्धजीविकया च वर्त्तिष्यसे ” इति ।
+3396,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् च दृष्टवा , जलपादः अब्रवीत् - “ भद्र मन्दविष ! यथापूर्वम् किम् अद्य साधु नोह्यते ? ” ।"
+3403,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रहृष्टः च अन्तर्लीनम् अवहस्य इदम् अब्रवीत् -
+3409,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तम् च मण्डूकैः वाह्यमानम् दृष्ट्वा विस्मयम् अगमत् ।
+3421,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा च उत्पन्नप्रतिभा कृतकवचनैः भर्त्तारम् अब्रवीत् - “ अस्ति अत्र न अतिदूरे भगवत्या देव्या आयतनम् तत्र अहम् उपोषिता सती बलिम् भक्ष्यविशेषान् च अपूर्वात् नयामि ।
+3421,22,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सा च उत्पन्नप्रतिभा कृतकवचनैः भर्त्तारम् अब्रवीत् - “ अस्ति अत्र न अतिदूरे भगवत्या देव्या आयतनम् तत्र अहम् उपोषिता सती बलिम् भक्ष्यविशेषान् च अपूर्वात् नयामि ।
+3443,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,साधु च इदम् उच्यते -
+3448,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च यतः -
+3456,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रारभ्य च उत्तमजना न परित्यजन्ति ॥
+3460,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च यतः -
+3461,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ऋणशेषम् च अग्निशेषम् शत्रुशेषम् तथा एव च ।
+3461,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ऋणशेषम् च अग्निशेषम् शत्रुशेषम् तथा एव च ।
+3462,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,व्याधिशेषम् च निःशेषम् कृत्वा प्राज्ञः न सीदति ” ॥
+3466,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च यतः —
+3470,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रज्ञा कुलम् च विभवम् च यशः च हन्ति ॥
+3470,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रज्ञा कुलम् च विभवम् च यशः च हन्ति ॥
+3470,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,प्रज्ञा कुलम् च विभवम् च यशः च हन्ति ॥
+3477,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भवति च रतिः श्लाघ्ये कृत्ये नरस्य भविष्यतः ॥
+3481,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,त्यागिनि शूरे विदुषि च संसर्गरुचिः जनः गुणः भवति ।
+3490,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,साधु च इदम् उच्यते -
+3494,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च लघुषु अपि कर्त्तव्येषु धीमद्भिः अनादरः कार्यः ।
+3500,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उच्यते च एतत् -
+3504,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+3516,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"गुणेषु रागः व्यसनेषु अनादरः , रतिः सुभृत्येषु च यस्य भूपतेः ।"
+3519,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च त्वया प्राप्तराज्यः अहम् इति मत्वा श्रीमदेन आत्मा व्यंसयितव्यः ।
+3521,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,वंशारोहणवत् राज्यलक्ष्मीः दुरारोहा क्षणनिपाता च ।
+3537,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च कश्चित् अनधिगमनीयः नाम अस्ति आपदाम् ।
+3538,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3555,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च नृपतिः ते सचिवास्ताः प्रमदाः तानि काननवनानि ।
+3556,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च ते च ताः च तानि च कृतान्तदष्टानि नष्टानि ॥
+3556,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च ते च ताः च तानि च कृतान्तदष्टानि नष्टानि ॥
+3556,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च ते च ताः च तानि च कृतान्तदष्टानि नष्टानि ॥
+3556,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च ते च ताः च तानि च कृतान्तदष्टानि नष्टानि ॥
+3578,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न पृच्छेत् चरणम् गोत्रम् न च विद्याम् कुलम् न च ।
+3578,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न पृच्छेत् चरणम् गोत्रम् न च विद्याम् कुलम् न च ।
+3579,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतिथिम् वैश्वदेवान्ते श्राद्धे च मनुः अब्रवीत् ॥
+3588,12,अपि,APY,AVN,AVN,"Additive/emphatic particle (अपि), not conjunction",High,contextual_mapping,"सः अपि तानि भक्षयित्वा तेन सह चिरम् गोष्ठीसुखम् अनूभूय , भूयः अपि स्वभवनम् अगात् ।"
+3624,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,वज्रलेपस्य मूर्खस्य नारीणाम् कर्कटस्य च ।
+3632,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते शठे ।
+3632,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते शठे ।
+3648,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भुङ्क्ते भोजयते च एव षड्विधम् प्रीतिलक्षणम् ॥
+3650,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"परम् वयम् वनचराः , युष्मदीयम् च जलान्ते गृहम् ।"
+3677,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सकृत् दुष्टम् च यः मित्रम् पुनः सन्धातुम् इच्छति ।
+3697,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आपदि येन अपकृतम् येन च हसितम् दशासु विषमासु ।
+3702,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3715,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यस्य न ज्ञायते शीलम् न कुलम् न च संश्रयः ।
+3729,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अपि शत्रुम् प्रणम्य अपि रक्षेत् प्राणान् धनानि च ॥
+3804,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् अद्य अपि विचिन्त्यताम् आत्मनः निष्क्रमणम्/NP, अस्य वधोपायम् च ।"
+3839,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आगतः च गतः च एव दृष्ट्वा सिंहपराक्रमम् ।
+3839,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,आगतः च गतः च एव दृष्ट्वा सिंहपराक्रमम् ।
+3848,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तस्य अचलनात् च धूसरकः क्षुत्क्षामकण्ठः दौर्बल्यम् गतः अन्यस्मिन् अहनि तम् अवोचत् “ स्वामिन् ! बुभुक्षया पीङितः अहम् पदात्पदम् अपि चलितुम् न शक्नोमि , तत् कथम् ते शुश्रूषाम् करोमि ? ”"
+3866,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ताः च पुष्टिम् आपन्नाः यौवनोत्कटाः इदम् माम् ऊचुः – ” यदि त्वम् अस्माकम् सत्यः मातुलः तदा किञ्चित् ग्रामान्तरम् गत्वा अस्मत् योग्यम् कञ्चित् पतिम् आनय ।
+3869,14,तत्,APY,AVN,SAMB,Coordinating/clausal conjunction (तत्),High,approve,"अथ श्रृगालवचनानि श्रुत्वा कामपीडिताङ्गः लम्बकर्णः तम् अवोचत् – ” भद्र ! यदि एवम् तत् अग्रे भव , येन त्वरितम् तत्र गच्छावः ” ।"
+3872,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यस्याः सङ्गेन जीव्येत , म्रियेत च वियोगतः ॥"
+3881,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च मन्दभाग्यस्य व्यवसायः इव व्यर्थताम् गतः ।
+3895,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,त्वम् च कातरत्वात् नष्टः ।
+3903,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+3907,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,केचित् रक्तपटीकृताः च जटिलाः कापालिकाः च अपरे ” ॥
+3907,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,केचित् रक्तपटीकृताः च जटिलाः कापालिकाः च अपरे ” ॥
+3921,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः अहम् ब्रवीमि – ” आगतः च गतः च एव … ” इति ।
+3921,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः अहम् ब्रवीमि – ” आगतः च गतः च एव … ” इति ।
+3940,36,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ अन्यस्मिन् अहनि तस्य भूपतेः विग्रहे तेन भूपतिना समुपस्थिते वीरसम्भावनायाम् क्रियमाणायाम् प्रकल्प्यमानेषु गजेषु , सन्नह्यमानेषु वाजिषु/NP, योधेषु प्रगुणीक्रियमाणेषु/NV, तेन भूभुजा सः कुम्भकारः प्रस्तावनानुगतम् पृष्टः निर्जने – ” भो राजपुत्र ! किम् ते नाम ? का च जातिः ? कस्मिन् सङ्ग्रामे प्रहारः अयम् ते ललाटे लग्नः ? ।"
+3951,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शूरः च कृतविद्यः च दर्शनीयः असि पुत्रक ।
+3951,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शूरः च कृतविद्यः च दर्शनीयः असि पुत्रक ।
+3964,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च मया बालः अयम् इति मत्वा न व्यापादितः विशेषात् स्वजातीयः च ।
+3964,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च मया बालः अयम् इति मत्वा न व्यापादितः विशेषात् स्वजातीयः च ।
+3973,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न च कृत्यम् परित्याज्यम् धर्मः एष सनातनः ॥
+4012,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,यदर्थे स्वकुलम् त्यक्तम् जीवितार्द्धम् च हारितम् ।
+4018,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तस्य च भार्या प्राणेभ्यः अपि अतिप्रिया आसीत् ।
+4028,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ तौ जलम् पीत्वा वनफलानि च भक्षयित्वा गन्तुम् आरब्धौ ।
+4032,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत् च श्रुत्वा कुसुमेषुणार्दितया ब्राह्मण्या तत्सकाशम् गत्वा अभिहितम् “ भद्र ! यदि माम् न कामयसे , तत् मत्सक्ता स्त्रीहत्या तव भविष्यति ।"
+4049,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत्र शुल्कचौर्य्यरक्षानिमित्तम् राजपुरुषैः इतः ततः भ्रमद्भिः तन्मस्तकस्था पेटा दृष्टा , बलात् आच्छिद्य राज्ञः अग्रे नीता च ।"
+4055,22,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"” अथ सः ब्राह्मणः देववशात् केन अपि साधुना कूपात् उत्तारितः परिभ्रमन् तत् एव नगरम् आयातः , तया दुष्टभार्य्यया दृष्टः राज्ञे निवेदितः च – “ राजन् ! अयम् मम भर्त्तुः वैरी समायातः ।"
+4075,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सा च अतीव वल्लभा अनेकप्रकारम् परितोष्यमाणा अपि न प्रसीदति ; ब्रवीति च भर्त्ता – ” भद्रे , येन प्रकारेण तुष्यसि तम् वद ।"
+4079,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ तथा अनुष्ठिते च सा प्रसन्ना आसीत् ।
+4086,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तम् च दृष्ट्वा राजा पप्रच्छ – “ भो वररुचे ! कस्मिन् पर्वणि मुण्डितम् शिरः त्वया ? सः अब्रवीत् –
+4107,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ तेन रजकेन अटव्याम् परिभ्रमता मृतव्याघ्रः दृष्टः , चिन्तितम् च – “ अहो ! शोभनम् आपतितम् ।"
+4119,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,माता यस्य गृहे न अस्ति भार्या च प्रियवादिनी ।
+4141,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अन्तः विषमया/ हि एता बहिः च एव मनोरमाः ।
+4145,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न वशम् योषितः यान्ति न दानैः न च संस्तवैः ॥
+4156,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च यतः -
+4158,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न अभूत् जारः न भर्त्ता च किम् निरीक्षसि नग्निके ? ” ॥
+4163,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सा च हालिकभार्या पत्युः वॄद्धभावात् सदैव अन्यचित्ता/NV, न कथञ्चित् गृहे स्थैर्यम् आलम्बते ।"
+4165,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ केनचित् परिवित्तापहारकेण धूर्त्तेन सा लक्षिता , विजने प्रोक्ता च – “ सुभगे ! मृतभार्यः अहम् , त्वत् दर्शनेन स्मरपीडितः च ।"
+4165,21,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ केनचित् परिवित्तापहारकेण धूर्त्तेन सा लक्षिता , विजने प्रोक्ता च – “ सुभगे ! मृतभार्यः अहम् , त्वत् दर्शनेन स्मरपीडितः च ।"
+4169,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च वृद्धत्वात् प्रचलितुम् अपि असमर्थः ।
+4177,15,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ताम् दृष्ट्वा धूर्त्तः चिन्तयामास – “ किम् अहम् अनया यौवनप्रान्ते वर्त्तमानया करिष्यामि ? किम् च कदा अपि अस्याः पृष्ठतः कः अपि सष्यति , तत् मे महान् अनर्थः स्यात् ।"
+4185,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,” तथा अनुष्ठिते धूर्त्तः वित्तम् वस्त्रयुगलम् च आदाय यथाचिन्तितविषयम् गतः ।
+4197,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न अभूत् जारः न भर्त्ता च किम् निरीक्षसि नग्निके ? ” ॥
+4202,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,गृहम् अन्येन च क्रान्तम् किम् अद्य अपि भविष्यति ? ॥
+4247,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,किम् बहुना तेन तथा कृतम् यथा तस्य प्रचुराः उष्ट्र्यः करभाः च सम्मिलिताः ।
+4254,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च पूर्वदासेरकः मदातिरेकात् पृष्ठे आगत्य मिलति ।
+4263,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः यावत् उष्ट्रः समीपम् आगतः , तावत् सिंहेन लम्फयित्वा ग्रीवायाम् गृहीतः मारितः च ।"
+4267,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मित्रताम् च पुरस्कृत्य किञ्चित् वक्ष्यामि तत् शृणु ॥
+4270,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,परस्मिन् इह लोके च व्यसनम् न उपपद्यते ॥
+4290,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अत्र अवसरे इतः च इतः च विचरन् कश्चित् सिंहः तत्र एव प्रदेशे समाययौ ।
+4290,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अत्र अवसरे इतः च इतः च विचरन् कश्चित् सिंहः तत्र एव प्रदेशे समाययौ ।
+4337,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,हितम् च परिणामे यत् तत् आद्यम् भूतिम् इच्छताम् ॥
+4369,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तत्र च कस्मिंश्चित् पुरे कस्यचित् गृहमेधिनः गृहिण्याः प्रमादेन प्रतिदिनम् गृहम् प्रविश्य विविध अन्नानि भक्षयन् पराम् तृप्तिम् गच्छति परम् तत् गृहात् बहिः निरगमत् , अन्यैः मदोद्धतसारमेयैः सर्वदिक्षु परिवृत्य सर्वाङ्गम् दंष्ट्राभिः विदार्यते ।"
+4370,17,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः तेन विचिन्तितम् – “ अहो , वरम् स्वदेशः यत्र दुर्भिक्षे अपि सुखेन आस्थीयते , न च कोपि युद्धम् करोति ।"
+4373,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कीदृक् देशः ? किम् चेष्टितम् लोकस्य ? कः आहारः ? कः च व्यवहारः तत्र इति ।
+4379,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च तेन स्वगृहप्रविष्टेन आततायिना सह विग्रहम् कृत्वा दृढसत्त्वावष्टम्भात् च तम् व्यापाद्य स्वाश्रयम् च लब्ध्वा सुखेन चिरकालम् अतिष्ठत् ।
+4379,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च तेन स्वगृहप्रविष्टेन आततायिना सह विग्रहम् कृत्वा दृढसत्त्वावष्टम्भात् च तम् व्यापाद्य स्वाश्रयम् च लब्ध्वा सुखेन चिरकालम् अतिष्ठत् ।
+4379,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च तेन स्वगृहप्रविष्टेन आततायिना सह विग्रहम् कृत्वा दृढसत्त्वावष्टम्भात् च तम् व्यापाद्य स्वाश्रयम् च लब्ध्वा सुखेन चिरकालम् अतिष्ठत् ।
+4443,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अत्र अन्तरे च यथानिर्दिष्टः क्षपणकः सहसा प्रादुर्बभूव ।
+4446,18,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ तम् सः श्रेष्ठी निभृतम् स्वगृहमध्ये कृत्वा नापितम् सन्तोष्य प्रोवाच - “ तत् एतत् धनम् , वस्त्राणि च मया दत्तानि गृहाण ।"
+4459,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तौ एव च करौ श्लाघ्यौ यौ तत् पूजाकरौ करौ ॥
+4476,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा पुस्तकानाम्/ लेखनार्थम् लेखकानाम् च वित्तम् सञ्चितम् आस्ते ।
+4480,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत्र च गत्वा खादिरमयम् लगुडम् सज्जीकृत्य कपाटयुगलम् द्वारि समाधाय सार्द्धप्रहरैकसमये भूयः अपि विहारद्वारम् आश्रित्य सर्वान् क्रमेण निष्क्रामतः गुरुप्रार्थनया स्वगृहम् आनयत् ।
+4487,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"चक्षुः श्रोत्रे च जीर्यते , तृष्णैका तरुणायते ॥"
+4492,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ते च सर्वे तत् आदेशकारिणः तत् सहिता वेगात् तत् गृहम् गताः यावत् पश्यन्ति तावत् रुधिरप्लावितदेहाः पलायमाना नग्नका दृष्टाः ।
+4493,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"पृष्टाः च भोः , किम् एतत् ? ते प्रोचुः यथावस्थितम् नापितवृत्तम् ।"
+4518,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,उक्तम् च -
+4522,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,एवम् च भाषते लोकः चन्दनम् किल शीतलम् ।
+4525,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सौहृदस्य न वाञ्छन्ति जनकस्य हितस्य च ।
+4537,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,समीपे कृष्णसर्पम् खण्डशः कृतम् अवलोक्य पुत्रवधशोकेन आत्मशिरः वक्षःस्थलम् च ताडितुम् आरब्धा ।
+4547,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ते च अपि दारिद्र्योपहताः परस्परम् मन्त्रम् चक्रुः - “ अहो , धिक् इयम् दरिद्रता ।"
+4560,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"शूरः सुरूपः सुभगः च वाग्मी ,"
+4562,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अर्थम् विना न एव यशः च मान/NP,"
+4571,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"“ इति संमन्त्र्य स्वदेशम् पुरम् च स्वसुहृत् सहितम् गृहम् च परित्यज्य , प्रस्थिताः ।"
+4571,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"“ इति संमन्त्र्य स्वदेशम् पुरम् च स्वसुहृत् सहितम् गृहम् च परित्यज्य , प्रस्थिताः ।"
+4584,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,दुष्प्राप्याणि बहूनि च लभ्यन्ते वाञ्छितानि द्रविणानि ।
+4650,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"“ तथा अनुष्ठिते , सः अपि गच्छन् एकाकी , ग्रीष्मार्कप्रतापसन्तप्ततनुः पिपासाकुलितः सिद्धिमार्गच्युत इतः च इतः च बभ्राम ।"
+4650,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"“ तथा अनुष्ठिते , सः अपि गच्छन् एकाकी , ग्रीष्मार्कप्रतापसन्तप्ततनुः पिपासाकुलितः सिद्धिमार्गच्युत इतः च इतः च बभ्राम ।"
+4667,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः मया अन्यः नरः मस्तकधृतचक्रः दृष्टः , पृष्टः च ।"
+4753,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,राजद्वारे श्मशाने च यः तिष्ठति सः बान्धवः ” ॥
+4758,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तैः च उक्तम् - “ एतत् किम् ?
+4762,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ तैः च रासभः उष्ट्रगीवायाम् बद्धः ।
+4772,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अथ तैः च पश्चाद् गत्वा कश्चित् ग्रामः आसादितः ।
+4777,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च भोजनम् त्यक्त्वा गतः ।
+4791,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+4792,5,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,शतबुद्धिः शिरःस्थः अयम् लम्बते च सहस्रधीः ।
+4797,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ कस्मिंश्चित् जलाशये शतबुद्धिः सहस्रबुद्धिः च द्वौ मत्स्यौ निवसतः स्म ।
+4801,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः सलिलाशयम् दृष्ट्वा मिथः प्रोचुः - “ अहो ! बहुमत्स्यः अयम् ह्रदः दृश्यते , स्वल्पसलिलः च ।"
+4804,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,मत्स्याः च विषण्णवदना मिथः मन्त्रम् चक्रुः ।
+4808,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सर्पाणाम् च खलानाम् च सर्वेषाम् दुष्टचेतसाम् ।
+4808,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सर्पाणाम् च खलानाम् च सर्वेषाम् दुष्टचेतसाम् ।
+4821,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न यत्र अस्ति गतिः वायः रश्मीनाम् च विवस्वतः ।
+4835,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"तौ अपि शतबुद्धिसहस्रबुद्धी सभार्यौ पलायमानौ चिरम् आत्मानम् गतिविशेषविज्ञानैः कुटिलचारेण रक्षन्तौ अपि जाले निपतितौ , व्यापादितौ च ।"
+4837,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,गुरुत्वात् च एकेन शतबुद्धिः स्कन्धे कृतः ।
+4839,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ततः च वापीकण्ठोपगतेन मण्डूकेन तौ तथा नीयमानौ दृष्ट्वा अभिहिता स्वपत्नी - “ प्रिये ! पश्य पश्य -
+4840,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"शतबुद्धिः शिरस्थः अयम् , लम्बते च सहस्रधीः ।"
+4844,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"परम् किम् क्रियते , निवारितः अपि मया न स्थितः असि , अतिलौल्यात् विद्याहङ्कारात् च ।"
+4856,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च पीवरत्वात् वृतिभङ्गम् कृत्वा कर्कटिकाक्षेत्रे शृगालसहितः प्रविशति ।
+4860,17,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सः आह - “ माम ! किम् अनेन वृथा अनर्थप्रचालनेन ? यतः चौरकर्मप्रवृत्तौ आवाम् , निभृतैः च चौरजारैः अत्र स्थातव्यम् ।"
+4879,6,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सप्त स्वराः त्रयः ग्रामा मूर्च्छनाः च एकविंशतिः ।
+4882,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,स्थानत्रयम् यतिनाम् च षडास्यानि रसा नव ।
+4897,3,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,“ सारमेयस्य च अश्वस्य रासभस्य विशेषतः ।
+4915,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सः च समुद्रतटे यावत् भ्रमन् प्रयातः , तावत् तत्र शिंशपापादपः तेन दृष्टः ।"
+4928,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"कौलिक आह - “ यदि एवम् तत् अहम् स्वगृहम् गत्वा स्वमित्रम् , स्वभार्याम् च पृष्ट्वा आगमिष्यामि , ततः त्वया देयम् ” ।"
+4938,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,राजा दानपरः नित्यम् इह कीर्त्तिम् अवाप्य च ।
+4945,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,भोजनाच्छादने दद्यात् ऋतुकाले च सङ्गमम् ।
+4967,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,न मन्त्रम् मतिमान् कुर्यात् सार्द्धम् भिक्षुभिः एव च ॥
+4987,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"इदानीम् त्वम् आत्मनः अन्यत् बाहुयुगलम् द्वितीयम् शिरः च याचस्व , येन पटद्वयम् संपादयसि पुरतः पृष्ठतः च ।"
+4987,16,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"इदानीम् त्वम् आत्मनः अन्यत् बाहुयुगलम् द्वितीयम् शिरः च याचस्व , येन पटद्वयम् संपादयसि पुरतः पृष्ठतः च ।"
+4989,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् सौख्येन स्वजातिमध्ये श्लाघ्यमानस्य कालः यास्यति , लोकद्वयस्य उपार्जना च भविष्यति ।"
+4994,20,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः असौ गत्वा व्यन्तरम् प्रार्थयाञ्चक्रे - “ भोः , यदि मम ईप्सितम् प्रयच्छसि तत् देहि मे द्वितीयम् बाहुयुगलम् शिरः च ।"
+4996,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् अभिहिते , तत्क्षणात् एव सः द्विशिराः चतुर्बाहुः च सञ्जातः ।"
+4997,18,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः हृष्टमना यावत् गृहम् आगच्छति तावत् लोकैः “ राक्षसः अयम् ” इति मन्यमानैः लगुडपाषाणप्रहारैः ताडितः , मृतः च ।"
+5028,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एवम् तेन ध्यानस्थितेन तथैव पादप्रहारः दत्तः ; सः घटः भग्नः , स्वयम् च शक्तुभिः पाण्डुरताम् गतः ।"
+5041,9,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ वानरयूथाधिपः यः सः औशनसबार्हस्पत्यचाणक्यमतवित् , तत् अनुष्ठाता च तान् सर्वान् अपि अध्यापयति स्म ।"
+5044,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ते च सूपकारा यत्किञ्चित् काष्ठम् , मृत्मयम् भाजनम् , कांस्यपात्रम् , ताम्रपात्रम् वा पश्यन्ति , तेन आशु ताडयन्ति ।"
+5046,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"यतः अन्नासास्वादलम्पटः अयम् मेषः , महाकोपाः च सूपकारा यथासन्नवस्तुना प्रहरन्ति ।"
+5062,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,कलहान्तानि हर्म्याणि कुवाक्यान्तम् च सौहृदम् ।
+5084,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"केचित् बन्धनानि त्रोटयित्वा/KKS, अर्धदग्धशरीरा इतः चेतः च ह्रेषायमाणा धावमानाः , सर्वम् अपि जनसमूहम् आकुलीचक्रुः ।"
+5094,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अचिन्तयत् च - “ कथम् अहम् तस्य नृपापसदस्य अनृणताकृत्येन अपकृत्यम् करिष्यामि ।
+5112,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"वानरः अपि रत्नमालाविभूषितकण्ठः वृक्षप्रासादेषु परिभ्रमन् जनैः दृष्टः , पृष्टः च - “ भो यूथप ! भवान् इयन्तम्/A कालम् कुत्र स्थितः ?"
+5116,11,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अथ भूभुजा तत् आकर्ण्य , सः वानरः समाहूतः , पृष्टः च - “ भो यूथाधिप ! किम् सत्यम् एतत् , रत्नमालासनाथम् सरः अस्ति क्व अपि ” ?"
+5127,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तथा च -
+5178,13,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तत् तावत् अश्वरूपम् कृत्वा अश्वमध्यगतः निरीक्षयामि - किम् रूपः सः किम् प्रभावः च इति ” ।
+5181,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"सः च सर्वान् अश्वान् अवलोक्य , तम् राक्षसम् अश्वतमम् विज्ञाय अधिरूढः ।"
+5203,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,इति उक्त्वा प्रनष्टः च ।
+5208,10,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"दुर्गः त्रिकूटः , परिखा समुद्रः , रक्षांसि योधा धनदात् च वित्तम् ।"
+5209,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"शास्त्रम् च यस्य उशनसा प्रणीतम् , सः रावणः देववशात् विपन्नः ॥"
+5212,4,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"अन्धकः , कुब्जकः च एव , त्रिस्तनी राजकन्यका ।"
+5248,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"भर्तुः स्यात् सा विनाशाय , स्वशीलनिधनाय च ॥"
+5258,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"“ अहो ! त्रिस्तनीम् राजकन्याम् यः कश्चित् उद्वाहयति , सः सुवर्णलक्षम् आप्नोति देशत्यागम् च ।"
+5275,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"उक्तम् च - “ भोः , अहम् ताम् कन्याम् उद्वाहयामि , यदि राजा मे प्रयच्छति ।"
+5280,12,वा,APY,AVN,SAMB,Coordinating/clausal conjunction (वा),High,approve,“ अन्धः वा बधिरः वा अपि कुष्ठी वा अपि अन्त्यजः अपि वा ।
+5301,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,ते च मत्स्या वह्नौ पाचनाय तिष्ठन्ति ।
+5316,7,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,अतः अहम् ब्रवीमि - अन्धकः कुब्जकः च एव इति ।
+5329,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,तेन च समुद्रतीरे परिभ्रमता किञ्चित् फलम् अमृतकल्पम् तरङ्गक्षिप्तम् सम्प्राप्तम् ।
+5334,14,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"ततः विहस्य प्रथमवक्त्रेण अभिहितम् - “ आवयोः तावत् एकम् उदरम् , एका तृप्तिः च भवति ।"
+5338,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,द्वितीयम् मुखम् तद्दिनात् एव प्रभृति सोद्वेगम् सविषादम् च तिष्ठति ।
+5352,8,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,"एकः न गच्छेत् अध्वानम् , न एकः च अर्थान् प्रचिन्तयेत् ॥"
+5355,1,अपि,APY,AVN,AVN,"Additive/emphatic particle (अपि), not conjunction",High,contextual_mapping,अपि कापुरषः मार्गे द्वितीयः क्षेमकारकः ।
+5367,12,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः अपि मातुः वचनात् उभाभ्याम् पाणिभ्याम् सङ्गृह्य कर्पूरपुटिकामध्ये निधाय पात्रमध्ये संस्थाप्य च शीघ्रम् प्रस्थितः ।
+5370,2,च,APY,AVN,SAMB,Coordinating/clausal conjunction (च),High,approve,सः च आभ्यन्तरगताम् कर्पूरपुटिकाम् अतिलौल्यात् अभक्षयत् ।
