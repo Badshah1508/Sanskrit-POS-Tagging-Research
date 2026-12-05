@@ -1,0 +1,20 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Overall Five-Objective Research Architecture (Panchatantra v2 $\rightarrow $ Sanskrit News).}}{9}{figure.caption.2}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Panchatantra v2 Preprocessing, Sentence Reconstruction, and Contextual Tag-Mapping Pipeline.}}{11}{figure.caption.3}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Sentence and Token Counts Across Panchatantra v2 and Sanskrit News Splits.}}{19}{figure.caption.7}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Panchatantra v2 Training Set 24-Tag Token Frequency Distribution by Tier.}}{19}{figure.caption.8}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Long-Tail Class Imbalance and Cumulative Token Coverage in Panchatantra v2 Train.}}{19}{figure.caption.9}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Source (Panchatantra v2 Train) vs.\ Target (News Locked Test) Tag Proportions.}}{20}{figure.caption.10}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Objective 1 Per-Tag F1 (\%) Across All Five Models on Panchatantra v2 Test.}}{21}{figure.caption.12}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces Row-Normalized Confusion Matrix for IndicBERT v2 (M3) on Panchatantra v2 Test.}}{21}{figure.caption.13}%
+\contentsline {figure}{\numberline {5.7}{\ignorespaces In-Domain (Panchatantra v2) vs.\ Zero-Shot (News Locked Test) Macro-F1 and Accuracy.}}{22}{figure.caption.15}%
+\contentsline {figure}{\numberline {5.8}{\ignorespaces Objective 2 Few-Shot Learning Curves on Locked News Test (Mean $\pm $ Std).}}{23}{figure.caption.17}%
+\contentsline {figure}{\numberline {5.9}{\ignorespaces Controlled Imbalance Comparison: Macro-F1 and Rare-Class Recall (M1 vs.\ M2).}}{24}{figure.caption.19}%
+\contentsline {figure}{\numberline {5.10}{\ignorespaces Objective 4 Data-Balancing Comparison: Overall Macro-F1 vs.\ Rare-Class Macro-F1.}}{25}{figure.caption.21}%
+\contentsline {figure}{\numberline {5.11}{\ignorespaces Model $\times $ Balancing Technique Heatmap (Locked News Test Macro-F1 \%).}}{26}{figure.caption.22}%
+\contentsline {figure}{\numberline {5.12}{\ignorespaces Training Time Comparison Across Models (Objective~1 and Objective~4).}}{27}{figure.caption.25}%
+\addvspace {10\p@ }

@@ -1,0 +1,135 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{
+  \setmainfont{Times New Roman}
+}{
+  \setmainfont{Liberation Serif}
+}
+
+\usepackage[top=1in, bottom=1in, left=1in, right=1in]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{eso-pic}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{fancyhdr}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{svnitnavy}{RGB}{0, 32, 96}
+
+% Single-line navy border for preliminary pages ONLY (matching reference report)
+\newcommand{\AddPreliminaryBorder}{%
+  \AddToShipoutPictureBG{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \draw[svnitnavy, line width=1.6pt]
+        ([xshift=0.45in, yshift=-0.45in]current page.north west)
+        rectangle
+        ([xshift=-0.45in, yshift=0.45in]current page.south east);
+    \end{tikzpicture}%
+  }%
+}
+
+% SVNIT Chapter, Section, Subsection formatting (Page 10 of template)
+% Chapter Title: 16 pt, Bold, Right Justified, 4-line spacing after title
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{16}{20}\selectfont\bfseries\raggedleft}
+  {\chaptertitlename\ \thechapter}
+  {0.3\baselineskip}
+  {\fontsize{16}{20}\selectfont\bfseries\raggedleft}
+\titlespacing*{\chapter}{0pt}{10pt}{4\baselineskip}
+
+% Section heading: 14 pt, Bold, numbered, line space before and after
+\titleformat{\section}
+  {\normalfont\fontsize{14}{18}\selectfont\bfseries}
+  {\thesection}{0.8em}{}
+\titlespacing*{\section}{0pt}{1.2\baselineskip}{0.8\baselineskip}
+
+% Subsection heading: 12 pt, Bold, numbered
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{16}\selectfont\bfseries}
+  {\thesubsection}{0.8em}{}
+\titlespacing*{\subsection}{0pt}{0.9\baselineskip}{0.5\baselineskip}
+
+% Subsubsection heading: 12 pt, Bold
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{15}\selectfont\bfseries}
+  {\thesubsubsection}{0.8em}{}
+
+% Page style: centered bottom page number
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+
+% List titles centered like SVNIT template
+\renewcommand{\contentsname}{\hfill Table of Contents \hfill}
+\renewcommand{\listfigurename}{\hfill List of Figures \hfill}
+\renewcommand{\listtablename}{\hfill List of Tables \hfill}
+
+\graphicspath{{figures/}}
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+% ==================== PRELIMINARY PAGES (ROMAN + BORDER) ====================
+\AddPreliminaryBorder
+
+\input{frontmatter/titlepage}
+\pagenumbering{roman}
+\setcounter{page}{1}
+\input{frontmatter/declaration}
+\input{frontmatter/certificate}
+\input{frontmatter/acknowledgements}
+\input{frontmatter/abstract}
+
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+
+% ==================== MAIN BODY (ARABIC + NO BORDER) ====================
+\ClearShipoutPictureBG
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\input{chapters/chapter1_introduction}
+\input{chapters/chapter2_literature_review}
+\input{chapters/chapter3_design_analysis}
+\input{chapters/chapter4_implementation}
+\input{chapters/chapter5_results_analysis}
+\input{chapters/chapter6_conclusion}
+
+\clearpage
+\addcontentsline{toc}{chapter}{Enumerative Bibliography}
+\renewcommand{\bibname}{Enumerative Bibliography}
+\nocite{*}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

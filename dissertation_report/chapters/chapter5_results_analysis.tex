@@ -1,0 +1,330 @@
+\chapter{Performance Results and Analysis}
+
+\section{Dataset Statistics}
+Table~\ref{tab:dataset_splits} and Figure~\ref{fig:dataset_splits} summarize the verified Panchatantra v2 and Sanskrit News splits. Within \texttt{panchatantra\_train} (30,652 tokens), only 15 of the 24 target tags have non-zero support (Figure~\ref{fig:tag_freq}), exhibiting a 110.2:1 majority-to-minority ratio between \texttt{N} (6,832 tokens, 22.29\%) and \texttt{DVI} (62 tokens, 0.20\%) (Figure~\ref{fig:longtail}). Nine target tags (\texttt{KNV, SNS, SAM, SAMY, SAMP, UP, AVUP, AKV, AB}) have zero occurrences in \texttt{panchatantra\_train}. Figure~\ref{fig:src_tgt_dist} highlights the substantial domain shift between Panchatantra v2 and News, notably the sharp drop in punctuation (\texttt{PU}: 21.90\% vs.\ 1.41\%) and rise in nouns (\texttt{N}: 22.29\% vs.\ 51.08\%) and \texttt{AB} (0.00\% vs.\ 1.87\%).
+
+\begin{table}[H]
+\centering
+\caption{Verified Dataset Splits and Token Counts (Panchatantra v2 and Sanskrit News)}
+\label{tab:dataset_splits}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+\textbf{Split} & \textbf{Domain} & \textbf{Sentences} & \textbf{Tokens} \\
+\midrule
+\texttt{panchatantra\_train} & Source (Panchatantra v2) & 3,928 & 30,652 \\
+\texttt{panchatantra\_validation} & Source (Panchatantra v2) & 764 & 6,563 \\
+\texttt{panchatantra\_test} & Source (Panchatantra v2) & 694 & 6,431 \\
+\midrule
+\textbf{Source Total} & \textbf{Panchatantra v2} & \textbf{5,386} & \textbf{43,646} \\
+\midrule
+\texttt{news\_adaptation\_pool} & Target (Sanskrit News) & 1,484 & 13,544 \\
+\texttt{news\_validation} & Target (Sanskrit News) & 370 & 3,431 \\
+\texttt{news\_test\_locked} & Target (Sanskrit News) & 791 & 7,324 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig01_dataset_splits.png}
+\caption{Sentence and Token Counts Across Panchatantra v2 and Sanskrit News Splits.}
+\label{fig:dataset_splits}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig02_pos_tag_frequency.png}
+\caption{Panchatantra v2 Training Set 24-Tag Token Frequency Distribution by Tier.}
+\label{fig:tag_freq}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig03_class_imbalance_longtail.png}
+\caption{Long-Tail Class Imbalance and Cumulative Token Coverage in Panchatantra v2 Train.}
+\label{fig:longtail}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig04_source_vs_target_distribution.png}
+\caption{Source (Panchatantra v2 Train) vs.\ Target (News Locked Test) Tag Proportions.}
+\label{fig:src_tgt_dist}
+\end{figure}
+
+\section{Objective 1: In-Domain Results}
+Table~\ref{tab:obj1_results} presents the in-domain evaluation results on \texttt{panchatantra\_test} (694 sentences, 6,431 tokens). All four pretrained Transformers substantially outperform the BiLSTM-CRF baseline (M1: 82.09\% accuracy, 43.70\% Macro-F1). \textbf{IndicBERT v2 (M3)} achieves the highest in-domain performance across every metric (\textbf{90.75\%} accuracy, \textbf{51.30\%} Macro-F1, \textbf{90.60\%} Weighted-F1), followed by XLM-RoBERTa (M2: 50.38\% Macro-F1) and Sanskrit-BERT (M5: 49.38\% Macro-F1). Figures~\ref{fig:obj1_pertag} and~\ref{fig:obj1_cm} show per-tag F1 scores across the 15 active tags and the row-normalized confusion matrix for IndicBERT v2.
+
+\begin{table}[H]
+\centering
+\caption{Objective 1 (v2): In-Domain Panchatantra Test Results (Seed = 42)}
+\label{tab:obj1_results}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{ID} & \textbf{Model} & \textbf{Accuracy} & \textbf{Macro-P} & \textbf{Macro-R} & \textbf{Macro-F1} & \textbf{Weighted-F1} \\
+\midrule
+M1 & BiLSTM-CRF & 0.8209 & 0.4934 & 0.4132 & 0.4370 & 0.8101 \\
+M2 & XLM-RoBERTa & 0.8919 & 0.5435 & 0.4836 & 0.5038 & 0.8914 \\
+M3 & IndicBERT v2 & \textbf{0.9075} & \textbf{0.5566} & \textbf{0.4871} & \textbf{0.5130} & \textbf{0.9060} \\
+M4 & MuRIL & 0.8980 & 0.4910 & 0.4494 & 0.4634 & 0.8930 \\
+M5 & Sanskrit-BERT & 0.8806 & 0.5205 & 0.4783 & 0.4938 & 0.8793 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig12_per_tag_f1_obj1.png}
+\caption{Objective 1 Per-Tag F1 (\%) Across All Five Models on Panchatantra v2 Test.}
+\label{fig:obj1_pertag}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig13_confusion_matrix_indicbert.png}
+\caption{Row-Normalized Confusion Matrix for IndicBERT v2 (M3) on Panchatantra v2 Test.}
+\label{fig:obj1_cm}
+\end{figure}
+
+\section{Objective 2: Cross-Domain Generalization and Few-Shot Adaptation}
+Table~\ref{tab:obj2_zeroshot} and Figure~\ref{fig:indom_zs} quantify the zero-shot generalization drop when Objective~1 checkpoints are evaluated directly on \texttt{news\_test\_locked}. Macro-F1 drops by \textbf{25.49 to 32.01 percentage points} (55.02\%--69.07\% relative drop). \textbf{XLM-RoBERTa (M2)} achieves the highest zero-shot Macro-F1 (21.44\%), while IndicBERT v2 (M3) achieves the highest zero-shot accuracy (62.78\%).
+
+\begin{table}[H]
+\centering
+\caption{Objective 2 (v2): Zero-Shot Cross-Domain Evaluation on Locked News Test}
+\label{tab:obj2_zeroshot}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{ID} & \textbf{Model} & \textbf{In-Dom. F1} & \textbf{Zero-Shot F1} & \textbf{Abs. Drop (pp)} & \textbf{Rel. Drop (\%)} & \textbf{ZS Acc.} \\
+\midrule
+M1 & BiLSTM-CRF & 0.4370 & 0.1352 & 30.19 & 69.07 & 0.5239 \\
+M2 & XLM-RoBERTa & 0.5038 & \textbf{0.2144} & 28.95 & 57.45 & 0.6230 \\
+M3 & IndicBERT v2 & 0.5130 & 0.2119 & 30.11 & 58.70 & \textbf{0.6278} \\
+M4 & MuRIL & 0.4634 & 0.2084 & \textbf{25.49} & \textbf{55.02} & 0.6241 \\
+M5 & Sanskrit-BERT & 0.4938 & 0.1737 & 32.01 & 64.82 & 0.5931 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig08_indomain_vs_zeroshot.png}
+\caption{In-Domain (Panchatantra v2) vs.\ Zero-Shot (News Locked Test) Macro-F1 and Accuracy.}
+\label{fig:indom_zs}
+\end{figure}
+
+Table~\ref{tab:obj2_fewshot} and Figure~\ref{fig:fewshot_curves} summarize the 75 few-shot runs across budgets 50--1,000 sentences and three seeds (42, 123, 2026). All models recover substantially with target supervision: at 1,000 sentences, \textbf{Sanskrit-BERT (M5)} achieves the highest Macro-F1 (\textbf{30.66\% $\pm$ 0.60\%}, +13.29 pp over zero-shot), closely followed by \textbf{XLM-RoBERTa (M2)} (\textbf{30.31\% $\pm$ 0.07\%}, highest accuracy \textbf{77.81\%}) and \textbf{IndicBERT v2 (M3)} (\textbf{30.01\% $\pm$ 0.64\%}, 77.77\% accuracy).
+
+\begin{table}[H]
+\centering
+\caption{Objective 2 (v2): Few-Shot Adaptation Mean $\pm$ Std Across Seeds (42, 123, 2026)}
+\label{tab:obj2_fewshot}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Budget} & \textbf{Macro-F1 Mean} & \textbf{Macro-F1 Std} & \textbf{Acc. Mean} & \textbf{Weighted-F1} & \textbf{$\Delta$ vs. ZS (pp)} \\
+\midrule
+M1: BiLSTM-CRF & 50 & 0.1550 & 0.0017 & 0.5769 & 0.5410 & +1.98 \\
+M1: BiLSTM-CRF & 200 & 0.1679 & 0.0002 & 0.6274 & 0.5742 & +3.27 \\
+M1: BiLSTM-CRF & 1000 & 0.1847 & 0.0135 & 0.6576 & 0.5989 & +4.95 \\
+\midrule
+M2: XLM-RoBERTa & 50 & 0.2425 & 0.0016 & 0.7159 & 0.7079 & +2.82 \\
+M2: XLM-RoBERTa & 200 & 0.2726 & 0.0168 & 0.7547 & 0.7461 & +5.83 \\
+M2: XLM-RoBERTa & 1000 & 0.3031 & 0.0007 & \textbf{0.7781} & \textbf{0.7741} & +8.87 \\
+\midrule
+M3: IndicBERT v2 & 50 & 0.2228 & 0.0036 & 0.6791 & 0.6773 & +1.09 \\
+M3: IndicBERT v2 & 200 & 0.2500 & 0.0138 & 0.7329 & 0.7223 & +3.81 \\
+M3: IndicBERT v2 & 1000 & 0.3001 & 0.0064 & 0.7777 & 0.7725 & +8.82 \\
+\midrule
+M4: MuRIL & 50 & 0.2061 & 0.0029 & 0.6387 & 0.6518 & -0.24 \\
+M4: MuRIL & 200 & 0.2034 & 0.0142 & 0.7366 & 0.6946 & -0.51 \\
+M4: MuRIL & 1000 & 0.2824 & 0.0039 & 0.7772 & 0.7646 & +7.39 \\
+\midrule
+M5: Sanskrit-BERT & 50 & 0.1993 & 0.0026 & 0.6602 & 0.6504 & +2.56 \\
+M5: Sanskrit-BERT & 200 & 0.2326 & 0.0095 & 0.7106 & 0.6979 & +5.89 \\
+M5: Sanskrit-BERT & 1000 & \textbf{0.3066} & 0.0060 & 0.7532 & 0.7487 & \textbf{+13.29} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig07_few_shot_curves.png}
+\caption{Objective 2 Few-Shot Learning Curves on Locked News Test (Mean $\pm$ Std).}
+\label{fig:fewshot_curves}
+\end{figure}
+
+\section{Objective 3: Class Imbalance}
+Table~\ref{tab:obj3_ctrl} and Figure~\ref{fig:ctrl_imb} compare M1 and M2 across the four controlled imbalance regimes. For M1 (BiLSTM-CRF), intensifying imbalance from \texttt{natural} to \texttt{severe\_imbalance} causes rare-class recall to collapse from \textbf{51.97\%} to \textbf{0.39\%} (Rare-F1: 6.35\% to 0.76\%). In contrast, XLM-RoBERTa (M2) maintains Macro-F1 between 21.10\% and 21.66\% across all conditions, peaking in rare-class recovery under \texttt{moderate\_balanced\_sub} (Rare-F1 32.97\%, Rare-Recall 86.61\%).
+
+\begin{table}[H]
+\centering
+\caption{Objective 3 (v2): Controlled Imbalance Results on Locked News Test}
+\label{tab:obj3_ctrl}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Condition} & \textbf{Accuracy} & \textbf{Macro-F1} & \textbf{Rare-F1} & \textbf{Rare-Recall} & \textbf{Weighted-F1} \\
+\midrule
+M1: BiLSTM-CRF & \texttt{natural} & 0.5239 & 0.1352 & 0.0635 & 0.5197 & 0.4864 \\
+M1: BiLSTM-CRF & \texttt{mild\_balanced\_sub} & 0.3719 & 0.1195 & 0.0557 & 0.5157 & 0.3942 \\
+M1: BiLSTM-CRF & \texttt{moderate\_balanced\_sub} & 0.3661 & 0.1198 & 0.0169 & 0.0315 & 0.4116 \\
+M1: BiLSTM-CRF & \texttt{severe\_imbalance} & 0.5608 & 0.1296 & 0.0076 & 0.0039 & 0.4902 \\
+\midrule
+M2: XLM-RoBERTa & \texttt{natural} & 0.6230 & 0.2144 & 0.2718 & 0.3071 & 0.6501 \\
+M2: XLM-RoBERTa & \texttt{mild\_balanced\_sub} & 0.6281 & 0.2110 & 0.2902 & 0.3268 & 0.6478 \\
+M2: XLM-RoBERTa & \texttt{moderate\_balanced\_sub} & 0.6148 & \textbf{0.2166} & \textbf{0.3297} & \textbf{0.8661} & 0.6442 \\
+M2: XLM-RoBERTa & \texttt{severe\_imbalance} & \textbf{0.6363} & 0.2159 & 0.2769 & 0.2638 & \textbf{0.6576} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig09_controlled_imbalance.png}
+\caption{Controlled Imbalance Comparison: Macro-F1 and Rare-Class Recall (M1 vs.\ M2).}
+\label{fig:ctrl_imb}
+\end{figure}
+
+\section{Objective 4: Data-Balancing Techniques}
+Table~\ref{tab:obj4_results} and Figures~\ref{fig:obj4_bars}--\ref{fig:obj4_heatmap} report all 30 Model $\times$ Technique conditions on \texttt{news\_test\_locked}. Across architectures, inverse-frequency weighted loss and focal loss produce dramatic gains in rare-class recall (e.g., XLM-RoBERTa Rare-Recall rises from 30.71\% to 88.58\% under weighted loss and 87.40\% under focal loss; MuRIL rises from 19.69\% to 88.58\% under focal loss), while slightly reducing overall token accuracy.
+
+\begin{table}[H]
+\centering
+\caption{Objective 4 (v2): Cross-Domain Data-Balancing Results on Locked News Test}
+\label{tab:obj4_results}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Technique} & \textbf{Acc.} & \textbf{Macro-F1} & \textbf{$\Delta$ F1 (pp)} & \textbf{Rare-F1} & \textbf{Rare-Rec.} & \textbf{Weighted-F1} \\
+\midrule
+M1: BiLSTM-CRF & \texttt{baseline} & 0.5239 & 0.1352 & 0.00 & 0.0635 & 0.5197 & 0.4864 \\
+M1: BiLSTM-CRF & \texttt{oversampling} & 0.5190 & 0.1377 & +0.26 & 0.0702 & 0.5236 & 0.4852 \\
+M1: BiLSTM-CRF & \texttt{weighted\_loss} & 0.5685 & 0.1397 & +0.45 & 0.0692 & 0.5236 & 0.5044 \\
+M1: BiLSTM-CRF & \texttt{focal\_loss} & 0.5505 & 0.1331 & -0.21 & 0.0557 & 0.5157 & 0.4838 \\
+M1: BiLSTM-CRF & \texttt{class\_aware\_sampling} & 0.4907 & 0.1401 & +0.50 & 0.0708 & 0.5236 & 0.4805 \\
+M1: BiLSTM-CRF & \texttt{data\_augmentation} & 0.4013 & 0.1291 & -0.60 & 0.0294 & 0.0157 & 0.4180 \\
+\midrule
+M2: XLM-RoBERTa & \texttt{baseline} & 0.6230 & 0.2144 & 0.00 & 0.2718 & 0.3071 & 0.6501 \\
+M2: XLM-RoBERTa & \texttt{oversampling} & 0.6259 & 0.2129 & -0.14 & 0.3003 & 0.3819 & 0.6485 \\
+M2: XLM-RoBERTa & \texttt{weighted\_loss} & 0.6062 & \textbf{0.2147} & +0.03 & 0.3053 & \textbf{0.8858} & 0.6375 \\
+M2: XLM-RoBERTa & \texttt{focal\_loss} & 0.5968 & 0.2124 & -0.19 & \textbf{0.3132} & 0.8740 & 0.6314 \\
+M2: XLM-RoBERTa & \texttt{class\_aware\_sampling} & 0.6292 & 0.2131 & -0.13 & 0.2755 & 0.2874 & \textbf{0.6523} \\
+M2: XLM-RoBERTa & \texttt{data\_augmentation} & \textbf{0.6303} & 0.2143 & -0.01 & 0.2881 & 0.3425 & \textbf{0.6523} \\
+\midrule
+M3: IndicBERT v2 & \texttt{baseline} & 0.6278 & 0.2119 & 0.00 & 0.2406 & 0.3031 & 0.6508 \\
+M3: IndicBERT v2 & \texttt{oversampling} & 0.6200 & 0.2126 & +0.07 & 0.2462 & 0.3189 & 0.6492 \\
+M3: IndicBERT v2 & \texttt{weighted\_loss} & 0.6102 & 0.2092 & -0.27 & 0.2139 & 0.2913 & 0.6426 \\
+M3: IndicBERT v2 & \texttt{focal\_loss} & 0.6050 & 0.2023 & -0.96 & 0.1734 & 0.2362 & 0.6374 \\
+M3: IndicBERT v2 & \texttt{class\_aware\_sampling} & 0.6196 & 0.2103 & -0.16 & 0.2308 & 0.3189 & 0.6472 \\
+M3: IndicBERT v2 & \texttt{data\_augmentation} & 0.6146 & 0.2079 & -0.40 & 0.2351 & 0.3268 & 0.6431 \\
+\midrule
+M4: MuRIL & \texttt{baseline} & 0.6241 & 0.2084 & 0.00 & 0.2008 & 0.1969 & 0.6467 \\
+M4: MuRIL & \texttt{oversampling} & 0.6177 & 0.2112 & +0.28 & 0.2364 & 0.2913 & 0.6438 \\
+M4: MuRIL & \texttt{weighted\_loss} & 0.5960 & 0.2122 & +0.38 & 0.2665 & 0.3661 & 0.6317 \\
+M4: MuRIL & \texttt{focal\_loss} & 0.6001 & 0.2104 & +0.20 & 0.2793 & \textbf{0.8858} & 0.6334 \\
+M4: MuRIL & \texttt{class\_aware\_sampling} & 0.6131 & 0.2136 & +0.52 & 0.2404 & 0.3189 & 0.6430 \\
+M4: MuRIL & \texttt{data\_augmentation} & 0.6193 & 0.2107 & +0.22 & 0.2238 & 0.2520 & 0.6436 \\
+\midrule
+M5: Sanskrit-BERT & \texttt{baseline} & 0.5931 & 0.1737 & 0.00 & 0.1412 & 0.1417 & 0.6047 \\
+M5: Sanskrit-BERT & \texttt{oversampling} & 0.6021 & 0.1769 & +0.32 & 0.1193 & 0.1024 & 0.6092 \\
+M5: Sanskrit-BERT & \texttt{weighted\_loss} & 0.5573 & 0.1729 & -0.09 & 0.1568 & 0.6575 & 0.5841 \\
+M5: Sanskrit-BERT & \texttt{focal\_loss} & 0.4985 & 0.1739 & +0.02 & 0.1499 & 0.6299 & 0.5530 \\
+M5: Sanskrit-BERT & \texttt{class\_aware\_sampling} & 0.5735 & 0.1743 & +0.06 & 0.1240 & 0.1220 & 0.5940 \\
+M5: Sanskrit-BERT & \texttt{data\_augmentation} & 0.5844 & 0.1728 & -0.09 & 0.1284 & 0.1299 & 0.5987 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth]{fig10_balancing_comparison.png}
+\caption{Objective 4 Data-Balancing Comparison: Overall Macro-F1 vs.\ Rare-Class Macro-F1.}
+\label{fig:obj4_bars}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{fig11_model_technique_heatmap.png}
+\caption{Model $\times$ Balancing Technique Heatmap (Locked News Test Macro-F1 \%).}
+\label{fig:obj4_heatmap}
+\end{figure}
+
+\section{Objective 5: Comparative Evaluation}
+Table~\ref{tab:obj5_ranking} ranks all six conditions by mean Macro-F1 across the five models, and Table~\ref{tab:obj5_bootstrap} reports the paired sentence-level bootstrap tests ($n=1,000$). Figure~\ref{fig:train_time} compares training compute across Objectives~1 and~4.
+
+\begin{table}[H]
+\centering
+\caption{Objective 5 (v2): Overall Technique Ranking Across All Five Models}
+\label{tab:obj5_ranking}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\textbf{Technique} & \textbf{Mean Macro-F1} & \textbf{Mean $\Delta$ (pp)} & \textbf{Mean Rare-F1} & \textbf{Mean Rare-Rec.} & \textbf{Mean W-F1} & \textbf{Mean Acc.} \\
+\midrule
+\texttt{class\_aware\_sampling} & \textbf{0.1903} & \textbf{+0.1580} & 0.1883 & 0.3142 & 0.6034 & 0.5852 \\
+\texttt{oversampling} & \textbf{0.1903} & \textbf{+0.1580} & 0.1945 & 0.3236 & 0.6072 & 0.5969 \\
+\texttt{weighted\_loss} & 0.1897 & +0.1000 & \textbf{0.2023} & 0.5449 & 0.6001 & 0.5877 \\
+\texttt{baseline} & 0.1887 & 0.0000 & 0.1836 & 0.2937 & \textbf{0.6077} & \textbf{0.5984} \\
+\texttt{data\_augmentation} & 0.1870 & -0.1760 & 0.1810 & 0.2134 & 0.5911 & 0.5700 \\
+\texttt{focal\_loss} & 0.1864 & -0.2280 & 0.1943 & \textbf{0.6283} & 0.5878 & 0.5702 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Statistically Significant Paired Bootstrap Differences vs.\ Baseline ($n=1,000$, $p < 0.05$)}
+\label{tab:obj5_bootstrap}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrl@{}}
+\toprule
+\textbf{Model} & \textbf{Technique} & \textbf{Mean $\Delta$ (pp)} & \textbf{95\% CI Low} & \textbf{95\% CI High} & \textbf{$p$-value} & \textbf{Direction} \\
+\midrule
+M1: BiLSTM-CRF & \texttt{weighted\_loss} & +0.4460 & +0.0950 & +0.7910 & 0.0100 & Positive \\
+M1: BiLSTM-CRF & \texttt{class\_aware\_sampling} & +0.4930 & +0.0660 & +0.9220 & 0.0260 & Positive \\
+M1: BiLSTM-CRF & \texttt{data\_augmentation} & -0.6020 & -1.2560 & -0.0450 & 0.0260 & Negative \\
+M3: IndicBERT v2 & \texttt{focal\_loss} & -0.9560 & -1.3920 & -0.5410 & $< 0.001$ & Negative \\
+M3: IndicBERT v2 & \texttt{data\_augmentation} & -0.3930 & -0.7400 & -0.0810 & 0.0100 & Negative \\
+M4: MuRIL & \texttt{class\_aware\_sampling} & +0.5080 & +0.0430 & +0.9910 & 0.0260 & Positive \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig14_training_time_comparison.png}
+\caption{Training Time Comparison Across Models (Objective~1 and Objective~4).}
+\label{fig:train_time}
+\end{figure}
+
+\section{Overall Discussion}
+Three overarching findings emerge from the verified v2 experiments:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Structural Ceiling on Zero-Shot Macro-F1:} Nine of the 24 News tags are absent from Panchatantra v2 training data, capping zero-shot Macro-F1 at $\approx 21.4\%$ even when token accuracy reaches 62.78\%.
+    \item \textbf{Few-Shot Target Adaptation Outperforms Source-Side Balancing:} Annotating 1,000 target News sentences lifts Macro-F1 by +7.39 to +13.29 pp (reaching 30.66\% on Sanskrit-BERT and 30.31\% on XLM-RoBERTa), whereas source-side balancing yields at most +0.52 pp Macro-F1.
+    \item \textbf{Architecture-Dependent Balancing Trade-offs:} \texttt{class\_aware\_sampling} and \texttt{oversampling} best preserve overall Macro-F1, whereas \texttt{weighted\_loss} and \texttt{focal\_loss} maximize rare-class recall (up to 88.58\%) at the cost of lower overall accuracy.
+\end{enumerate}

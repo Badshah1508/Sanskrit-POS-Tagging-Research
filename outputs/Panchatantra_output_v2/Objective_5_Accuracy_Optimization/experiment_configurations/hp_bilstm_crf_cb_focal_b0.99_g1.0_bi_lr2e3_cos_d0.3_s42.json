@@ -1,0 +1,35 @@
+{
+  "model": {
+    "model": "bilstm_crf",
+    "embedding_dim": 128,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "use_morphology": false,
+    "affix_dim": 32,
+    "char_dim": 32,
+    "char_filters": 64,
+    "learning_rate": 0.002,
+    "batch_size": 32,
+    "epochs": 25,
+    "weight_decay": 0.001,
+    "early_stopping_patience": 5,
+    "seed": 42,
+    "selection_metric": "validation_macro_f1"
+  },
+  "balancing": {
+    "tech": "cb_focal",
+    "cfg_id": "cb_focal_b0.99_g1.0",
+    "beta": 0.99,
+    "gamma": 1.0
+  },
+  "opt": {
+    "opt_id": "bi_lr2e3_cos_d0.3",
+    "learning_rate": 0.002,
+    "scheduler_type": "cosine",
+    "weight_decay": 0.001,
+    "dropout": 0.3,
+    "epochs": 25
+  },
+  "seed": 42
+}

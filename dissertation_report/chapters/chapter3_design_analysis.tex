@@ -1,0 +1,80 @@
+\chapter{Design and Analysis}
+
+\section{Overall Research Architecture}
+The experimental framework is structured around five sequential, reproducible objectives connecting the source-domain Panchatantra v2 corpus and the target-domain Sanskrit News corpus over a shared 24-tag POS inventory. Figure~\ref{fig:research_arch} illustrates the end-to-end architecture, showing how Stage~1 source-trained models (Objective~1) feed directly into zero-shot and few-shot adaptation (Objective~2), while source-domain class-tier analysis (Objective~3) and five data-balancing strategies (Objective~4) are consolidated via paired statistical evaluation (Objective~5).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth]{fig05_research_architecture.png}
+\caption{Overall Five-Objective Research Architecture (Panchatantra v2 $\rightarrow$ Sanskrit News).}
+\label{fig:research_arch}
+\end{figure}
+
+\section{Dataset Preparation}
+Two domain-distinct Sanskrit datasets are employed:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Source Domain (Panchatantra v2):} Constructed from the raw Panchatantra corpus~\cite{dwivedi2018forest} (43,653 tokens across 5,393 sentences). Seven incomplete sentences containing \texttt{NaN} or \texttt{UA} tags (85 tokens) were excluded without fabricating labels, and 112 upstream slash-tag artifacts (e.g., embedded punctuation/tag strings) were reconstructed into 78 net additional clean tokens, yielding exactly \textbf{43,646 tokens} across \textbf{5,386 sentences}. These were partitioned into Training (3,928 sentences / 30,652 tokens), Validation (764 sentences / 6,563 tokens), and Test (694 sentences / 6,431 tokens) splits with zero sentence-ID or normalized text overlap.
+    \item \textbf{Target Domain (Sanskrit News):} Preserved unchanged from the existing verified splits: Adaptation Pool (1,484 sentences / 13,544 tokens), Validation (370 sentences / 3,431 tokens), and Locked Test (791 sentences / 7,324 tokens), with zero document or sentence leakage across splits.
+\end{enumerate}
+
+\section{News Domain Dataset Creation}
+The Sanskrit News dataset was constructed by collecting news articles through web scraping. The scraped content was initially stored in HTML format, from which relevant paragraphs were extracted and cleaned. The extracted text underwent preprocessing, including sentence segmentation and tokenization, to prepare it for POS tagging.
+
+A total of \textbf{10,000 sentences} were sampled using a random state of 42. The corpus was divided into two parts: \textbf{70\% (7,000 sentences)} for annotation and \textbf{30\% (3,000 sentences)} reserved as an untouched held-out test set. The 7,000 annotation sentences were distributed equally across seven expert workspaces, with 1,000 sentences assigned to each workspace.
+
+For initial annotation, the \textbf{Stanza NLP library} was used to generate automatic POS tags, which served as silver annotations. These preliminary tags were subsequently reviewed and corrected by human experts using the 24-tag Sanskrit Consortium POS tagset to establish gold-standard annotations.
+
+At the current stage, \textbf{6,693 of the 7,000 sentences (95.61\%)} have been verified, while 240 sentences remain pending and 67 have been skipped for further review. The annotation dataset contains 69,364 tokens, of which 62,680 have verified gold POS tags. The remaining 3,000 sentences are preserved separately as the held-out dataset for evaluating cross-domain POS-tagging performance.
+
+\section{Sanskrit POS-Tag Mapping}
+The raw Panchatantra corpus uses a 28-category annotation scheme, whereas the target Sanskrit News corpus uses a 24-category scheme:
+\begin{quote}
+\small\texttt{N, NS, NV, KNV, SN, SNV, SNS, SAM, SAMY, SAMP, KP, UP, AVN, AVP, AVUP, SAMB, AVU, K, AKV, AB, AVC, DVI, A, PU}
+\end{quote}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth]{fig06_mapping_workflow.png}
+\caption{Panchatantra v2 Preprocessing, Sentence Reconstruction, and Contextual Tag-Mapping Pipeline.}
+\label{fig:mapping_workflow}
+\end{figure}
+
+Following a linguistic audit of the earlier v1 mapping, Option~A (occurrence-level contextual mapping) was implemented in \texttt{src/data\_preparation/panchatantra\_mapping\_v2.py} (Figure~\ref{fig:mapping_workflow}). Key verified mapping decisions include:
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Participial and Descriptive Adjectives:} Source \texttt{NV} (descriptive adjectives) maps to target \texttt{A} (\textit{Viśeṣaṇam}), while source \texttt{KN}, \texttt{KKS}, and 277 verified \texttt{KNV} participial forms map to target \texttt{NV} (\textit{Kṛdanta}), retaining \textit{balavantaḥ} (ID~2648) as \texttt{KNV}.
+    \item \textbf{Postpositions and Adverbs (\texttt{AUP}):} 107 verified postpositions map to \texttt{K} (\textit{Karmapravacanīya}), 8 adverbial occurrences (\textit{samīpam, sahasā, dūrataḥ, sarvataḥ, purataḥ}) map to \texttt{AVP}, and contextual overrides handle \textit{prati} (\texttt{AVUP}) and \textit{antaram} (\texttt{N} vs. \texttt{AVP}).
+    \item \textbf{Conjunctions and Particles (\texttt{AVK}, \texttt{APY}, \texttt{A}, \texttt{AP}):} Clausal conjunctions (\texttt{AVK}) map to \texttt{SAMB} with contextual \texttt{AVP} overrides (e.g., \textit{tatra, yatra, atra, paścāt}, and correlative \textit{tāvat} checks); coordinating conjunctions (\texttt{APY}) map to \texttt{SAMB} except additive \textit{api} (\texttt{AVN}); source \texttt{A} splits into general particles (\texttt{AVN}), temporal/locative adverbs (\texttt{AVP}), and conjunctions (\texttt{SAMB}); interrogative \texttt{AP} indeclinables map to \texttt{AVN} while inflected pronominals map to \texttt{SN}/\texttt{SNV}.
+    \item \textbf{Core Nominal, Verbal, and Punctuation Tags:} \texttt{NP}$\rightarrow$\texttt{N}, \texttt{NS}$\rightarrow$\texttt{NS}, \texttt{KP}$\rightarrow$\texttt{KP}, \texttt{SN}/\texttt{SSN}$\rightarrow$\texttt{SN}, \texttt{SNV}$\rightarrow$\texttt{SNV}, \texttt{PUNC}$\rightarrow$\texttt{PU}, \texttt{ABS}/\texttt{ASMB}$\rightarrow$\texttt{AVU}, \texttt{KV}$\rightarrow$\texttt{AVP}, \texttt{DV}$\rightarrow$\texttt{DVI}, \texttt{SMK}/\texttt{SMKY}$\rightarrow$\texttt{AVC}, and \texttt{SMKP}$\rightarrow$\texttt{A}.
+\end{itemize}
+
+\section{Model Architectures}
+Five architectures are compared under identical dataset splits and label inventories:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{M1 (BiLSTM-CRF):} A 2-layer bidirectional LSTM (embedding dimension 128, hidden size 128, dropout 0.3) paired with a linear-chain CRF layer (\texttt{torchcrf}) optimizing exact sequence log-likelihood and Viterbi decoding.
+    \item \textbf{M2 (XLM-RoBERTa):} \texttt{FacebookAI/xlm-roberta-base} with SentencePiece subword tokenization, first-subword label alignment, and \texttt{-100} masking on continuation subwords.
+    \item \textbf{M3 (IndicBERT v2):} \texttt{ai4bharat/IndicBERTv2-MLM-only} using the same first-subword alignment and token classification head.
+    \item \textbf{M4 (MuRIL):} \texttt{google/muril-base-cased} pretrained on Indian languages with first-subword alignment.
+    \item \textbf{M5 (Sanskrit-BERT):} \texttt{Matej/bert-base-buddhist-sanskrit-v2}, preceded by a deterministic 1:1 Devanagari-to-IAST transliteration function (\texttt{devanagari\_to\_iast}) prior to WordPiece tokenization while preserving exact word-to-label alignment.
+\end{enumerate}
+
+\section{Objective-wise Experimental Design}
+The 121-run matrix comprises: Objective~1 (5 in-domain runs, seed 42), Objective~2 (5 zero-shot evaluations + 75 few-shot runs), Objective~3 (6 controlled imbalance runs on M1 and M2), and Objective~4 (25 new balancing runs + 5 zero-shot baselines = 30-run comparison). Objective~5 aggregates all outputs without redundant training.
+
+\section{Few-Shot Adaptation Design}
+Few-shot adaptation uses \textbf{cumulative (nested) sampling} via \texttt{get\_nested\_few\_shot\_subsets}. For each random seed ($s \in \{42, 123, 2026\}$), the 1,484-sentence News adaptation pool is randomly ordered once; budgets of 50, 100, 200, 500, and 1,000 sentences take prefixes of that ordering. Every run initializes from the corresponding Objective~1 Panchatantra v2 checkpoint (non-sequentially), selects the best checkpoint using \texttt{news\_validation} Macro-F1, and evaluates once on \texttt{news\_test\_locked}.
+
+\section{Class Imbalance Experimental Design}
+Based on Panchatantra v2 training counts, tags are grouped into four tiers: \textbf{Frequent} ($\ge 1,000$: \texttt{N, PU, SN, AVN, KP, NV, SAMB, A}), \textbf{Medium} (200--999: \texttt{AVP, NS, SNV}), \textbf{Rare Active} (1--199: \texttt{AVU, AVC, K, DVI}), and \textbf{Absent} (0 tokens: 9 tags). Controlled imbalance experiments evaluate M1 and M2 across four conditions: \texttt{natural} (3,928 sentences), \texttt{mild\_balanced\_sub} (3,138 sentences / 26,360 tokens), \texttt{moderate\_balanced\_sub} (2,348 sentences / 21,672 tokens), and \texttt{severe\_imbalance} (3,634 sentences / 26,105 tokens).
+
+\section{Data-Balancing Experimental Design}
+Five balancing methods are applied strictly to \texttt{panchatantra\_train} while keeping validation and locked News test splits untouched:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Oversampling:} Replicates sentences containing rare active tags (\texttt{oversample\_rare\_tags}).
+    \item \textbf{Inverse-Frequency Weighted Loss:} Uses capped inverse-frequency class weights ($\text{cap}=10.0$) in cross-entropy for Transformers and weighted sequence objective for BiLSTM-CRF.
+    \item \textbf{Focal Loss:} Applies token-level focal loss ($\gamma=2.0$, $\alpha$ from capped class weights, \texttt{-100} ignored) for Transformers and focal-scaled CRF objective for BiLSTM-CRF.
+    \item \textbf{Class-Aware Sampling:} Assigns sentence-level sampling weights ($p=0.5$, max weight $10.0$) via \texttt{WeightedRandomSampler}.
+    \item \textbf{Data Augmentation:} Generates 1,295 label-preserving synthetic variants by substituting rare/medium tokens with frequency-filtered ($\ge 2$) in-corpus lexical equivalents sharing the same POS tag.
+\end{enumerate}
+
+\section{Research Workflow Summary}
+Every run logs hyperparameters, random seeds, dataset SHA-256 hashes, per-tag metrics, confusion matrices, and raw sentence-level predictions into \texttt{EXPERIMENT\_MASTER\_MANIFEST.json} under \texttt{outputs/Panchatantra\_output\_v2/}.

@@ -1,0 +1,69 @@
+\chapter{Theoretical Background and Literature Survey}
+
+\section{POS Tagging}
+Part-of-Speech (POS) tagging models the conditional probability $P(\mathbf{y} \mid \mathbf{x})$ of a sequence of grammatical tags $\mathbf{y} = (y_1, \dots, y_T)$ given an input token sequence $\mathbf{x} = (x_1, \dots, x_T)$. Classical approaches include Hidden Markov Models (HMMs), Maximum Entropy Markov Models, and Conditional Random Fields (CRFs), which capture transition dependencies across adjacent labels. Modern neural taggers replace hand-crafted feature templates with dense contextual representations learned by recurrent networks or pretrained Transformers~\cite{gupta2020evaluating}.
+
+\section{Sanskrit POS Tagging}
+Sanskrit computational linguistics presents unique morphological and syntactic challenges~\cite{adinarayanan2015part}. Unlike isolating languages, Sanskrit encodes syntactic roles primarily through nominal and verbal inflections rather than rigid word order. Srivastava et al.~\cite{srivastava2018deep} explored deep learning based unsupervised POS tagging for Sanskrit, while Gupta et al.~\cite{gupta2020evaluating} evaluated neural morphological taggers across Sanskrit corpora.
+
+\section{Domain Adaptation}
+Domain adaptation addresses the setting in which the source data distribution $P_S(\mathbf{X}, \mathbf{Y})$ differs from the target distribution $P_T(\mathbf{X}, \mathbf{Y})$. In POS tagging, domain shift manifests as both covariate shift (vocabulary and phrasing changes) and label shift (changes in POS-tag priors across genres)~\cite{kubler2011fast,schnabel2013towards}. Schnabel and Schütze~\cite{schnabel2014flors} proposed FLORS for fast and simple cross-domain POS adaptation, while Fang and Cohn~\cite{fang2016learning} studied distant supervision and cross-lingual projection for low-resource POS tagging. Classical narrative Sanskrit (\textit{Panchatantra}) frequently employs verse-embedded prose and archaic particles, whereas modern Sanskrit News features journalistic compounding and contemporary syntactic conventions.
+
+\section{Cross-Domain Generalization}
+Cross-domain generalization measures a model's ability to maintain predictive accuracy on an unseen target domain without additional target-domain parameter updates~\cite{schnabel2013towards,blum2022evaluating}. Pretrained multilingual Transformers often exhibit stronger cross-domain robustness than word-level recurrent models because subword tokenization and large-scale pretraining mitigate out-of-vocabulary (OOV) degradation~\cite{blum2022evaluating}. Nevertheless, label-schema mismatches and missing source classes remain fundamental bottlenecks in zero-shot transfer.
+
+\section{Zero-Shot Learning}
+In zero-shot cross-domain POS tagging, a classifier trained exclusively on $\mathcal{D}_S$ is directly evaluated on $\mathcal{D}_T$. Blum~\cite{blum2022evaluating} evaluated zero-shot transfer and multilingual models for POS tagging in low-resource language families, and Vandenbulcke et al.~\cite{vandenbulcke2024recipe} critically examined whether zero-shot POS tagging is useful in realistic scenarios. Zero-shot evaluation establishes the lower-bound transfer baseline and isolates the impact of lexical and structural domain shift from target supervision effects.
+
+\section{Few-Shot Learning and Adaptation}
+Few-shot domain adaptation bridges the source-to-target gap by fine-tuning source-trained checkpoints on a small annotated target budget $B \ll |\mathcal{D}_S|$. Recent studies have demonstrated data-efficient few-shot and one-shot POS tagging for low-resource languages such as Dogri~\cite{saluja2026few} and suffix-attention adapters for few-shot POS tagging on pretrained language models~\cite{murat2025weakly}. Using nested cumulative budgets (50 to 1,000 sentences) across multiple random seeds enables controlled measurement of sample efficiency and variance across architectures.
+
+\section{Class Imbalance}
+Natural language POS tagsets follow Zipfian long-tail distributions where a handful of open-class and punctuation categories account for the majority of tokens, while closed-class or specialized grammatical tags appear rarely~\cite{henning2023survey}. Cui et al.~\cite{cui2017effect} specifically analyzed the effect of data imbalance on unsupervised domain adaptation for POS tagging. Under standard cross-entropy or sequence-level likelihood objectives, majority classes dominate gradient updates, causing high overall accuracy alongside poor Macro-F1 and rare-class recall.
+
+\section{Data-Balancing Techniques}
+Major families of imbalance mitigation in NLP include~\cite{henning2023survey,li2020dice}:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Oversampling:} Duplicating training instances containing minority classes to increase their gradient contribution.
+    \item \textbf{Inverse-Frequency Weighted Loss:} Scaling per-class loss terms inversely proportional to class frequency.
+    \item \textbf{Focal Loss:} Down-weighting well-classified majority tokens via $(1 - p_t)^\gamma$ to concentrate learning on hard and minority examples~\cite{henning2023survey}.
+    \item \textbf{Class-Aware Sampling:} Weighting sentence sampling probabilities according to rare-tag presence during mini-batch construction.
+    \item \textbf{Data Augmentation:} Synthesizing additional label-preserving training sentences~\cite{wei2019eda} by replacing rare-class tokens with grammatically compatible corpus equivalents.
+\end{enumerate}
+
+\section{Deep Learning Architectures}
+Five sequence-labeling architectures span recurrent, multilingual, Indic-focused, and Sanskrit-specialized paradigms:
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{BiLSTM-CRF (M1):} Combines bidirectional LSTM contextual encoding with a linear-chain CRF layer for globally optimal sequence decoding.
+    \item \textbf{XLM-RoBERTa (M2):} A 100-language RoBERTa-based Transformer trained on CommonCrawl.
+    \item \textbf{IndicBERT v2 (M3):} An Indic-centric Transformer pretrained on large-scale Indian-language corpora including Sanskrit.
+    \item \textbf{MuRIL (M4):} A multilingual BERT model tailored for Indian languages using both monolingual and transliterated/translated data.
+    \item \textbf{Sanskrit-BERT (M5):} A BERT model pretrained specifically on Buddhist and classical Sanskrit texts using IAST transliteration.
+\end{itemize}
+
+\section{Literature Survey and Research Gap}
+Table~\ref{tab:lit_survey} summarizes key prior works and highlights the research gap addressed by this dissertation: prior Sanskrit POS studies predominantly evaluate in-domain accuracy on classical corpora without systematically quantifying cross-domain transfer to modern Sanskrit News, few-shot adaptation curves, or statistically validated balancing trade-offs across modern Indic and Sanskrit Transformers.
+
+\begin{table}[H]
+\centering
+\caption{Comparative Literature Survey}
+\label{tab:lit_survey}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}p{2.5cm}p{2.3cm}p{3.0cm}p{3.2cm}p{3.3cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Problem} & \textbf{Methodology} & \textbf{Key Findings} & \textbf{Gap / Relevance} \\
+\midrule
+Adinarayanan et al. (2015)~\cite{adinarayanan2015part} & Sanskrit POS survey & Survey of rule/statistical Sanskrit taggers & Identifies sandhi and morphological richness as core challenges & Pre-neural; no cross-domain or Transformer evaluation \\
+Srivastava et al. (2018)~\cite{srivastava2018deep} & Unsupervised Sanskrit POS & Deep learning representation for Sanskrit & Neural features capture Sanskrit word patterns & Unsupervised in-domain only; no News transfer \\
+Gupta et al. (2020)~\cite{gupta2020evaluating} & Sanskrit morph tagging & Evaluation of neural morphological taggers & Strong neural performance on Sanskrit treebanks & Does not investigate cross-domain News adaptation \\
+Kübler \& Baucom (2011)~\cite{kubler2011fast} & Dialogue POS adaptation & Fast cross-domain POS adaptation & Demonstrates domain-specific lexical adaptation & Non-Indic dialogue domain; pre-Transformer \\
+Schnabel \& Schütze (2014)~\cite{schnabel2014flors} & Cross-domain POS adaptation & FLORS distributional representation & Fast, simple domain adaptation for POS & English-focused; not tested on Sanskrit Transformers \\
+Cui et al. (2017)~\cite{cui2017effect} & Imbalanced domain adaptation & Unsupervised POS adaptation + pivot selection & Class imbalance degrades cross-domain pivot transfer & Motivates Objective 3–4 imbalance analysis \\
+Vandenbulcke et al. (2024)~\cite{vandenbulcke2024recipe} & Zero-shot POS utility & Empirical audit of zero-shot POS transfer & Zero-shot drops sharply under realistic domain shift & Aligns with Objective 2 zero-shot findings \\
+Henning et al. (2023)~\cite{henning2023survey} & Class imbalance in NLP & Survey of sampling, loss, and augmentation methods & Trade-offs vary by task and model capacity & Motivates Objective 4–5 multi-architecture comparison \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

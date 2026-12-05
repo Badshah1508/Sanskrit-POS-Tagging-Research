@@ -1,0 +1,84 @@
+\chapter{Implementation Methodology}
+
+\section{Software and Hardware Environment}
+All experiments were executed on the SVNIT Surat HPC cluster under a 48-hour SLURM allocation (\texttt{Job~34481}, \texttt{sanskrit\_pos\_48h}, compute node \texttt{node2}). Table~\ref{tab:env_specs} summarizes the verified software and hardware stack recorded in \texttt{environment.json}.
+
+\begin{table}[H]
+\centering
+\caption{Verified Hardware and Software Environment}
+\label{tab:env_specs}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Component} & \textbf{Specification} \\
+\midrule
+GPU Accelerator & NVIDIA H100 NVL (CUDA 12.8) \\
+Workload Manager & SLURM (\texttt{Job 34481}, 16 CPUs, \texttt{node2}) \\
+Operating System & Linux (\texttt{x86\_64}) \\
+Python Environment & Python 3.12.12 (\texttt{muril\_env} Conda environment) \\
+Deep Learning Framework & PyTorch 2.10.0+cu128 \\
+Transformer Library & Hugging Face \texttt{transformers} 5.2.0 \\
+CRF Sequence Layer & \texttt{pytorch-crf} (\texttt{torchcrf}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Project Implementation Architecture}
+The codebase under \texttt{src/} is modularized into five layers:
+\begin{itemize}[leftmargin=1.5em]
+    \item \texttt{src/data\_preparation/}: \texttt{panchatantra\_mapping\_v2.py} (contextual mapping and slash-artifact repair) and \texttt{dataset.py} (schema validation, leakage checks, nested few-shot subsetting).
+    \item \texttt{src/models/}: \texttt{bilstm\_crf.py} (vocabulary construction, padding masks, CRF emission/Viterbi decoding) and \texttt{transformer\_tagger.py} (Devanagari-to-IAST transliteration, subword alignment, checkpoint serialization).
+    \item \texttt{src/training/trainer.py}: Unified training loops with validation Macro-F1 checkpointing and early stopping.
+    \item \texttt{src/imbalance/}: \texttt{losses.py} (inverse-frequency weights, \texttt{TokenFocalLoss}, balanced trainers) and \texttt{sampling.py} (controlled imbalance builders, oversampling, class-aware weights, Sanskrit augmentation).
+    \item \texttt{src/experiments/run\_panchatantra\_v2.py}: Master CLI orchestrator (\texttt{--stage smoke | obj1 | obj2 | obj3 | obj4 | obj5 | all}) with manifest-backed checkpoint recovery.
+\end{itemize}
+
+\section{Data Preparation and Preprocessing}
+Before training, automated integrity checks verified: (1)~100\% compliance with the 24-tag inventory across all six splits, (2)~100\% token-tag length parity, (3)~zero sentence-ID or normalized text overlap among Panchatantra v2 splits, (4)~zero document or sentence leakage across News splits, and (5)~identical SHA-256 hashes for the unchanged News splits.
+
+For Transformer models (M2--M5), pre-tokenized word sequences are passed with word-splitting enabled (\texttt{is\_split\_into\_words=True}) and \texttt{max\_length=256}. Only the first subword of each word receives the gold tag ID; continuation subwords and special tokens (\texttt{[CLS]}, \texttt{[SEP]}, padding) receive \texttt{-100} so they are ignored by the loss and evaluation functions. For M5 (Sanskrit-BERT), each Devanagari token is deterministically transliterated to IAST prior to WordPiece tokenization.
+
+\section{Model Training}
+Table~\ref{tab:hyperparams} lists the exact hyperparameters from \texttt{configs/*.json}, held constant between v1 and v2 for methodological consistency.
+
+\begin{table}[H]
+\centering
+\caption{Model Hyperparameters and Optimization Settings}
+\label{tab:hyperparams}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Hyperparameter} & \textbf{M1 (BiLSTM-CRF)} & \textbf{M2 (XLM-R)} & \textbf{M3 (IndicBERT v2)} & \textbf{M4 (MuRIL)} & \textbf{M5 (Sanskrit-BERT)} \\
+\midrule
+Learning Rate & $1\times 10^{-3}$ & $3\times 10^{-5}$ & $3\times 10^{-5}$ & $3\times 10^{-5}$ & $3\times 10^{-5}$ \\
+Batch Size & 32 & 8 & 8 & 8 & 8 \\
+Max Epochs & 25 & 10 & 10 & 10 & 10 \\
+Weight Decay & $1\times 10^{-4}$ & 0.01 & 0.01 & 0.01 & 0.01 \\
+Early Stopping Patience & 5 & 2 & 2 & 2 & 2 \\
+Warmup Ratio & -- & 0.10 & 0.10 & 0.10 & 0.10 \\
+Max Sequence Length & Full & 256 & 256 & 256 & 256 \\
+Selection Criterion & Val Macro-F1 & Val Macro-F1 & Val Macro-F1 & Val Macro-F1 & Val Macro-F1 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Evaluation Methodology}
+All predictions are decoded at the original word level. In Objective~1, checkpoints selected on \texttt{panchatantra\_validation} are evaluated once on \texttt{panchatantra\_test}. In Objectives~2--5, all evaluations are performed strictly on \texttt{news\_test\_locked} (791 sentences, 7,324 tokens).
+
+\section{Evaluation Metrics}
+Let $C = |\mathcal{Y}| = 24$ denote the target tag inventory, and let $TP_c$, $FP_c$, and $FN_c$ denote the true positives, false positives, and false negatives for class $c \in \mathcal{Y}$, with support $n_c = TP_c + FN_c$ and total tokens $N = \sum_{c=1}^{C} n_c$.
+\begin{align}
+\text{Accuracy} &= \frac{\sum_{c=1}^{C} TP_c}{N} \\
+P_c = \frac{TP_c}{TP_c + FP_c}, \quad R_c &= \frac{TP_c}{TP_c + FN_c}, \quad F_{1,c} = \frac{2 P_c R_c}{P_c + R_c} \\
+\text{Macro-Precision} &= \frac{1}{C}\sum_{c=1}^{C} P_c, \quad \text{Macro-Recall} = \frac{1}{C}\sum_{c=1}^{C} R_c \\
+\text{Macro-F1} &= \frac{1}{C}\sum_{c=1}^{C} F_{1,c}, \quad \text{Weighted-F1} = \sum_{c=1}^{C} \frac{n_c}{N} F_{1,c}
+\end{align}
+Undefined divisions (such as classes with zero gold support and zero predictions) are assigned $0.0$ via \texttt{zero\_division=0}. Confusion matrices $\mathbf{M} \in \mathbb{Z}^{C \times C}$ record gold-versus-predicted token counts $M_{ij}$ across all 24 categories.
+
+\section{Reproducibility and Experimental Controls}
+Random seeds are fixed across Python \texttt{random}, NumPy, PyTorch CPU, and CUDA (\texttt{seed=42} for primary runs; \texttt{42, 123, 2026} for few-shot runs). Every completed run stores \texttt{config.json}, \texttt{metrics.json}, \texttt{per\_tag\_metrics.csv}, \texttt{classification\_report.csv}, \texttt{confusion\_matrix.csv}, \texttt{predictions.csv}, \texttt{predictions\_sents.json}, \texttt{run\_metadata.json}, and \texttt{environment.json}. All v1 artifacts under \texttt{outputs/Panchatantra\_output/} remain untouched.
+
+\section{Objective-wise Experimental Protocol}
+In Objective~5, statistical significance between each balancing technique and the natural baseline is tested via \textbf{paired sentence-level bootstrap resampling} ($n=1,000$ replicates, fixed seed 42) on \texttt{news\_test\_locked}, computing 95\% percentile confidence intervals and two-sided empirical $p$-values.

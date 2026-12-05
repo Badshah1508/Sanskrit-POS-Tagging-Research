@@ -250,3 +250,45 @@ def augment_rare_tags_sanskrit(
     aug_df = aug_df.sample(frac=1.0, random_state=seed).reset_index(drop=True)
     prov_df = pd.DataFrame(provenance_rows)
     return aug_df, prov_df
+
+
+# ---------------------------------------------------------------------------
+# Technique 3: Partial Sentence-Level Oversampling (Objective 5 Optimization)
+# ---------------------------------------------------------------------------
+def partial_sentence_oversample(
+    train_df: pd.DataFrame,
+    rare_tags: set[str],
+    factor: float = 1.25,
+    seed: int = 42,
+) -> tuple[pd.DataFrame, dict[str, Any]]:
+    """Oversample sentences containing rare POS tags by a controlled factor (e.g. 1.10x-2.00x).
+
+    Preserves complete sentence structure and exact token-label alignment.
+    """
+    if factor <= 1.0:
+        out = train_df[["doc_id", "sentence_id", "tokens", "tags"]].copy().reset_index(drop=True)
+        return out, {"factor": factor, "rare_sentences": 0, "added_sentences": 0, "total_sentences": len(out)}
+
+    has_rare = train_df["tags"].apply(lambda ts: any(t in rare_tags for t in ts))
+    rare_df = train_df[has_rare][["doc_id", "sentence_id", "tokens", "tags"]].copy()
+    n_rare = len(rare_df)
+    n_add = int(round((factor - 1.0) * n_rare))
+
+    rng = np.random.RandomState(seed)
+    if n_add > 0 and n_rare > 0:
+        replace = n_add > n_rare
+        chosen_idx = rng.choice(n_rare, size=n_add, replace=replace)
+        extra_df = rare_df.iloc[chosen_idx].copy()
+        extra_df["sentence_id"] = [f"{sid}_os{i}" for i, sid in enumerate(extra_df["sentence_id"])]
+        combined = pd.concat([train_df[["doc_id", "sentence_id", "tokens", "tags"]], extra_df], ignore_index=True)
+    else:
+        combined = train_df[["doc_id", "sentence_id", "tokens", "tags"]].copy()
+
+    combined = combined.sample(frac=1.0, random_state=seed).reset_index(drop=True)
+    info = {
+        "factor": float(factor),
+        "rare_sentences": int(n_rare),
+        "added_sentences": int(n_add),
+        "total_sentences": int(len(combined)),
+    }
+    return combined, info

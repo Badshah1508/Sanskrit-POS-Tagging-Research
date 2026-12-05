@@ -1,0 +1,28 @@
+\chapter{Conclusion and Future Work}
+
+\section{Research Summary}
+This preliminary dissertation report presented a complete, reproducible investigation of cross-domain generalization, few-shot adaptation, class imbalance, and data-balancing techniques for Sanskrit POS tagging from the linguistically audited Panchatantra v2 corpus (5,386 sentences, 43,646 tokens) to modern Sanskrit News (791 locked test sentences, 7,324 tokens). All 121 planned experimental runs across five architectures (BiLSTM-CRF, XLM-RoBERTa, IndicBERT v2, MuRIL, and Sanskrit-BERT) were executed cleanly on an NVIDIA H100 GPU with zero failed runs and strict locked-test isolation.
+
+\section{Answers to Research Questions}
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Objective 1 (In-Domain POS Tagging):} Pretrained Transformers strongly outperform BiLSTM-CRF (82.09\% accuracy, 43.70\% Macro-F1). \textbf{IndicBERT v2 (M3)} achieves the highest in-domain accuracy (90.75\%) and Macro-F1 (51.30\%).
+    \item \textbf{Objective 2 (Cross-Domain Generalization and Few-Shot Adaptation):} Zero-shot transfer incurs a severe Macro-F1 drop of 25.49--32.01 pp (55.02\%--69.07\% relative). Cumulative few-shot adaptation steadily recovers performance, with \textbf{Sanskrit-BERT (M5)} reaching 30.66\% Macro-F1 (+13.29 pp) and \textbf{XLM-RoBERTa (M2)} reaching 30.31\% Macro-F1 and 77.81\% accuracy at 1,000 sentences.
+    \item \textbf{Objective 3 (Class Imbalance):} Severe source-domain imbalance collapses BiLSTM-CRF rare-class recall (51.97\% to 0.39\%), whereas XLM-RoBERTa remains stable (21.10\%--21.66\% Macro-F1) across imbalance regimes.
+    \item \textbf{Objective 4 (Data-Balancing Techniques):} \texttt{class\_aware\_sampling} and \texttt{oversampling} achieve the highest mean Macro-F1 (19.03\%), while \texttt{weighted\_loss} and \texttt{focal\_loss} achieve the strongest rare-class recall (54.49\% and 62.83\% mean; up to 88.58\% individually).
+    \item \textbf{Objective 5 (Comparative Evaluation):} No single balancing method is universally optimal across all architectures; paired bootstrap tests ($n=1,000$) confirm significant positive gains for \texttt{weighted\_loss} and \texttt{class\_aware\_sampling} on BiLSTM-CRF and \texttt{class\_aware\_sampling} on MuRIL, alongside significant degradation from \texttt{focal\_loss} on IndicBERT v2 ($p < 0.001$).
+\end{enumerate}
+
+\section{Main Contributions}
+The work delivers (1) a verified, leakage-free Panchatantra v2 dataset with occurrence-level contextual tag mapping, (2) a 121-run multi-architecture benchmark with full prediction and statistical provenance, and (3) empirical guidelines separating target-domain supervision needs from source-side rare-class recall recovery.
+
+\section{Limitations}
+Nine News target tags (\texttt{KNV, SNS, SAM, SAMY, SAMP, UP, AVUP, AKV, AB}) have zero training instances in Panchatantra v2, preventing zero-shot or source-balancing methods from learning them without target supervision. Additionally, Sanskrit-BERT relies on 1:1 Devanagari-to-IAST transliteration, which may introduce subword segmentation differences relative to native Devanagari tokenizers, and current data augmentation uses in-corpus lexical substitution rather than morphological generation.
+
+\section{Future Research Directions}
+Future dissertation work (Semester~IV) will focus on:
+\begin{enumerate}[leftmargin=1.5em]
+    \item Expanding target-domain News annotations to cover the nine source-absent grammatical categories.
+    \item Incorporating explicit Sanskrit morphological analyzers and sandhi-split features into Transformer embeddings.
+    \item Investigating domain-adaptive continued masked language model pretraining (DAPT) on unannotated Sanskrit News corpora prior to few-shot POS fine-tuning.
+    \item Combining few-shot target adaptation with class-aware sampling and morphologically valid synthetic augmentation.
+\end{enumerate}

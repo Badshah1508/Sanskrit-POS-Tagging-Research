@@ -1,0 +1,44 @@
+\chapter{Introduction}
+
+\section{Background}
+Part-of-Speech (POS) tagging is a foundational task in Natural Language Processing (NLP) that assigns a morphosyntactic category to each lexical token in a sentence. Downstream applications such as syntactic parsing, named entity recognition, machine translation, information extraction, and corpus indexing rely heavily on accurate POS labels. While high-resource analytical languages such as English achieve near-ceiling POS-tagging accuracy with standard neural sequence labelers, morphologically rich and free-word-order languages continue to pose substantial challenges~\cite{adinarayanan2015part,gupta2020evaluating}.
+
+Sanskrit, an ancient Indo-Aryan language with a continuous literary and scholarly tradition, exemplifies these structural challenges. Classical Sanskrit exhibits extensive inflectional morphology across nominal cases, numbers, and genders, complex verbal conjugations, productive nominal compounding (\textit{samāsa}), sandhi-induced surface variation, and relatively free constituent ordering~\cite{srivastava2018deep,gupta2020evaluating}. Moreover, POS taggers trained on one genre of Sanskrit text—such as classical narrative literature—frequently experience severe degradation when applied to structurally and lexically distinct genres such as contemporary Sanskrit journalism.
+
+\section{Motivation}
+Annotated corpora in Sanskrit remain scarce compared to modern high-resource languages, and creating manual morphosyntactic annotations across every emerging domain is expensive and slow. In practice, researchers often possess an annotated corpus in a classical literary domain (here, the \textit{Panchatantra}) and wish to deploy taggers on modern Sanskrit News prose. However, domain shift between classical didactic fables and modern news reporting introduces substantial lexical, syntactic, and tag-distribution mismatches.
+
+In addition, POS-tag distributions in Sanskrit corpora are strongly long-tailed: open-class nouns, punctuation, pronouns, and finite verbs dominate token counts, whereas specialized grammatical categories such as postpositions (\texttt{K}), adverbial compounds (\texttt{AVC}), and double-participle or specialized indeclinable categories (\texttt{DVI}, \texttt{AVU}) appear infrequently, and several target News categories are completely absent from the source corpus. Understanding how neural sequence models behave under both cross-domain shift and severe class imbalance—and whether few-shot target adaptation or class-balancing strategies can recover performance—is essential for building reliable Sanskrit NLP pipelines.
+
+\section{Problem Description}
+Given a source-domain corpus $\mathcal{D}_S$ (Panchatantra v2) annotated with a 24-tag target POS inventory $\mathcal{Y}$ and a target-domain corpus $\mathcal{D}_T$ (Sanskrit News) partitioned into an adaptation pool, validation split, and a strictly locked test split, this dissertation investigates:
+\begin{enumerate}[leftmargin=1.5em]
+    \item How accurately sequence-labeling models perform in-domain POS tagging when trained and evaluated on the linguistically audited Panchatantra v2 corpus.
+    \item How severely performance degrades under zero-shot transfer from Panchatantra v2 to Sanskrit News, and how effectively limited target-domain supervision (50 to 1,000 annotated sentences) recovers performance.
+    \item How source-domain class imbalance—both natural and controlled—affects rare-class and overall cross-domain tagging quality.
+    \item Whether data-balancing techniques improve rare-category performance without degrading overall tagging accuracy, and whether the optimal balancing strategy depends on model architecture.
+\end{enumerate}
+
+\section{Research Questions and Objectives}
+This dissertation addresses five explicit research objectives:
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Objective 1 (In-Domain POS Tagging):} Evaluate five diverse architectures—BiLSTM-CRF (M1), XLM-RoBERTa (M2), IndicBERT v2 (M3), MuRIL (M4), and Sanskrit-BERT (M5)—on the corrected Panchatantra v2 corpus.
+    \item \textbf{Objective 2 (Zero-Shot Generalization and Few-Shot Adaptation):} Quantify zero-shot performance drop on the locked News test set and measure recovery across cumulative few-shot budgets of 50, 100, 200, 500, and 1,000 sentences over three random seeds (42, 123, 2026).
+    \item \textbf{Objective 3 (Class Imbalance Analysis):} Analyze token-tier distributions (frequent, medium, rare active, and absent tags) and conduct controlled imbalance experiments (natural, mild balanced, moderate balanced, and severe imbalance) on M1 and M2.
+    \item \textbf{Objective 4 (Data-Balancing Techniques):} Implement and evaluate five balancing strategies—rare-tag oversampling, inverse-frequency weighted loss, focal loss, class-aware sampling, and label-preserving Sanskrit data augmentation—against the natural baseline across all five models.
+    \item \textbf{Objective 5 (Comparative Evaluation and Statistical Significance):} Rank all balancing strategies across architectures and assess statistical significance using paired sentence-level bootstrap resampling ($n=1,000$).
+\end{itemize}
+
+\section{Research Contributions}
+The primary contributions of this work up to the preliminary stage are:
+\begin{enumerate}[leftmargin=1.5em]
+    \item \textbf{Linguistically Audited Panchatantra v2 Dataset:} An occurrence-level contextual mapping from the 28-tag Panchatantra scheme to the 24-tag News target scheme, resolving 1,812 materially misclassified tokens and 112 slash-tag artifacts, yielding 5,386 verified sentences (43,646 tokens) with zero split leakage.
+    \item \textbf{Comprehensive 121-Run Reproducible Benchmark:} Full execution and logging of five model families across all five objectives on NVIDIA H100 hardware under identical splits and locked-test protocols.
+    \item \textbf{Empirical Characterization of Cross-Domain Shift and Balancing Trade-offs:} Quantitative evidence showing that few-shot target adaptation yields larger gains (+7.39 to +13.29 percentage points Macro-F1 at 1,000 sentences) than source-side balancing alone, while weighted and focal losses substantially elevate rare-class recall at the expense of modest overall accuracy trade-offs.
+\end{enumerate}
+
+\section{Scope of Work}
+All source-domain experiments use the approved Panchatantra v2 splits, while all target-domain evaluations use the unchanged Sanskrit News splits. Pre-correction v1 experiments and earlier Literature-corpus exploratory runs are excluded from the final v2 findings. The locked News test split (791 sentences, 7,324 tokens) is strictly reserved for final evaluation and never accessed during training, sampling, or model selection.
+
+\section{Report Organization}
+The remainder of this report is organized as follows. Chapter~2 reviews the theoretical foundations of POS tagging, Sanskrit computational linguistics, domain adaptation, few-shot learning, class imbalance, and neural sequence-labeling architectures. Chapter~3 presents the overall system design, dataset preparation, the 28-to-24 POS-tag mapping methodology, and experimental protocols. Chapter~4 details the software/hardware environment, model training pipelines, evaluation metrics, and reproducibility controls. Chapter~5 reports and analyzes all verified Panchatantra v2 results across Objectives 1--5. Chapter~6 summarizes the findings, answers the research questions, discusses limitations, and outlines future work.
